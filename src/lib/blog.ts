@@ -6,7 +6,9 @@ export const postLang = (p: CollectionEntry<'blog'>) => p.id.split('/')[0] as La
 export const postSlug = (p: CollectionEntry<'blog'>) => p.id.split('/').slice(1).join('/');
 
 export async function getPosts(lang: Lang) {
-  const all = await getCollection('blog', (p) => postLang(p) === lang && !p.data.draft);
+  // Articles dated in the future stay hidden until a build on or after that day (daily rebuild).
+  const now = Date.now();
+  const all = await getCollection('blog', (p) => postLang(p) === lang && !p.data.draft && p.data.date.getTime() <= now);
   return all.sort((a, b) => b.data.date.getTime() - a.data.date.getTime());
 }
 
