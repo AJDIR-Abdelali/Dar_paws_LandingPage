@@ -4,8 +4,8 @@ import sitemap from '@astrojs/sitemap';
 import vercel from '@astrojs/vercel';
 
 // Public URL of the site (Vercel). Used for canonical links, Open Graph images and
-// the sitemap. Set SITE_URL in Vercel if you add a custom domain (e.g. https://darpaws.ma).
-const site = process.env.SITE_URL || 'https://darpaws.vercel.app';
+// the sitemap. SITE_URL in Vercel can override it. darpaws.vercel.app still serves the same site.
+const site = process.env.SITE_URL || 'https://www.darpaws.app';
 
 export default defineConfig({
   site,
