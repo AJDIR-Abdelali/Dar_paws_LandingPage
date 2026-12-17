@@ -16,8 +16,10 @@ interface Props {
   ogType?: 'website' | 'article';
   /** keep the page out of search engines (shared posts and profiles) */
   noindex?: boolean;
+  /** extra schema.org objects for this page (JSON-LD), e.g. a BlogPosting */
+  jsonLd?: Record<string, unknown>[];
 }
-const { lang, ogImage = '/og-image.jpg', ogType = 'website', noindex = false } = Astro.props;
+const { lang, ogImage = '/og-image.jpg', ogType = 'website', noindex = false, jsonLd = [] } = Astro.props;
 const s = t(lang);
 const title = Astro.props.title ?? s.meta.title;
 const description = Astro.props.description ?? s.meta.description;
@@ -27,6 +29,28 @@ const canonical = new URL(slash(Astro.url.pathname), Astro.site);
 const bare = stripLang(Astro.url.pathname);
 const alternates = LANGS.map((l) => ({ lang: l, href: new URL(slash(localizedPath(l, bare)), Astro.site) }));
 const ogLocale = { fr: 'fr_MA', en: 'en_US', ar: 'ar_MA' }[lang];
+
+// Structured data (schema.org) so Google understands who we are and what the app is.
+const siteUrl = new URL('/', Astro.site).href;
+const org = {
+  '@type': 'Organization', '@id': `${siteUrl}#org`, name: 'DarPaws', url: siteUrl,
+  logo: new URL('/favicon.png', Astro.site).href,
+  sameAs: [
+    'https://www.instagram.com/dar_paws/', 'https://www.tiktok.com/@darpaws',
+    'https://www.youtube.com/channel/UCtXOUHcYG-XYpPgU-KbQaiA', 'https://www.facebook.com/profile.php?id=1410189922183181',
+    'https://play.google.com/store/apps/details?id=ma.darpaws.app',
+  ],
+};
+const isHome = bare === '/' || bare === '';
+const home = isHome ? [
+  org,
+  { '@type': 'WebSite', '@id': `${siteUrl}#website`, name: 'DarPaws', url: siteUrl, inLanguage: ['fr', 'en', 'ar'], publisher: { '@id': `${siteUrl}#org` } },
+  { '@type': 'MobileApplication', name: 'DarPaws', operatingSystem: 'ANDROID', applicationCategory: 'LifestyleApplication',
+    description, url: 'https://play.google.com/store/apps/details?id=ma.darpaws.app', inLanguage: lang,
+    offers: { '@type': 'Offer', price: '0', priceCurrency: 'MAD' }, publisher: { '@id': `${siteUrl}#org` } },
+] : [];
+const graph = [...home, ...jsonLd];
+const ld = graph.length ? JSON.stringify({ '@context': 'https://schema.org', '@graph': graph }).replace(/</g, '\\u003c') : '';
 ---
 <!doctype html>
 <html lang={lang} dir={s.dir}>
@@ -48,6 +72,7 @@ const ogLocale = { fr: 'fr_MA', en: 'en_US', ar: 'ar_MA' }[lang];
     <meta name="twitter:card" content="summary_large_image" />
     <meta name="theme-color" content="#ffffff" />
     <link rel="icon" type="image/png" href="/favicon.png" />
+    {ld && <script type="application/ld+json" set:html={ld} />}
     <script is:inline>document.documentElement.classList.add('js');</script>
   </head>
   <body>
