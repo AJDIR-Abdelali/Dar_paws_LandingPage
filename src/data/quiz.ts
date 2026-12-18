@@ -1,4 +1,4 @@
-// "Which pet suits you?" quiz: questions, pets and scoring data.
+// DarPaws Match (/match), the "which pet suits you?" quiz: questions, pets and scoring data.
 // Never add breeds banned by law 56-12 (Pitbull, Staffordshire, Mastiff, Boerboel, Tosa)
 // or protected wild species (law 29-05: tortoises, Barbary macaque, wild birds…).
 // Arabic texts are in Darija on purpose (quiz audience). Breed names stay in Latin letters.
@@ -78,7 +78,7 @@ const P = (id: string, group: Pet['group'], name: T, tip: T, size: Pet['size'], 
 export const pets: Pet[] = [
   // ——— Dogs ———
   P('beldi-dog', 'dog', { ar: 'الكلب البلدي', fr: 'Chien beldi', en: 'Beldi dog' },
-    { ar: 'قوي ووفي ومتعوّد على الجو ديال المغرب. إلا جا من الزنقة، خاصو الصبر فالسيمانات الأولى.', fr: 'Robuste, fidèle et habitué au climat marocain. S\'il vient de la rue, soyez patient les premières semaines.', en: 'Tough, loyal and used to the Moroccan climate. If it comes from the street, be patient for the first weeks.' },
+    { ar: 'قوي ووفي ومتعوّد على الجو ديال المغرب. إلا جا من الزنقة، خاصو الصبر فالأسابيع الأولى.', fr: 'Robuste, fidèle et habitué au climat marocain. S\'il vient de la rue, soyez patient les premières semaines.', en: 'Tough, loyal and used to the Moroccan climate. If it comes from the street, be patient for the first weeks.' },
     'm', '12–15', [300, 550], [2, 2, 2, 2, 2, 1, 1, 2, 2, 2]),
   P('sloughi', 'dog', { ar: 'Sloughi (السلوقي)', fr: 'Sloughi', en: 'Sloughi' },
     { ar: 'الكلب المغربي ديال الجري. هادئ فالدار، ولكن خاصو يجري كل نهار فبلاصة مسدودة.', fr: 'Le lévrier marocain. Calme à la maison, mais il doit courir chaque jour dans un espace clos.', en: 'Morocco\'s sighthound. Calm at home, but needs a daily run in a fenced area.' },
@@ -226,9 +226,9 @@ export const photo = (id: string) => (credits as Record<string, { file: string; 
 
 export const ui: Record<QLang, Record<string, string>> = {
   ar: {
-    title: 'شنو الحيوان اللي يناسبك؟',
+    title: 'شكون هو صاحبك؟',
     lead: '10 أسئلة قصار، ونقولو ليك شنو هوما 3 حيوانات اللي تقدر تربي، بالبورسونتاج، مع النوع بالضبط ونصيحة لكل واحد.',
-    start: 'بدا الكويز', next: 'التالي', back: 'رجع', of: 'من', restart: 'عاود من الأول',
+    start: 'بدا دابا', next: 'التالي', back: 'رجع', of: 'من', restart: 'عاود من الأول',
     resultTitle: 'هادو هوما الحيوانات اللي كيناسبوك',
     v3: 'تقدر تربيه', v2: 'ممكن، ولكن بشروط', v1: 'صعيب عليك دابا',
     size: 'الحجم', s: 'صغير', m: 'متوسط', l: 'كبير',
@@ -240,13 +240,13 @@ export const ui: Record<QLang, Record<string, string>> = {
     adoptText: 'بزاف ديال القطط والكلاب البلديين كيتسناو شي دار. قلّب على جمعية قريبة منك قبل ما تختار.',
     turtle: 'الفكرون ماشي فاللائحة: الفكرون اللي كيتلقى فالطبيعة محمي بالقانون 29.05.',
     appTitle: 'ربّيتيه؟ تبّع صحتو فـ DarPaws', appText: 'الدفتر الصحي، اللقاحات، التذكيرات، وpet sitters قراب ليك.', download: 'حمّل DarPaws',
-    share: 'صيفط النتيجة لصحابك', shareText: 'دوزت الكويز ديال DarPaws، وهادي النتيجة ديالي:', try: 'جرّب نتا:',
+    share: 'صيفط النتيجة لصحابك', shareText: 'درت DarPaws Match، وهادي النتيجة ديالي:', try: 'ونتا، شكون هو صاحبك؟',
     photo: 'الصورة',
   },
   fr: {
     title: 'Quel animal est fait pour vous ?',
     lead: '10 questions rapides pour découvrir les 3 animaux qui vous correspondent, en pourcentage, avec la race précise et un conseil pour chacun.',
-    start: 'Commencer le quiz', next: 'Suivant', back: 'Retour', of: 'sur', restart: 'Recommencer',
+    start: 'Commencer', next: 'Suivant', back: 'Retour', of: 'sur', restart: 'Recommencer',
     resultTitle: 'Les animaux faits pour vous',
     v3: 'Vous pouvez l\'accueillir', v2: 'Possible, sous conditions', v1: 'Difficile pour le moment',
     size: 'Taille', s: 'Petit', m: 'Moyen', l: 'Grand',
@@ -258,13 +258,13 @@ export const ui: Record<QLang, Record<string, string>> = {
     adoptText: 'Beaucoup de chats et de chiens beldi attendent une famille. Contactez une association près de chez vous avant de choisir.',
     turtle: 'Pas de tortue dans la liste : la tortue sauvage du Maroc est protégée par la loi 29-05.',
     appTitle: 'Suivez sa santé avec DarPaws', appText: 'Carnet de santé, vaccins, rappels et pet sitters près de chez vous.', download: 'Télécharger DarPaws',
-    share: 'Partager sur WhatsApp', shareText: 'J\'ai fait le quiz DarPaws, voici mon résultat :', try: 'Faites-le aussi :',
+    share: 'Partager sur WhatsApp', shareText: 'J\'ai fait DarPaws Match, voici mon résultat :', try: 'Faites-le aussi :',
     photo: 'Photo',
   },
   en: {
-    title: 'Which pet is right for you?',
+    title: 'Find your pet',
     lead: '10 quick questions to find the 3 pets that suit you best, with a percentage, the exact breed and a tip for each.',
-    start: 'Start the quiz', next: 'Next', back: 'Back', of: 'of', restart: 'Start again',
+    start: 'Start', next: 'Next', back: 'Back', of: 'of', restart: 'Start again',
     resultTitle: 'The pets that suit you',
     v3: 'You can give it a home', v2: 'Possible, with conditions', v1: 'Hard for you right now',
     size: 'Size', s: 'Small', m: 'Medium', l: 'Large',
@@ -276,7 +276,7 @@ export const ui: Record<QLang, Record<string, string>> = {
     adoptText: 'Many beldi cats and dogs are waiting for a family. Contact an association near you before you choose.',
     turtle: 'No tortoise in the list: Morocco\'s wild tortoise is protected by law 29-05.',
     appTitle: 'Track its health with DarPaws', appText: 'Health booklet, vaccines, reminders and pet sitters near you.', download: 'Download DarPaws',
-    share: 'Share on WhatsApp', shareText: 'I took the DarPaws quiz, here\'s my result:', try: 'Try it too:',
+    share: 'Share on WhatsApp', shareText: 'I tried DarPaws Match, here\'s my result:', try: 'Try it too:',
     photo: 'Photo',
   },
 };

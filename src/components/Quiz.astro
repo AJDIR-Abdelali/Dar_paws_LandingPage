@@ -5,21 +5,22 @@ import { base } from '../i18n/ui';
 interface Props { lang: QLang }
 const { lang } = Astro.props;
 const u = ui[lang];
-const quizUrl = new URL(`${base(lang)}/quiz/`, Astro.site).href;
+const quizUrl = new URL(`${base(lang)}/match/`, Astro.site).href;
 // Only what the browser needs: texts in this language, pet attributes and photos.
 const data = {
-  u, quizUrl, appUrl: '/go/quiz',
+  u, quizUrl, appUrl: '/go/match',
   questions: questions.map((q) => ({ q: q.q[lang], a: q.a.map((a) => a[lang]) })),
   pets: pets.map(({ name, tip, ...p }) => ({ ...p, name: name[lang], tip: tip[lang], photo: photo(p.id) ?? null })),
 };
 ---
-<Base lang={lang} title={`${u.title} — DarPaws`} description={u.lead}>
+<Base lang={lang} title={`DarPaws Match: ${u.title}`} description={u.lead}>
   <section class="quiz section">
     <div class="container narrow">
       <div id="intro" class="card intro">
         <div class="hero-pics" aria-hidden="true">
           {['beldi-cat', 'golden', 'budgie', 'rabbit'].map((id) => photo(id) && <img src={`/quiz/${photo(id)!.file}`} alt="" width="120" height="120" loading="eager" />)}
         </div>
+        <span class="eyebrow" dir="ltr">DarPaws Match</span>
         <h1 class="h2">{u.title}</h1>
         <p class="lead">{u.lead}</p>
         <button class="btn btn-primary big" id="start" type="button">{u.start}</button>
@@ -51,7 +52,7 @@ const data = {
             <h3>{u.appTitle}</h3>
             <p>{u.appText}</p>
           </div>
-          <a class="btn btn-primary" href="/go/quiz">{u.download}</a>
+          <a class="btn btn-primary" href="/go/match">{u.download}</a>
         </div>
       </div>
     </div>
