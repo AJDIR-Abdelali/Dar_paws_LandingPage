@@ -61,6 +61,7 @@ const data = {
 </Base>
 
 <script>
+  import { matchScore } from '../lib/match-score';
   type Pet = { id: string; group: string; name: string; tip: string; size: string; life: string; cost: [number, number];
     space: number; time: number; alone: number; budget: number; kids: number; shed: number; exp: number; energy: number; mess: number; travel: number;
     photo: { file: string; credit: string; src: string } | null };
@@ -91,28 +92,8 @@ const data = {
     window.scrollTo({ top: 0, behavior: 'smooth' });
   }
 
-  // Answers → user profile on the same 1–3 scales as the pets.
-  function score(p: Pet, a: number[]) {
-    const [home, time, alone, budget, kids, allergy, exp, energy, mess, travel] = a;
-    const H = home + 1, Tm = time + 1, alonePct = 3 - alone, B = budget + 1, X = exp + 1, E = energy + 1, tol = mess + 1;
-    let s = 100;
-    if (p.space > H) s -= 25 * (p.space - H);
-    if (p.time > Tm) s -= 20 * (p.time - Tm);
-    if (alonePct > p.alone) s -= 18 * (alonePct - p.alone);
-    if (p.budget > B) s -= 15 * (p.budget - B);
-    if (kids === 0) s -= p.kids === 0 ? 30 : p.kids === 1 ? 10 : 0;
-    if (allergy === 0) s -= [0, 20, 35][p.shed];
-    if (allergy === 1) s -= [0, 10, 18][p.shed];
-    if (p.exp > X) s -= 15 * (p.exp - X);
-    s -= (p.energy > E ? 15 : 8) * Math.abs(p.energy - E);
-    if (p.mess > tol) s -= 12 * (p.mess - tol);
-    if (travel === 0) s -= 10 * (p.travel - 1);
-    if (travel === 1) s -= 4 * (p.travel - 1);
-    return Math.max(5, Math.min(95, Math.round(s)));
-  }
-
   function card(p: Pet & { pct: number }) {
-    const v = p.pct >= 75 ? 3 : p.pct >= 55 ? 2 : 1;
+    const v = p.pct >= 71 ? 3 : p.pct >= 52 ? 2 : 1;
     const ph = p.photo;
     const el = document.createElement('article');
     el.className = `card pet v${v}`;
@@ -135,7 +116,7 @@ const data = {
   }
 
   function finish() {
-    const all: (Pet & { pct: number })[] = D.pets.map((p: Pet) => ({ ...p, pct: score(p, answers) }));
+    const all: (Pet & { pct: number })[] = D.pets.map((p: Pet) => ({ ...p, pct: matchScore(p, answers) }));
     // Best breed of each kind of animal, then the 3 best kinds: a dog, a cat and a bird rather than 3 dogs.
     const best = new Map<string, Pet & { pct: number }>();
     for (const p of all) if (!best.has(p.group) || best.get(p.group)!.pct < p.pct) best.set(p.group, p);
@@ -143,7 +124,7 @@ const data = {
     const cards = $('cards');
     cards.innerHTML = '';
     top.forEach((p) => cards.appendChild(card(p)));
-    $('low').hidden = top[0].pct >= 55;
+    $('low').hidden = top[0].pct >= 52;
     const text = `${u.shareText}\n${top.map((p) => `• ${p.name}: ${p.pct}%`).join('\n')}\n${u.try} ${D.quizUrl}`;
     ($('share') as HTMLAnchorElement).href = `https://wa.me/?text=${encodeURIComponent(text)}`;
     show('result');
