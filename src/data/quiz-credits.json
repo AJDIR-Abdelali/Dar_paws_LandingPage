@@ -203,5 +203,25 @@
   "file": "hamster.jpg",
   "credit": "Adamjennison111 at English Wikipedia (CC BY 2.5), Wikimedia Commons",
   "src": "https://commons.wikimedia.org/wiki/File:Golden_hamster_front_1.jpg"
+ },
+ "guinea-pig": {
+  "file": "guinea-pig.jpg",
+  "credit": "unknown (CC BY-SA 3.0), Wikimedia Commons",
+  "src": "https://commons.wikimedia.org/wiki/File:George_the_amazing_guinea_pig.jpg"
+ },
+ "goldfish": {
+  "file": "goldfish.jpg",
+  "credit": "לינה אבוגוש (CC BY-SA 3.0), Wikimedia Commons",
+  "src": "https://commons.wikimedia.org/wiki/File:Gold_fish1.jpg"
+ },
+ "betta": {
+  "file": "betta.jpg",
+  "credit": "Daniella Vereeken (CC BY 2.0), Wikimedia Commons",
+  "src": "https://commons.wikimedia.org/wiki/File:HM_Orange_M_Sarawut.jpg"
+ },
+ "guppy": {
+  "file": "guppy.jpg",
+  "credit": "Per Harald Olsen (CC BY 3.0), Wikimedia Commons",
+  "src": "https://commons.wikimedia.org/wiki/File:Guppy_pho_0048.jpg"
  }
 }
