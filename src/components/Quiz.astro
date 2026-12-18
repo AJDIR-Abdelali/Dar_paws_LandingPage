@@ -1,0 +1,199 @@
+---
+import Base from '../layouts/Base.astro';
+import { questions, pets, photo, ui, type QLang } from '../data/quiz';
+import { base } from '../i18n/ui';
+interface Props { lang: QLang }
+const { lang } = Astro.props;
+const u = ui[lang];
+const quizUrl = new URL(`${base(lang)}/quiz/`, Astro.site).href;
+// Only what the browser needs: texts in this language, pet attributes and photos.
+const data = {
+  u, quizUrl, appUrl: '/go/quiz',
+  questions: questions.map((q) => ({ q: q.q[lang], a: q.a.map((a) => a[lang]) })),
+  pets: pets.map(({ name, tip, ...p }) => ({ ...p, name: name[lang], tip: tip[lang], photo: photo(p.id) ?? null })),
+};
+---
+<Base lang={lang} title={`${u.title} — DarPaws`} description={u.lead}>
+  <section class="quiz section">
+    <div class="container narrow">
+      <div id="intro" class="card intro">
+        <div class="hero-pics" aria-hidden="true">
+          {['beldi-cat', 'golden', 'budgie', 'rabbit'].map((id) => photo(id) && <img src={`/quiz/${photo(id)!.file}`} alt="" width="120" height="120" loading="eager" />)}
+        </div>
+        <h1 class="h2">{u.title}</h1>
+        <p class="lead">{u.lead}</p>
+        <button class="btn btn-primary big" id="start" type="button">{u.start}</button>
+      </div>
+
+      <div id="ask" class="card" hidden>
+        <div class="progress"><span id="bar"></span></div>
+        <p class="count" id="count"></p>
+        <h2 class="q" id="q"></h2>
+        <div class="answers" id="answers"></div>
+        <button class="btn btn-ghost btn-sm" id="back" type="button">{u.back}</button>
+      </div>
+
+      <div id="result" hidden>
+        <h2 class="h2 rtitle">{u.resultTitle}</h2>
+        <p class="low" id="low" hidden>{u.low}</p>
+        <div class="results" id="cards"></div>
+        <p class="note">🐢 {u.turtle}</p>
+        <div class="card adopt">
+          <h3>🐾 {u.adoptTitle}</h3>
+          <p>{u.adoptText}</p>
+        </div>
+        <div class="actions">
+          <a class="btn btn-primary" id="share" target="_blank" rel="noopener">💬 {u.share}</a>
+          <button class="btn btn-ghost" id="restart" type="button">{u.restart}</button>
+        </div>
+        <div class="card app">
+          <div>
+            <h3>{u.appTitle}</h3>
+            <p>{u.appText}</p>
+          </div>
+          <a class="btn btn-primary" href="/go/quiz">{u.download}</a>
+        </div>
+      </div>
+    </div>
+  </section>
+  <script type="application/json" id="quiz-data" set:html={JSON.stringify(data).replace(/</g, '\\u003c')} />
+</Base>
+
+<script>
+  type Pet = { id: string; group: string; name: string; tip: string; size: string; life: string; cost: [number, number];
+    space: number; time: number; alone: number; budget: number; kids: number; shed: number; exp: number; energy: number; mess: number; travel: number;
+    photo: { file: string; credit: string; src: string } | null };
+  const D = JSON.parse(document.getElementById('quiz-data')!.textContent!);
+  const u: Record<string, string> = D.u;
+  const $ = (id: string) => document.getElementById(id)!;
+  const answers: number[] = [];
+  let step = 0;
+
+  const show = (id: string) => ['intro', 'ask', 'result'].forEach((x) => ($(x).hidden = x !== id));
+
+  function render() {
+    const q = D.questions[step];
+    $('count').textContent = `${step + 1} ${u.of} ${D.questions.length}`;
+    ($('bar') as HTMLElement).style.width = `${(step / D.questions.length) * 100}%`;
+    $('q').textContent = q.q;
+    const box = $('answers');
+    box.innerHTML = '';
+    q.a.forEach((label: string, i: number) => {
+      const b = document.createElement('button');
+      b.type = 'button';
+      b.className = 'answer' + (answers[step] === i ? ' on' : '');
+      b.textContent = label;
+      b.onclick = () => { answers[step] = i; step++; step < D.questions.length ? render() : finish(); };
+      box.appendChild(b);
+    });
+    ($('back') as HTMLButtonElement).style.visibility = step ? 'visible' : 'hidden';
+    window.scrollTo({ top: 0, behavior: 'smooth' });
+  }
+
+  // Answers → user profile on the same 1–3 scales as the pets.
+  function score(p: Pet, a: number[]) {
+    const [home, time, alone, budget, kids, allergy, exp, energy, mess, travel] = a;
+    const H = home + 1, Tm = time + 1, alonePct = 3 - alone, B = budget + 1, X = exp + 1, E = energy + 1, tol = mess + 1;
+    let s = 100;
+    if (p.space > H) s -= 25 * (p.space - H);
+    if (p.time > Tm) s -= 20 * (p.time - Tm);
+    if (alonePct > p.alone) s -= 18 * (alonePct - p.alone);
+    if (p.budget > B) s -= 15 * (p.budget - B);
+    if (kids === 0) s -= p.kids === 0 ? 30 : p.kids === 1 ? 10 : 0;
+    if (allergy === 0) s -= [0, 20, 35][p.shed];
+    if (allergy === 1) s -= [0, 10, 18][p.shed];
+    if (p.exp > X) s -= 15 * (p.exp - X);
+    s -= (p.energy > E ? 15 : 8) * Math.abs(p.energy - E);
+    if (p.mess > tol) s -= 12 * (p.mess - tol);
+    if (travel === 0) s -= 10 * (p.travel - 1);
+    if (travel === 1) s -= 4 * (p.travel - 1);
+    return Math.max(5, Math.min(97, Math.round(s)));
+  }
+
+  function card(p: Pet & { pct: number }) {
+    const v = p.pct >= 75 ? 3 : p.pct >= 55 ? 2 : 1;
+    const ph = p.photo;
+    const el = document.createElement('article');
+    el.className = `card pet v${v}`;
+    el.innerHTML = `
+      ${ph ? `<figure><img src="/quiz/${ph.file}" alt="${p.name}" loading="lazy" width="640" height="480"><figcaption><a href="${ph.src}" target="_blank" rel="noopener">${u.photo}: ${ph.credit}</a></figcaption></figure>` : ''}
+      <div class="body">
+        <div class="top"><h3>${p.name}</h3><b class="pct">${p.pct}%</b></div>
+        <div class="meter"><span style="width:${p.pct}%"></span></div>
+        <p class="verdict">${u['v' + v]}</p>
+        <dl>
+          <div><dt>${u.size}</dt><dd>${u[p.size]}</dd></div>
+          <div><dt>${u.life}</dt><dd>${p.life} ${u.years}</dd></div>
+          <div><dt>${u.timeLabel}</dt><dd>${u['t' + p.time]}</dd></div>
+          <div><dt>${u.cost}</dt><dd>${p.cost[0]}–${p.cost[1]} ${u.mad}</dd></div>
+          <div><dt>${u.kidsLabel}</dt><dd>${u['k' + p.kids]}</dd></div>
+        </dl>
+        <p class="tip">💡 ${p.tip}</p>
+      </div>`;
+    return el;
+  }
+
+  function finish() {
+    const all: (Pet & { pct: number })[] = D.pets.map((p: Pet) => ({ ...p, pct: score(p, answers) }));
+    // Best breed of each kind of animal, then the 3 best kinds: a dog, a cat and a bird rather than 3 dogs.
+    const best = new Map<string, Pet & { pct: number }>();
+    for (const p of all) if (!best.has(p.group) || best.get(p.group)!.pct < p.pct) best.set(p.group, p);
+    const top = [...best.values()].sort((a, b) => b.pct - a.pct).slice(0, 3);
+    const cards = $('cards');
+    cards.innerHTML = '';
+    top.forEach((p) => cards.appendChild(card(p)));
+    $('low').hidden = top[0].pct >= 55;
+    const text = `${u.shareText}\n${top.map((p) => `• ${p.name}: ${p.pct}%`).join('\n')}\n${u.try} ${D.quizUrl}`;
+    ($('share') as HTMLAnchorElement).href = `https://wa.me/?text=${encodeURIComponent(text)}`;
+    show('result');
+    window.scrollTo({ top: 0, behavior: 'smooth' });
+  }
+
+  $('start').onclick = () => { step = 0; answers.length = 0; show('ask'); render(); };
+  $('back').onclick = () => { if (step > 0) { step--; render(); } };
+  $('restart').onclick = () => { step = 0; answers.length = 0; show('ask'); render(); };
+</script>
+
+<style>
+  .quiz { padding-block: clamp(32px, 6vw, 72px) clamp(64px, 9vw, 112px); }
+  .narrow { max-width: 760px; }
+  .card { background: var(--bg); border-radius: var(--radius); box-shadow: var(--shadow-sm); border: 1px solid var(--line); padding: clamp(22px, 4vw, 36px); }
+  .intro { text-align: center; }
+  .intro .lead { margin-bottom: 28px; }
+  .hero-pics { display: flex; justify-content: center; margin-bottom: 22px; }
+  .hero-pics img { width: 84px; height: 84px; object-fit: cover; border-radius: 50%; border: 4px solid #fff; box-shadow: var(--shadow-sm); margin-inline: -8px; }
+  .btn.big { height: 56px; padding-inline: 36px; font-size: 18px; }
+  .progress { height: 8px; background: var(--bg-soft); border-radius: 999px; overflow: hidden; }
+  .progress span { display: block; height: 100%; background: var(--coral); border-radius: inherit; transition: width .3s ease; }
+  .count { color: var(--muted); font-size: 14px; font-weight: 600; margin: 16px 0 6px; }
+  .q { font-size: clamp(24px, 3.4vw, 32px); margin-bottom: 22px; }
+  .answers { display: grid; gap: 12px; margin-bottom: 20px; }
+  .answer { text-align: start; font: inherit; font-weight: 600; font-size: 17px; padding: 16px 20px; border-radius: var(--radius-sm); border: 1.5px solid var(--line); background: var(--bg); color: var(--ink); cursor: pointer; transition: border-color .15s, background-color .15s; }
+  .answer:hover, .answer.on { border-color: var(--coral); background: var(--coral-50); }
+  .rtitle { text-align: center; margin-bottom: 24px; }
+  .low { background: var(--coral-50); border-radius: var(--radius-sm); padding: 16px 20px; margin-bottom: 20px; font-weight: 600; }
+  .results { display: grid; gap: 20px; }
+  .pet { padding: 0; overflow: hidden; }
+  .pet figure { margin: 0; position: relative; }
+  .pet img { width: 100%; aspect-ratio: 16 / 10; object-fit: cover; }
+  .pet figcaption { position: absolute; inset-inline-end: 8px; bottom: 8px; font-size: 11px; background: rgba(0,0,0,.55); color: #fff; padding: 3px 8px; border-radius: 6px; max-width: 90%; }
+  .pet .body { padding: 20px 22px 24px; }
+  .pet .top { display: flex; align-items: baseline; justify-content: space-between; gap: 12px; }
+  .pet h3 { font-size: 24px; }
+  .pct { font-size: 30px; color: var(--coral); }
+  .meter { height: 10px; background: var(--bg-soft); border-radius: 999px; margin: 10px 0 8px; overflow: hidden; }
+  .meter span { display: block; height: 100%; background: var(--coral); border-radius: inherit; }
+  .v3 .pct, .v3 .verdict { color: var(--teal); } .v3 .meter span { background: var(--teal); }
+  .v1 .pct, .v1 .verdict { color: var(--muted); } .v1 .meter span { background: var(--muted); }
+  .verdict { font-weight: 700; color: var(--coral); margin-bottom: 14px; }
+  dl { display: grid; grid-template-columns: repeat(auto-fit, minmax(140px, 1fr)); gap: 10px; margin: 0 0 14px; }
+  dl div { background: var(--bg-soft); border-radius: var(--radius-sm); padding: 10px 12px; }
+  dt { font-size: 13px; color: var(--muted); } dd { margin: 0; font-weight: 700; }
+  .tip { color: var(--ink-2); }
+  .note { color: var(--muted); font-size: 14px; margin: 18px 4px; }
+  .adopt { background: var(--coral-50); border-color: transparent; margin-bottom: 20px; }
+  .adopt h3, .app h3 { font-size: 22px; margin-bottom: 6px; }
+  .actions { display: flex; flex-wrap: wrap; gap: 12px; justify-content: center; margin-bottom: 20px; }
+  .app { display: flex; align-items: center; justify-content: space-between; gap: 18px; flex-wrap: wrap; }
+  .app p { color: var(--ink-2); }
+</style>

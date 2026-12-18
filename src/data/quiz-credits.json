@@ -1,0 +1,147 @@
+{
+ "beldi-dog": {
+  "file": "beldi-dog.jpg",
+  "credit": "HichamB (CC BY-SA 4.0), Wikimedia Commons",
+  "src": "https://commons.wikimedia.org/wiki/File:Aidi_Atlas.jpg"
+ },
+ "sloughi": {
+  "file": "sloughi.jpg",
+  "credit": "Denhulde (CC BY-SA 3.0), Wikimedia Commons",
+  "src": "https://commons.wikimedia.org/wiki/File:Sloughi_male.jpg"
+ },
+ "golden": {
+  "file": "golden.jpg",
+  "credit": "Dukedestiny01.jpg: \"Janneke Vreugdenhil\"\nderivative work: An (Public domain), Wikimedia Commons",
+  "src": "https://commons.wikimedia.org/wiki/File:Golden_Retriever_Dukedestiny01_drvd.jpg"
+ },
+ "labrador": {
+  "file": "labrador.jpg",
+  "credit": "IDS.photos from Tiverton, UK (CC BY-SA 2.0), Wikimedia Commons",
+  "src": "https://commons.wikimedia.org/wiki/File:Labrador_on_Quantock_%282175262184%29.jpg"
+ },
+ "german-shepherd": {
+  "file": "german-shepherd.jpg",
+  "credit": "gomagoti (CC BY-SA 2.5), Wikimedia Commons",
+  "src": "https://commons.wikimedia.org/wiki/File:German_Shepherd_-_DSC_0346_%2810096362833%29.jpg"
+ },
+ "poodle": {
+  "file": "poodle.jpg",
+  "credit": "Tim Wilson from Blaine, MN, USA (CC BY 2.0), Wikimedia Commons",
+  "src": "https://commons.wikimedia.org/wiki/File:Full_attention_%288067543690%29.jpg"
+ },
+ "shih-tzu": {
+  "file": "shih-tzu.jpg",
+  "credit": "Canino21 (Public domain), Wikimedia Commons",
+  "src": "https://commons.wikimedia.org/wiki/File:Shihtzu_%28cropped%29.jpg"
+ },
+ "chihuahua": {
+  "file": "chihuahua.jpg",
+  "credit": "Bonnie van den Born, http://www.bonfoto.nl. The original upl (CC BY-SA 3.0), Wikimedia Commons",
+  "src": "https://commons.wikimedia.org/wiki/File:Chihuahua1_bvdb.jpg"
+ },
+ "bichon": {
+  "file": "bichon.jpg",
+  "credit": "Heike Andres (CC BY-SA 3.0 de), Wikimedia Commons",
+  "src": "https://commons.wikimedia.org/wiki/File:Bichon_Fris%C3%A9_-_studdogbichon.jpg"
+ },
+ "maltese": {
+  "file": "maltese.jpg",
+  "credit": "Sannse (CC BY-SA 3.0), Wikimedia Commons",
+  "src": "https://commons.wikimedia.org/wiki/File:Maltese_600.jpg"
+ },
+ "malinois": {
+  "file": "malinois.jpg",
+  "credit": "Various, see description. Compiled by User:Adventurous36 (CC BY-SA 4.0), Wikimedia Commons",
+  "src": "https://commons.wikimedia.org/wiki/File:04_-_Belgian_shepherd_dog_varieties_-_Groenendael%2CTervuren%2C_Malinois%2C_Laekenois.jpg"
+ },
+ "husky": {
+  "file": "husky.jpg",
+  "credit": "xJaM (talk · contribs) (CC BY-SA 3.0), Wikimedia Commons",
+  "src": "https://commons.wikimedia.org/wiki/File:Husky_L.jpg"
+ },
+ "beagle": {
+  "file": "beagle.jpg",
+  "credit": "unknown (CC BY-SA 3.0), Wikimedia Commons",
+  "src": "https://commons.wikimedia.org/wiki/File:Beagle_600.jpg"
+ },
+ "border-collie": {
+  "file": "border-collie.jpg",
+  "credit": "unknown (CC BY-SA 3.0), Wikimedia Commons",
+  "src": "https://commons.wikimedia.org/wiki/File:Border_Collie_600.jpg"
+ },
+ "cocker": {
+  "file": "cocker.jpg",
+  "credit": "Jean-Pol GRANDMONT (CC BY 4.0), Wikimedia Commons",
+  "src": "https://commons.wikimedia.org/wiki/File:%22Bill%22_-_Cocker_spaniel_anglais_2.JPG"
+ },
+ "yorkshire": {
+  "file": "yorkshire.jpg",
+  "credit": "Svenska Mässan from Sweden (CC BY-SA 4.0), Wikimedia Commons",
+  "src": "https://commons.wikimedia.org/wiki/File:%282_version%29_Grupp_3%2C_YORKSHIRETERRIER%2C_NO_UCH_SE_UCH_Oxzar_Amazing_Bel%E2%80%99s_Toffy_%2824310212305%29.jpg"
+ },
+ "french-bulldog": {
+  "file": "french-bulldog.jpg",
+  "credit": "Ildar Sagdejev (Specious) (CC BY-SA 4.0), Wikimedia Commons",
+  "src": "https://commons.wikimedia.org/wiki/File:2008-07-28_Dog_at_Frolick_Field.jpg"
+ },
+ "pug": {
+  "file": "pug.jpg",
+  "credit": "Mops_oct09.jpg: Dagur Brynjólfsson from Hafnarfjordur, Icela (CC BY-SA 2.0), Wikimedia Commons",
+  "src": "https://commons.wikimedia.org/wiki/File:Mops_oct09_cropped2.jpg"
+ },
+ "cavalier": {
+  "file": "cavalier.jpg",
+  "credit": "Andreweatock (CC BY-SA 3.0), Wikimedia Commons",
+  "src": "https://commons.wikimedia.org/wiki/File:CarterBIS.Tiki.13.6.09.jpg"
+ },
+ "jack-russell": {
+  "file": "jack-russell.jpg",
+  "credit": "Plank (CC BY 3.0), Wikimedia Commons",
+  "src": "https://commons.wikimedia.org/wiki/File:Jack_Russell_Terrier_1.jpg"
+ },
+ "dachshund": {
+  "file": "dachshund.jpg",
+  "credit": "Katemil94 (CC BY-SA 4.0), Wikimedia Commons",
+  "src": "https://commons.wikimedia.org/wiki/File:%EB%8B%A5%EC%8A%A4%ED%9B%88%ED%8A%B8%28%EB%8B%A8%EB%AA%A8%EC%A2%85%29_%28Dachshund_%28Short%29%29.jpg"
+ },
+ "beldi-cat": {
+  "file": "beldi-cat.jpg",
+  "credit": "torne (where's my lens cap?) (CC BY 2.0), Wikimedia Commons",
+  "src": "https://commons.wikimedia.org/wiki/File:Three_stray_cats_in_Japan_street%2C_August_2014.jpg"
+ },
+ "persian": {
+  "file": "persian.jpg",
+  "credit": "The original uploader was Lajoma at Finnish Wikipedia. (CC BY-SA 3.0), Wikimedia Commons",
+  "src": "https://commons.wikimedia.org/wiki/File:Persialainen.jpg"
+ },
+ "siamese": {
+  "file": "siamese.jpg",
+  "credit": "Meekahoo (CC BY-SA 3.0), Wikimedia Commons",
+  "src": "https://commons.wikimedia.org/wiki/File:Siamese_cat_Vaillante.JPG"
+ },
+ "maine-coon": {
+  "file": "maine-coon.jpeg",
+  "credit": "unknown (CC BY-SA 4.0), Wikimedia Commons",
+  "src": "https://commons.wikimedia.org/wiki/File:M%C3%A2le_Black_Silver_Blotched_Tabby.jpeg"
+ },
+ "british": {
+  "file": "british.jpg",
+  "credit": "BritishEmpire (CC BY-SA 3.0), Wikimedia Commons",
+  "src": "https://commons.wikimedia.org/wiki/File:Mystica_from_British_Empire_Cattery.jpg"
+ },
+ "ragdoll": {
+  "file": "ragdoll.jpg",
+  "credit": "Simone Johnsson (CC BY-SA 2.0), Wikimedia Commons",
+  "src": "https://commons.wikimedia.org/wiki/File:Ragdoll_from_Gatil_Ragbelas.jpg"
+ },
+ "bengal": {
+  "file": "bengal.jpg",
+  "credit": "User:Lightburst (CC BY-SA 4.0), Wikimedia Commons",
+  "src": "https://commons.wikimedia.org/wiki/File:Paintedcats_Red_Star_standing.jpg"
+ },
+ "sphynx": {
+  "file": "sphynx.jpg",
+  "credit": "Dmitry Makeev (CC BY-SA 4.0), Wikimedia Commons",
+  "src": "https://commons.wikimedia.org/wiki/File:Sphynx_-_cat._img_031.jpg"
+ }
+}

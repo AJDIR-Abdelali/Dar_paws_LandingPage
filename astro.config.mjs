@@ -26,6 +26,7 @@ export default defineConfig({
     '/go/whatsapp': go('whatsapp', 'share', 'wa_share'),
     '/go/site': go('website', 'button', 'site_button'),
     '/go/blog': go('website', 'blog', 'blog_article'),
+    '/go/quiz': go('website', 'quiz', 'pet_quiz'),
   },
   // Pages are static except the shared post and sitter pages (/p/<id>, /s/<id>),
   // which Vercel renders on request so link previews show the real photo and title.
