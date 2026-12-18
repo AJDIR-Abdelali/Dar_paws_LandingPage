@@ -123,9 +123,9 @@ const data = {
         <p class="verdict">${u['v' + v]}</p>
         <dl>
           <div><dt>${u.size}</dt><dd>${u[p.size]}</dd></div>
-          <div><dt>${u.life}</dt><dd>${p.life} ${u.years}</dd></div>
+          <div><dt>${u.life}</dt><dd><span dir="ltr">${p.life}</span> ${u.years}</dd></div>
           <div><dt>${u.timeLabel}</dt><dd>${u['t' + p.time]}</dd></div>
-          <div><dt>${u.cost}</dt><dd>${p.cost[0]}–${p.cost[1]} ${u.mad}</dd></div>
+          <div><dt>${u.cost}</dt><dd><span dir="ltr">${p.cost[0]}–${p.cost[1]}</span> ${u.mad}</dd></div>
           <div><dt>${u.kidsLabel}</dt><dd>${u['k' + p.kids]}</dd></div>
         </dl>
         <p class="tip">💡 ${p.tip}</p>
