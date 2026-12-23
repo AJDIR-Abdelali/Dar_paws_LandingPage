@@ -1,0 +1,55 @@
+---
+import Base from '../layouts/Base.astro';
+import PlayBadge from './PlayBadge.astro';
+import { about, ABOUT_PATH, ABOUT_UPDATED } from '../i18n/about';
+import { formatDate } from '../lib/blog';
+import { PLAY_URL, base, type Lang } from '../i18n/ui';
+interface Props { lang: Lang }
+const { lang } = Astro.props;
+const s = about[lang];
+const url = new URL(`${base(lang)}${ABOUT_PATH}`, Astro.site).href;
+const jsonLd = [
+  { '@type': 'AboutPage', name: s.h1, description: s.description, url, inLanguage: lang, dateModified: ABOUT_UPDATED,
+    mainEntity: { '@type': 'MobileApplication', name: 'DarPaws', description: s.intro, operatingSystem: 'ANDROID',
+      applicationCategory: 'LifestyleApplication', url: PLAY_URL, inLanguage: ['fr', 'ar', 'en'],
+      offers: { '@type': 'Offer', price: '0', priceCurrency: 'MAD' },
+      countriesSupported: 'MA' } },
+  { '@type': 'BreadcrumbList', itemListElement: [
+    { '@type': 'ListItem', position: 1, name: 'DarPaws', item: new URL(`${base(lang)}/`, Astro.site).href },
+    { '@type': 'ListItem', position: 2, name: s.link, item: url } ] },
+];
+---
+<Base lang={lang} title={s.title} description={s.description} jsonLd={jsonLd}>
+  <article class="about-page">
+    <div class="container">
+      <h1>{s.h1}</h1>
+      <p class="lead">{s.intro}</p>
+      <PlayBadge lang={lang} />
+      <h2>{s.factsTitle}</h2>
+      <table>
+        <tbody>{s.facts.map(([k, v]) => <tr><th scope="row">{k}</th><td>{v}</td></tr>)}</tbody>
+      </table>
+      <h2>{s.qaTitle}</h2>
+      {s.qa.map((x) => <><h3>{x.q}</h3><p>{x.a}</p></>)}
+      <h2>{s.readTitle}</h2>
+      <ul>{s.read.map((r) => <li><a href={`${base(lang)}/blog/${r.slug}/`}>{r.label}</a></li>)}</ul>
+      <p class="updated">{s.updated} <time datetime={ABOUT_UPDATED}>{formatDate(new Date(ABOUT_UPDATED), lang)}</time></p>
+    </div>
+  </article>
+</Base>
+
+<style>
+  .about-page { padding-block: clamp(40px, 6vw, 72px); }
+  .about-page .container { max-width: 808px; }
+  h1 { font-size: clamp(30px, 5vw, 46px); line-height: 1.15; margin: 0 0 20px; }
+  .lead { margin: 0 0 24px; }
+  h2 { font-size: 26px; margin: 48px 0 16px; }
+  h3 { font-size: 18px; margin: 24px 0 6px; }
+  p, li, td { color: var(--ink-2); line-height: 1.65; }
+  table { width: 100%; border-collapse: collapse; }
+  th, td { text-align: start; vertical-align: top; padding: 12px 0; border-bottom: 1px solid var(--line); }
+  th { width: 34%; padding-inline-end: 20px; font-weight: 700; }
+  ul { padding-inline-start: 20px; margin: 0; }
+  li a { display: inline-block; padding-block: 5px; color: inherit; text-decoration: underline; }
+  .updated { margin-top: 40px; font-size: 14px; }
+</style>

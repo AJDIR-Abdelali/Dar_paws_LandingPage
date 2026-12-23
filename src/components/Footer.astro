@@ -4,6 +4,7 @@ import logo from '../assets/logo.png';
 import PlayBadge from './PlayBadge.astro';
 import { SOCIAL, SUPPORT_EMAIL, t, base, type Lang } from '../i18n/ui';
 import { OPERATOR } from '../i18n/terms';
+import { about, ABOUT_PATH } from '../i18n/about';
 interface Props { lang: Lang }
 const { lang } = Astro.props;
 const s = t(lang);
@@ -31,6 +32,7 @@ const icons: Record<(typeof SOCIAL)[number]['name'], string> = {
     </div>
     <div>
       <h4>{s.footer.product}</h4>
+      <a href={`${base(lang)}${ABOUT_PATH}`}>{about[lang].link}</a>
       <a href={`${home}#features`}>{s.nav.features}</a>
       <a href={`${home}#how`}>{s.nav.how}</a>
       <a href={`${home}#caretakers`}>{s.nav.caretakers}</a>
