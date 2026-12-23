@@ -32,7 +32,7 @@ const check = `<svg viewBox="0 0 20 20" width="20" height="20" aria-hidden="true
     </div>
     <div class="hero-visual" data-reveal data-delay="2">
       <div class="glow" aria-hidden="true"></div>
-      <Phone src={home} alt="" eager class="hero-phone" />
+      <Phone src={home} alt={`DarPaws – ${s.hero.title}`} eager class="hero-phone" />
       <div class="float float-a" aria-hidden="true">
         <span class="float-icon">💉</span>
         <span><b>{s.hero.float.vaccine.title}</b><small>{s.hero.float.vaccine.text}</small></span>
@@ -56,7 +56,7 @@ const check = `<svg viewBox="0 0 20 20" width="20" height="20" aria-hidden="true
     {s.features.rows.map((row, i) => (
       <div class:list={['feature', { flip: i % 2 === 1 }]}>
         <div class="feature-visual" data-reveal>
-          <Phone src={shot(row.key)} alt="" />
+          <Phone src={shot(row.key)} alt={`DarPaws – ${row.title}`} />
         </div>
         <div class="feature-copy" data-reveal data-delay="1">
           <span class="feature-num">0{i + 1}</span>

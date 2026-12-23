@@ -9,10 +9,10 @@ const s = t(lang);
 const photo = blogPhoto(postSlug(post));
 ---
 <a class="card" href={`${base(lang)}/blog/${postSlug(post)}/`}>
-  <div class="art" aria-hidden="true">
+  <div class="art">
     {photo
-      ? <img src={photo.card.src} srcset={photo.card.srcset} sizes="(max-width: 600px) 92vw, (max-width: 960px) 46vw, 390px" width="640" height="360" alt="" loading="lazy" decoding="async" />
-      : <span>{post.data.emoji}</span>}
+      ? <img src={photo.card.src} srcset={photo.card.srcset} sizes="(max-width: 600px) 92vw, (max-width: 960px) 46vw, 390px" width="640" height="360" alt={photo.alt[lang]} loading="lazy" decoding="async" />
+      : <span aria-hidden="true">{post.data.emoji}</span>}
   </div>
   <div class="body">
     <time datetime={post.data.date.toISOString()}>{formatDate(post.data.date, lang)}</time>

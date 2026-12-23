@@ -1,6 +1,13 @@
 export const PLAY_URL = 'https://play.google.com/store/apps/details?id=ma.darpaws.app';
 export const API_URL = 'https://darpaws-api.onrender.com';
 export const SUPPORT_EMAIL = 'darpaws2026@gmail.com';
+/** Our pages, linked in the footer and given to Google (sameAs) */
+export const SOCIAL = [
+  { name: 'Instagram', url: 'https://www.instagram.com/dar_paws/' },
+  { name: 'TikTok', url: 'https://www.tiktok.com/@darpaws' },
+  { name: 'YouTube', url: 'https://www.youtube.com/@darpaws' },
+  { name: 'Facebook', url: 'https://www.facebook.com/profile.php?id=1410189922183181' },
+] as const;
 
 export type Lang = 'fr' | 'en' | 'ar';
 export const LANGS: Lang[] = ['fr', 'en', 'ar'];
