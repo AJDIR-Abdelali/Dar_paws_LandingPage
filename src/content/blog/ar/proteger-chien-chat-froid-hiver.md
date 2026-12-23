@@ -75,12 +75,12 @@ emoji: "❄️"
 
 ## هل ستسافر في عطلة الشتاء؟
 
-الحيوان الذي يُترك وحده في منزل بارد يتألّم بسرعة. على **DarPaws**، اعثر على مربٍّ قريب منك لزيارة أو رعاية أو إيواء، مع الأسعار واضحة قبل الحجز.
+الحيوان الذي يُترك وحده في منزل بارد يتألّم بسرعة. على **DarPaws**، اعثر على pet sitter قريب منك لزيارة أو رعاية أو إيواء، مع الأسعار واضحة قبل الحجز.
 
 اقرأ أيضاً: [السفر بدون حيوانك الأليف](/ar/blog/partir-en-voyage-sans-son-animal) · [البراغيث والقراد طوال السنة](/ar/blog/puces-tiques-chien-chat) · [سعر استشارة البيطري](/ar/blog/prix-consultation-veterinaire-maroc)
 
 ---
 
-**مربٍّ موثوق قريب منك.** [حمّل DarPaws مجاناً على Google Play](https://play.google.com/store/apps/details?id=ma.darpaws.app).
+**Pet sitter موثوق قريب منك.** [حمّل DarPaws مجاناً على Google Play](https://play.google.com/store/apps/details?id=ma.darpaws.app).
 
 *هذا المقال للمعلومات العامة فقط، ولا يعوّض نصيحة طبيبك البيطري.*

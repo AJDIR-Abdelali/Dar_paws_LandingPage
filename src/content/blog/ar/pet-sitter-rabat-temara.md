@@ -59,4 +59,4 @@ emoji: "🏙️"
 
 ---
 
-**pet sitters قريبون منك، في الرباط وتمارة وفي كل المغرب.** [حمّل DarPaws مجاناً](https://www.darpaws.app/go/blog).
+**Pet sitters قريبون منك، في الرباط وتمارة وفي كل المغرب.** [حمّل DarPaws مجاناً](https://www.darpaws.app/go/blog).

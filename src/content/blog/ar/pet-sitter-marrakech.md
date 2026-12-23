@@ -61,4 +61,4 @@ emoji: "🌴"
 
 ---
 
-**pet sitters قربك، في مراكش وفي كل المغرب.** [حمّل DarPaws مجاناً](https://www.darpaws.app/go/blog).
+**Pet sitters قربك، في مراكش وفي كل المغرب.** [حمّل DarPaws مجاناً](https://www.darpaws.app/go/blog).
