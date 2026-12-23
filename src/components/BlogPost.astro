@@ -3,11 +3,14 @@ import Base from '../layouts/Base.astro';
 import PlayBadge from './PlayBadge.astro';
 import { render, type CollectionEntry } from 'astro:content';
 import PostCard from './PostCard.astro';
-import { formatDate, getPosts, relatedPosts } from '../lib/blog';
+import { formatDate, getPosts, postSlug, relatedPosts } from '../lib/blog';
+import { blogPhoto } from '../lib/photos';
 import { t, base, type Lang } from '../i18n/ui';
 interface Props { lang: Lang; post: CollectionEntry<'blog'> }
 const { lang, post } = Astro.props;
 const s = t(lang);
+const photo = blogPhoto(postSlug(post));
+const shareImage = photo?.share ?? '/og-image.jpg';
 const { Content } = await render(post);
 const related = relatedPosts(post, await getPosts(lang));
 const url = new URL(Astro.url.pathname.endsWith('/') ? Astro.url.pathname : `${Astro.url.pathname}/`, Astro.site).href;
@@ -18,7 +21,7 @@ const pageTitle = seoTitle.length <= 50 ? `${seoTitle} — DarPaws` : seoTitle;
 const jsonLd = [
   { '@type': 'BlogPosting', headline: post.data.title, description: post.data.description, inLanguage: lang,
     datePublished: post.data.date.toISOString(), dateModified: post.data.date.toISOString(), url, mainEntityOfPage: url,
-    image: new URL('/og-image.jpg', Astro.site).href,
+    image: new URL(shareImage, Astro.site).href,
     author: { '@type': 'Organization', name: 'DarPaws', url: new URL('/', Astro.site).href },
     publisher: { '@type': 'Organization', name: 'DarPaws', logo: { '@type': 'ImageObject', url: new URL('/favicon.png', Astro.site).href } } },
   { '@type': 'BreadcrumbList', itemListElement: [
@@ -27,7 +30,7 @@ const jsonLd = [
     { '@type': 'ListItem', position: 3, name: post.data.title, item: url } ] },
 ];
 ---
-<Base lang={lang} title={pageTitle} description={post.data.description} ogType="article" jsonLd={jsonLd}>
+<Base lang={lang} title={pageTitle} description={post.data.description} ogType="article" ogImage={shareImage} jsonLd={jsonLd}>
   <article class="article">
     <div class="container narrow">
       <a class="back" href={`${base(lang)}/blog/`}>
@@ -38,7 +41,9 @@ const jsonLd = [
         <h1>{post.data.title}</h1>
         <p class="lead">{post.data.description}</p>
       </header>
-      <div class="cover" aria-hidden="true">{post.data.emoji}</div>
+      {photo
+        ? <img class="photo" src={photo.cover.src} srcset={photo.cover.srcset} sizes="(max-width: 808px) 94vw, 760px" width="1200" height="675" alt={photo.alt[lang]} fetchpriority="high" />
+        : <div class="cover" aria-hidden="true">{post.data.emoji}</div>}
       <div class="prose"><Content /></div>
       <aside class="cta">
         <div>
@@ -63,6 +68,7 @@ const jsonLd = [
   .head { margin-top: 32px; }
   time { color: var(--muted); font-weight: 600; font-size: 15px; }
   h1 { font-size: clamp(34px, 5vw, 54px); margin-top: 12px; }
+  .photo { display: block; width: 100%; height: auto; aspect-ratio: 16 / 9; object-fit: cover; margin: 40px 0; border-radius: var(--radius-lg); }
   .cover { margin: 40px 0; aspect-ratio: 21 / 9; border-radius: var(--radius-lg); display: grid; place-items: center; font-size: clamp(64px, 10vw, 112px); background: linear-gradient(135deg, #FFE7E2, #FFF4DE); }
 
   .prose { font-size: 18px; line-height: 1.75; color: var(--ink); }

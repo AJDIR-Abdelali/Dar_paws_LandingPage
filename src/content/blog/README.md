@@ -22,3 +22,13 @@
    Three related articles are added under each article automatically.
 4. Commit and push to `main`. Render rebuilds the site and the article is online in ~1 minute
    (home page "Blog" section, the blog list, and the sitemap).
+
+## Photo of an article
+
+One photo per article, shared by the 3 languages:
+
+1. Choose a free photo on pexels.com and crop it to 1600 x 900 (JPEG).
+2. Name it `darpaws-blog-<slug>.jpg` and upload it to Cloudinary, folder `darpaws-blog`.
+3. Add a line in `src/data/blogPhotos.ts`: Pexels number + short description in fr, en and ar.
+
+Without a photo, the article shows its `emoji`.
