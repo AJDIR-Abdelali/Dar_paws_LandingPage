@@ -38,7 +38,7 @@ After several serious attacks (including a tragedy in Tangier in April 2026), so
 All other dogs are allowed, but **the owner is responsible**. Good habits:
 
 - **Rabies vaccine** up to date, with the health booklet.
-- **Lead in town**, and a muzzle if your dog is nervous with strangers.
+- **Lead and muzzle** in the street, shared areas of buildings and public places: law 56-12 (article 4) asks for them for **every dog**, with a fine of 200 to 500 DH (article 10).
 - **Training** from an early age: recall, loose-lead walking, socialisation (see our [dog training basics](/en/blog/education-canine-bases/)).
 - **Never alone with a young child**, whatever the breed.
 - **Registration**: the new law 19-25 plans to register animals. Keep your documents up to date.
@@ -51,7 +51,7 @@ The **beldi** dog (the Moroccan dog) is tough, suited to the climate and often v
 
 - 6 breeds are banned: Pitbull, American Staffordshire, Staffordshire Bull Terrier, Mastiff, Boerboel, Tosa.
 - Keeping, breeding, training or importing them is forbidden. No licence possible.
-- For every dog: rabies vaccine, lead, training and supervision.
+- For every dog: rabies vaccine, lead, muzzle, training and supervision.
 
 *Sources: law 56-12 and decree 2-18-456 (Ministry of Justice Adala portal); Hespress, Bladi, Afrik.com (2021-2026). This article informs; it is not legal advice.*
 

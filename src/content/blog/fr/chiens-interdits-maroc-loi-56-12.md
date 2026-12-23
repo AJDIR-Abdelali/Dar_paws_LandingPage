@@ -38,7 +38,7 @@ Après plusieurs accidents graves (dont un drame à Tanger en avril 2026), certa
 Tous les autres chiens sont autorisés, mais **le propriétaire reste responsable**. Les bons réflexes :
 
 - **Vaccin contre la rage** à jour, avec le carnet de santé.
-- **Laisse en ville**, et muselière si votre chien est nerveux avec les inconnus.
+- **Laisse et muselière** dans la rue, les parties communes des immeubles et les lieux publics : la loi 56-12 (article 4) les demande pour **tous les chiens**, avec une amende de 200 à 500 DH (article 10).
 - **Éducation** dès le plus jeune âge : rappel, marche en laisse, socialisation (voir notre guide [éducation canine : les bases](/blog/education-canine-bases/)).
 - **Jamais seul avec un jeune enfant**, quelle que soit la race.
 - **Identification** : la nouvelle loi 19-25 prévoit un enregistrement des animaux. Gardez vos documents à jour.
@@ -51,7 +51,7 @@ Le chien **beldi** (chien marocain) est robuste, adapté au climat et souvent tr
 
 - 6 races sont interdites : Pitbull, American Staffordshire, Staffordshire Bull Terrier, Mastiff, Boerboel, Tosa.
 - Interdit de les détenir, élever, dresser ou importer. Pas de permis possible.
-- Pour tous les chiens : vaccin antirabique, laisse, éducation et surveillance.
+- Pour tous les chiens : vaccin antirabique, laisse, muselière, éducation et surveillance.
 
 *Sources : loi 56-12 et décret 2-18-456 (portail Adala du ministère de la Justice) ; Hespress, Bladi, Afrik.com (2021-2026). Cet article informe, il ne remplace pas un avis juridique.*
 
