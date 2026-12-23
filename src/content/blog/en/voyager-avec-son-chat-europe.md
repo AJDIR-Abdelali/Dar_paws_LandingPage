@@ -1,6 +1,7 @@
 ---
 title: "Travelling with your cat or dog from Morocco to Europe: steps and timings"
-description: "Microchip, rabies vaccine, antibody titre test, health certificate: the steps in the right order to travel from Morocco to France or Europe with your pet, without problems on arrival."
+seoTitle: "Travelling with a cat or dog from Morocco to Europe"
+description: "Microchip, rabies vaccine, antibody titre test, health certificate: the steps, in the right order, to travel from Morocco to Europe with your pet."
 date: 2026-12-22
 emoji: "✈️"
 ---

@@ -1,6 +1,7 @@
 ---
 title: "Chiens interdits au Maroc : la liste des races et ce que dit la loi 56-12"
-description: "Pitbull, Staffordshire, Mastiff, Boerboel, Tosa : quelles races de chiens sont interdites au Maroc, ce que prévoit la loi 56-12 et comment vivre en sécurité avec n'importe quel chien."
+seoTitle: "Chiens interdits au Maroc : liste des races (loi 56-12)"
+description: "Pitbull, Staffordshire, Mastiff, Boerboel, Tosa : quelles races de chiens sont interdites au Maroc, et ce que prévoit la loi 56-12."
 date: 2026-12-17
 emoji: "🚫"
 ---

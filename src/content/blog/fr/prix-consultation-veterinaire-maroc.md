@@ -1,6 +1,7 @@
 ---
 title: "Prix d'une consultation vétérinaire au Maroc : ce qu'il faut savoir en 2026"
-description: "Combien coûte une consultation chez le vétérinaire au Maroc ? Prix indicatifs 2026, urgences, vaccins, et conseils pour bien préparer la visite de votre chien ou chat."
+seoTitle: "Prix d'une consultation vétérinaire au Maroc (2026)"
+description: "Combien coûte une consultation chez le vétérinaire au Maroc ? Prix indicatifs 2026, urgences, vaccins et conseils pour bien préparer la visite."
 date: 2026-10-18
 emoji: "🏥"
 ---

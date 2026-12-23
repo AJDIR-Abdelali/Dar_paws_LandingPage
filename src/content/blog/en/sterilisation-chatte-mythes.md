@@ -1,6 +1,6 @@
 ---
 title: "Spaying your cat: 7 myths to forget"
-description: "\"She should have one litter first\", \"she will get fat\", \"the pill is enough\"… The real answers about spaying a female cat, so you can decide with your vet."
+description: "\"She should have one litter first\", \"she will get fat\", \"the pill is enough\"… The real answers about spaying your female cat."
 date: 2026-12-30
 emoji: "🐱"
 ---

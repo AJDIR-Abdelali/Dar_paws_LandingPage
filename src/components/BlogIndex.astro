@@ -8,7 +8,7 @@ const { lang } = Astro.props;
 const s = t(lang);
 const posts = await getPosts(lang);
 ---
-<Base lang={lang} title={`${s.blog.pageTitle} — DarPaws`} description={s.blog.pageText}>
+<Base lang={lang} title={`${s.blog.pageTitle} — DarPaws`} description={s.blog.pageMeta}>
   <section class="section top">
     <div class="container">
       <div class="section-head" data-reveal>

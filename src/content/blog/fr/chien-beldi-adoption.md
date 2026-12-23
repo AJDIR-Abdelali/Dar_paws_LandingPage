@@ -1,6 +1,6 @@
 ---
 title: "Le chien beldi : caractère, soins et pourquoi l'adopter"
-description: "Robuste, intelligent, adapté au climat : tout savoir sur le chien beldi marocain, son caractère, sa santé, son éducation et comment l'adopter de façon responsable."
+description: "Robuste, intelligent, adapté au climat : tout savoir sur le chien beldi marocain, son caractère, sa santé, son éducation et comment bien l'adopter."
 date: 2026-12-24
 emoji: "🐕"
 ---

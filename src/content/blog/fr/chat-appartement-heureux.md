@@ -1,6 +1,6 @@
 ---
 title: "Chat d'appartement : 8 gestes pour qu'il soit heureux"
-description: "Un chat peut être très heureux en appartement s'il a de quoi grimper, griffer, jouer et observer. Litière, jeux, hauteur, fenêtres sécurisées : nos conseils simples."
+description: "Un chat peut être très heureux en appartement s'il peut grimper, griffer, jouer et observer. Litière, jeux, fenêtres sécurisées : nos conseils simples."
 date: 2026-12-26
 emoji: "🏠"
 ---

@@ -1,5 +1,6 @@
 ---
 title: "Pet sitter in Casablanca: how much does it cost and how to choose?"
+seoTitle: "Pet sitter in Casablanca: prices and how to choose"
 description: "Home visits, dog walking, boarding: what does a pet sitter cost in Casablanca in 2026? What changes the price and how to find someone trustworthy near you."
 date: 2026-10-21
 emoji: "💰"

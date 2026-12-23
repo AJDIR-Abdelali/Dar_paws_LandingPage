@@ -1,6 +1,7 @@
 ---
 title: "Pet sitter à Marrakech : trouver une garde de confiance pour votre chien ou chat"
-description: "Promenade, visite à domicile, garde de nuit : comment trouver un pet sitter de confiance à Marrakech, ce qui fait varier le prix, et comment protéger votre animal de la chaleur."
+seoTitle: "Pet sitter à Marrakech : trouver une garde de confiance"
+description: "Promenade, visite à domicile, garde de nuit : trouver un pet sitter de confiance à Marrakech, comprendre les prix et protéger l'animal de la chaleur."
 date: 2026-12-27
 emoji: "🌴"
 ---

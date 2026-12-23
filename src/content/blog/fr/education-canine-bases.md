@@ -1,5 +1,6 @@
 ---
 title: "Éducation canine : les bases pour un chien heureux et bien élevé"
+seoTitle: "Éducation canine : les bases pour bien commencer"
 description: "Assis, rappel, marche en laisse, solitude : les bases de l'éducation canine positive, les erreurs à éviter et quand faire appel à un éducateur canin."
 date: 2026-10-30
 emoji: "🎓"

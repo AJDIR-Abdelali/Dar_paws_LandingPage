@@ -1,5 +1,6 @@
 ---
 title: "Partir en voyage sans son animal : la checklist pour partir serein"
+seoTitle: "Partir en voyage sans son animal : la checklist"
 description: "Vaccins, routine, pet-sitter de confiance… Les étapes simples pour laisser votre chien ou votre chat entre de bonnes mains pendant vos vacances."
 date: 2026-10-23
 emoji: "🧳"

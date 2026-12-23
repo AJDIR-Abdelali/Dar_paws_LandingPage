@@ -1,5 +1,6 @@
 ---
 title: "My dog barks and destroys everything when I leave: separation anxiety"
+seoTitle: "Dog separation anxiety: barking when you leave"
 description: "Barking, scratched doors, accidents in the house: how to recognise separation anxiety in dogs and help yours, step by step, to stay home alone calmly."
 date: 2026-11-04
 emoji: "🏠"

@@ -1,6 +1,6 @@
 ---
 title: "Le chat de rue marocain : santé, soins et adoption"
-description: "Robuste et attachant, le chat de rue marocain fait un excellent compagnon. Visite chez le vétérinaire, vaccins, vermifuge, stérilisation, premiers jours : le guide pour l'adopter."
+description: "Le chat de rue marocain fait un excellent compagnon. Vétérinaire, vaccins, vermifuge, stérilisation, premiers jours : le guide pour bien l'adopter."
 date: 2026-12-25
 emoji: "🐈"
 ---

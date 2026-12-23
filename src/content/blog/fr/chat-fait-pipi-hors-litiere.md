@@ -1,5 +1,6 @@
 ---
 title: "Mon chat fait pipi en dehors de sa litière : pourquoi et que faire ?"
+seoTitle: "Mon chat fait pipi hors de sa litière : que faire ?"
 description: "Cystite, litière sale, stress, marquage : les vraies causes quand un chat fait pipi à côté de la litière, l'urgence à ne pas rater, et les solutions simples."
 date: 2026-11-02
 emoji: "🐈"

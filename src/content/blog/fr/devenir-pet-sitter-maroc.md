@@ -1,6 +1,7 @@
 ---
 title: "Devenir pet-sitter au Maroc : gagner de l'argent depuis chez soi avec les animaux"
-description: "Vous aimez les animaux ? Comment devenir pet-sitter au Maroc, quels services proposer, fixer ses prix, trouver ses premiers clients et travailler depuis chez vous."
+seoTitle: "Devenir pet-sitter au Maroc et gagner de l'argent"
+description: "Comment devenir pet-sitter au Maroc : quels services proposer, fixer ses prix, trouver ses premiers clients et travailler depuis chez vous."
 date: 2026-10-31
 emoji: "🏡"
 ---

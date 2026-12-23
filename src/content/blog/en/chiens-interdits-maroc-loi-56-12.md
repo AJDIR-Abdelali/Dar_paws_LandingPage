@@ -1,5 +1,6 @@
 ---
 title: "Banned dog breeds in Morocco: the list and what law 56-12 says"
+seoTitle: "Banned dog breeds in Morocco: the list (law 56-12)"
 description: "Pitbull, Staffordshire, Mastiff, Boerboel, Tosa: which dog breeds are banned in Morocco, what law 56-12 says, and how to live safely with any dog."
 date: 2026-12-17
 emoji: "🚫"

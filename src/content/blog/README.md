@@ -10,6 +10,7 @@
    ```
    ---
    title: "Le titre de l'article"
+   seoTitle: "Titre court"   # optional, max 60 characters: the title Google shows when `title` is long
    description: "Une phrase pour Google et le partage sur WhatsApp/Facebook"
    date: 2026-11-05
    emoji: "🐱"          # big picture on the card and at the top of the article

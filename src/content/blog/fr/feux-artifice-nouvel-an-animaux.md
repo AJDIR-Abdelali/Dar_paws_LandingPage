@@ -1,6 +1,7 @@
 ---
 title: "Pétards et feux d'artifice du Nouvel An : comment protéger votre chien et votre chat"
-description: "Tremblements, cachette, fuite : les pétards font très peur aux animaux. Les gestes à faire avant, pendant et après la nuit du Nouvel An pour protéger votre chien et votre chat."
+seoTitle: "Pétards du Nouvel An : protéger son chien et son chat"
+description: "Les pétards font très peur aux animaux. Les gestes à faire avant, pendant et après la nuit du Nouvel An pour protéger votre chien et votre chat."
 date: 2026-12-23
 emoji: "🎆"
 ---

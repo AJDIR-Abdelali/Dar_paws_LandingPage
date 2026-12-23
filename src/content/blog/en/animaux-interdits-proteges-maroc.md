@@ -1,6 +1,7 @@
 ---
 title: "Protected wild animals in Morocco: the ones you can't keep at home"
-description: "Barbary macaque, spur-thighed tortoise, chameleon, snakes, wild birds: which animals are protected in Morocco, what law 29-05 says and why they don't belong at home."
+seoTitle: "Protected wild animals in Morocco you can't keep"
+description: "Barbary macaque, spur-thighed tortoise, chameleon, snakes: which animals are protected in Morocco, what law 29-05 says and why not to keep them."
 date: 2026-12-18
 emoji: "🦎"
 ---

@@ -1,5 +1,6 @@
 ---
 title: "Coup de chaleur chez le chien et le chat : signes et bons réflexes"
+seoTitle: "Coup de chaleur du chien et du chat : que faire ?"
 description: "L'été au Maroc peut être dangereux pour votre animal. Comment reconnaître un coup de chaleur chez le chien ou le chat, les gestes d'urgence et comment l'éviter."
 date: 2026-10-28
 emoji: "☀️"

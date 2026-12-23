@@ -1,6 +1,6 @@
 ---
 title: "Pension pour chien ou pet-sitter à domicile : que choisir ?"
-description: "Pension canine, garde chez un pet-sitter ou visites à la maison : avantages, inconvénients et conseils pour choisir la meilleure solution pour votre chien ou votre chat."
+description: "Pension canine, pet-sitter ou visites à la maison : avantages, inconvénients et conseils pour choisir la meilleure garde pour votre chien ou chat."
 date: 2026-10-22
 emoji: "🏠"
 ---

@@ -1,5 +1,6 @@
 ---
 title: "Vaccins du chat : le calendrier complet, même pour un chat d'appartement"
+seoTitle: "Calendrier vaccinal du chat : le guide complet"
 description: "Typhus, coryza, leucose, rage : quels vaccins pour votre chat et à quel âge ? Calendrier du chaton, rappels et conseils pour un chat qui ne sort pas."
 date: 2026-10-20
 emoji: "🐱"

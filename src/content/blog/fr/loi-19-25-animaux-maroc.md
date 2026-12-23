@@ -1,6 +1,7 @@
 ---
 title: "Loi 19-25 : ce qui change pour les propriétaires de chiens et de chats au Maroc"
-description: "Enregistrement sur une plateforme, numéro d'identification, carnet de santé, déclaration de perte, abandon, nourrir les animaux errants : ce que la loi 19-25 demande aux propriétaires."
+seoTitle: "Loi 19-25 au Maroc : ce qui change pour votre animal"
+description: "Enregistrement, numéro d'identification, carnet de santé, déclaration de perte, abandon : ce que la loi 19-25 demande aux propriétaires d'animaux."
 date: 2026-12-19
 emoji: "📘"
 ---

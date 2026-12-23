@@ -1,5 +1,6 @@
 ---
 title: "Dogs and cats in winter: how to protect them from the cold in Morocco"
+seoTitle: "How to protect dogs and cats from the cold in winter"
 description: "Cold nights, rain, snow in Ifrane, the kanoun and the car engine: simple steps to keep your dog or cat warm and safe this winter."
 date: 2026-11-05
 emoji: "❄️"

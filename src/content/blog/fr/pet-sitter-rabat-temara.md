@@ -1,6 +1,7 @@
 ---
 title: "Pet sitter à Rabat et Témara : comment trouver une garde de confiance pour votre chien ou chat"
-description: "Promenade, visite à domicile, garde de nuit : comment trouver un pet sitter de confiance à Rabat, Salé et Témara, ce qui fait varier le prix et les questions à poser."
+seoTitle: "Pet sitter à Rabat et Témara : une garde de confiance"
+description: "Promenade, visite à domicile, garde de nuit : trouver un pet sitter de confiance à Rabat, Salé et Témara, les prix et les questions à poser."
 date: 2026-12-20
 emoji: "🏙️"
 ---

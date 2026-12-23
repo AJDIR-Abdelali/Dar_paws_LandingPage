@@ -9,7 +9,7 @@ export const LANG_LABELS: Record<Lang, string> = { fr: 'FR', en: 'EN', ar: 'عر
 const fr = {
   dir: 'ltr',
   meta: {
-    title: 'DarPaws — Vos animaux entre de bonnes mains',
+    title: 'DarPaws — Pet sitter à Casablanca et santé animale',
     description: 'Suivez la santé de vos animaux et trouvez un pet-sitter de confiance près de chez vous à Casablanca. Gratuit sur Google Play.',
   },
   nav: { features: 'Fonctionnalités', how: 'Comment ça marche', caretakers: 'Devenir pet‑sitter', blog: 'Blog', faq: 'FAQ' },
@@ -120,6 +120,7 @@ const fr = {
     back: 'Tous les articles',
     pageTitle: 'Le blog DarPaws',
     pageText: 'Conseils pratiques pour prendre soin de vos animaux au Maroc.',
+    pageMeta: 'Santé, vaccins, prix, lois et garde : des conseils pratiques et gratuits pour prendre soin de votre chien ou de votre chat au Maroc.',
   },
   final: {
     title: 'Prêt à faire plaisir à votre compagnon ?',
@@ -141,8 +142,8 @@ const fr = {
 const ar: typeof fr = {
   dir: 'rtl',
   meta: {
-    title: 'DarPaws — حيواناتك في أيدٍ أمينة',
-    description: 'تابع صحة حيواناتك واعثر على مربٍّ موثوق بالقرب منك في الدار البيضاء. مجاني على Google Play.',
+    title: 'DarPaws — Pet sitter في الدار البيضاء وصحة حيوانك',
+    description: 'تابع صحة حيواناتك واعثر على pet sitter موثوق بالقرب منك في الدار البيضاء. مجاني على Google Play.',
   },
   nav: { features: 'المميزات', how: 'كيف يعمل', caretakers: 'كن مربّياً', blog: 'المدونة', faq: 'أسئلة شائعة' },
   download: 'حمّل التطبيق',
@@ -252,6 +253,7 @@ const ar: typeof fr = {
     back: 'كل المقالات',
     pageTitle: 'مدونة DarPaws',
     pageText: 'نصائح عملية للعناية بحيواناتك في المغرب.',
+    pageMeta: 'الصحة، التلقيح، الأسعار، القوانين والرعاية: نصائح عملية ومجانية للعناية بكلبك أو قطك في المغرب.',
   },
   final: {
     title: 'مستعد لإسعاد رفيقك؟',
@@ -273,7 +275,7 @@ const ar: typeof fr = {
 const en: typeof fr = {
   dir: 'ltr',
   meta: {
-    title: 'DarPaws — Your pets in good hands',
+    title: 'DarPaws — Pet sitters in Casablanca & pet health',
     description: 'Track your pets’ health and find a trusted pet sitter near you in Casablanca. Free on Google Play.',
   },
   nav: { features: 'Features', how: 'How it works', caretakers: 'Become a sitter', blog: 'Blog', faq: 'FAQ' },
@@ -384,6 +386,7 @@ const en: typeof fr = {
     back: 'All articles',
     pageTitle: 'The DarPaws blog',
     pageText: 'Practical tips for caring for your pets in Morocco.',
+    pageMeta: 'Health, vaccines, prices, laws and pet sitting: free practical tips for taking care of your dog or cat in Morocco.',
   },
   final: {
     title: 'Ready to make your companion happy?',

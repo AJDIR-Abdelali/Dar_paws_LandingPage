@@ -1,6 +1,6 @@
 ---
 title: "Stérilisation de la chatte : 7 idées reçues à oublier"
-description: "« Elle doit avoir une portée avant », « elle va grossir », « la pilule suffit »… Les vraies réponses sur la stérilisation de la chatte, pour décider avec votre vétérinaire."
+description: "« Elle doit avoir une portée avant », « elle va grossir », « la pilule suffit »… Les vraies réponses sur la stérilisation de la chatte."
 date: 2026-12-30
 emoji: "🐱"
 ---

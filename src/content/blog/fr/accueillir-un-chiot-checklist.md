@@ -1,5 +1,6 @@
 ---
 title: "Accueillir un chiot : la checklist complète pour bien commencer"
+seoTitle: "Accueillir un chiot : la checklist complète"
 description: "Matériel, premiers jours, vaccins, propreté, socialisation : tout ce qu'il faut préparer et savoir avant l'arrivée de votre chiot à la maison."
 date: 2026-10-30
 emoji: "🐕"

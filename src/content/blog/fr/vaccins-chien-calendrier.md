@@ -1,5 +1,6 @@
 ---
 title: "Vaccins du chien : le calendrier complet, du chiot à l'adulte"
+seoTitle: "Calendrier vaccinal du chien : du chiot à l'adulte"
 description: "Quels vaccins pour votre chien et à quel âge ? Calendrier du chiot, rappels annuels, vaccin contre la rage au Maroc : le guide simple pour protéger votre chien."
 date: 2026-10-19
 emoji: "🐶"

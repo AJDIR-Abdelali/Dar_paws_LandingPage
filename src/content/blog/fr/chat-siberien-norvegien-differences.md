@@ -1,6 +1,7 @@
 ---
 title: "Chat sibérien ou norvégien : comment les différencier (et vivent-ils bien au Maroc ?)"
-description: "Tête, profil, poil, caractère, entretien : les vraies différences entre le chat sibérien et le chat des forêts norvégiennes, et les précautions à prendre avec la chaleur au Maroc."
+seoTitle: "Chat sibérien ou norvégien : comment les différencier ?"
+description: "Tête, profil, poil, caractère : les vraies différences entre le chat sibérien et le norvégien, et les précautions à prendre avec la chaleur au Maroc."
 date: 2026-12-21
 emoji: "🐈"
 ---

@@ -1,5 +1,6 @@
 ---
 title: "Travelling without your pet: a simple checklist for peace of mind"
+seoTitle: "Travelling without your pet: a simple checklist"
 description: "Vaccinations, routine, a trusted pet sitter… Simple steps to leave your dog or cat in good hands while you’re away."
 date: 2026-10-23
 emoji: "🧳"

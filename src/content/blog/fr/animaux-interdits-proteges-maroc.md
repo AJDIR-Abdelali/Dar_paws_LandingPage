@@ -1,6 +1,7 @@
 ---
 title: "Animaux sauvages protégés au Maroc : ceux que vous ne pouvez pas garder chez vous"
-description: "Singe magot, tortue mauresque, caméléon, serpents, oiseaux sauvages : quels animaux sont protégés au Maroc, ce que dit la loi 29-05 et pourquoi il ne faut pas les garder à la maison."
+seoTitle: "Animaux protégés au Maroc : interdits à la maison"
+description: "Singe magot, tortue mauresque, caméléon, serpents : quels animaux sont protégés au Maroc, ce que dit la loi 29-05 et pourquoi ne pas les garder chez soi."
 date: 2026-12-18
 emoji: "🦎"
 ---

@@ -1,5 +1,6 @@
 ---
 title: "The beldi dog: temperament, care and why you should adopt one"
+seoTitle: "The beldi dog: temperament, care and adoption"
 description: "Tough, smart and suited to the climate: everything about Morocco's beldi dog, its temperament, health, training and how to adopt one responsibly."
 date: 2026-12-24
 emoji: "🐕"

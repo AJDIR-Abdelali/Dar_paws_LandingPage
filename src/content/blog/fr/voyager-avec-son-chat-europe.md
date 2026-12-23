@@ -1,6 +1,7 @@
 ---
 title: "Voyager avec son chat ou son chien du Maroc vers l'Europe : les étapes et les délais"
-description: "Puce, vaccin antirabique, titrage des anticorps, certificat sanitaire : les étapes dans le bon ordre pour voyager du Maroc vers la France ou l'Europe avec son animal, sans blocage à l'arrivée."
+seoTitle: "Voyager avec son chat ou chien du Maroc vers l'Europe"
+description: "Puce, vaccin antirabique, titrage des anticorps, certificat sanitaire : les étapes, dans le bon ordre, pour voyager du Maroc vers l'Europe avec son animal."
 date: 2026-12-22
 emoji: "✈️"
 ---

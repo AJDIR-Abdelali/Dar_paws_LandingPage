@@ -1,5 +1,6 @@
 ---
 title: "Pet sitter in Marrakech: finding care you can trust for your dog or cat"
+seoTitle: "Pet sitter in Marrakech: how to find trusted care"
 description: "Walks, home visits, overnight care: how to find a trusted pet sitter in Marrakech, what changes the price, and how to protect your pet from the heat."
 date: 2026-12-27
 emoji: "🌴"

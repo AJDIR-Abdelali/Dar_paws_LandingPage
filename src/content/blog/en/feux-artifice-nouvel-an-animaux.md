@@ -1,5 +1,6 @@
 ---
 title: "New Year firecrackers and fireworks: how to protect your dog and cat"
+seoTitle: "New Year fireworks: how to protect your dog and cat"
 description: "Shaking, hiding, running away: firecrackers terrify animals. What to do before, during and after New Year's Eve to protect your dog and cat."
 date: 2026-12-23
 emoji: "🎆"

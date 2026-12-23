@@ -1,6 +1,7 @@
 ---
 title: "Stérilisation chat et chien au Maroc : prix 2026, âge idéal et déroulement"
-description: "Combien coûte la stérilisation d'un chat ou d'un chien au Maroc en 2026 ? Prix indicatifs, meilleur âge, déroulement de l'opération et soins après, expliqués simplement."
+seoTitle: "Prix stérilisation chat et chien au Maroc (2026)"
+description: "Combien coûte la stérilisation d'un chat ou d'un chien au Maroc en 2026 ? Prix indicatifs, meilleur âge, opération et soins après."
 date: 2026-10-17
 emoji: "🩺"
 ---

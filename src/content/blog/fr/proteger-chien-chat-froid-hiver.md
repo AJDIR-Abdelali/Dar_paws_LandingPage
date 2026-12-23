@@ -1,5 +1,6 @@
 ---
 title: "Chien et chat en hiver : comment les protéger du froid au Maroc"
+seoTitle: "Protéger son chien et son chat du froid au Maroc"
 description: "Nuits froides, pluie, neige à Ifrane, kanoun et moteur de voiture : les bons gestes pour garder votre chien ou votre chat au chaud et en sécurité cet hiver."
 date: 2026-11-05
 emoji: "❄️"

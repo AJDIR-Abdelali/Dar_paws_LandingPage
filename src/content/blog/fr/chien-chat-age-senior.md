@@ -1,5 +1,6 @@
 ---
 title: "Mon chien ou mon chat vieillit : comment prendre soin d'un animal senior"
+seoTitle: "Chien ou chat âgé : comment prendre soin d'un senior"
 description: "À partir de quel âge un animal est senior, les signes à surveiller, le bilan chez le vétérinaire, l'alimentation et une maison adaptée pour ses vieux jours."
 date: 2026-11-01
 emoji: "🕰️"

@@ -1,5 +1,6 @@
 ---
 title: "Puces et tiques chez le chien et le chat : comment les protéger toute l'année"
+seoTitle: "Puces et tiques du chien et du chat : que faire ?"
 description: "Puces, tiques, leishmaniose : les risques pour votre chien ou votre chat au Maroc, les traitements antiparasitaires, et les erreurs dangereuses à éviter."
 date: 2026-10-29
 emoji: "🦟"

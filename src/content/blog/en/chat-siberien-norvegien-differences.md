@@ -1,5 +1,6 @@
 ---
 title: "Siberian or Norwegian Forest cat: how to tell them apart (and do they cope in Morocco?)"
+seoTitle: "Siberian vs Norwegian Forest cat: how to tell them apart"
 description: "Head, profile, coat, temperament, grooming: the real differences between the Siberian and the Norwegian Forest cat, and how to protect them from Morocco's heat."
 date: 2026-12-21
 emoji: "🐈"

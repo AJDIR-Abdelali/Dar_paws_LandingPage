@@ -1,5 +1,6 @@
 ---
 title: "Aliments toxiques pour les chiens et les chats : la liste à connaître"
+seoTitle: "Aliments toxiques pour chien et chat : la liste"
 description: "Chocolat, raisins, oignon, xylitol, os cuits, thé… Les aliments dangereux pour votre chien ou votre chat, les symptômes et que faire en cas d'ingestion."
 date: 2026-10-27
 emoji: "🍫"

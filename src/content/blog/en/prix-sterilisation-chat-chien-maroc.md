@@ -1,5 +1,6 @@
 ---
 title: "Spaying and neutering in Morocco: 2026 prices, best age and what to expect"
+seoTitle: "Spaying and neutering prices in Morocco (2026)"
 description: "How much does it cost to spay or neuter a cat or dog in Morocco in 2026? Indicative prices, the best age, how the surgery works and aftercare, explained simply."
 date: 2026-10-17
 emoji: "🩺"

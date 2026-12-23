@@ -10,6 +10,9 @@ const s = t(lang);
 const { Content } = await render(post);
 const url = new URL(Astro.url.pathname.endsWith('/') ? Astro.url.pathname : `${Astro.url.pathname}/`, Astro.site).href;
 const blogUrl = new URL(`${base(lang)}/blog/`, Astro.site).href;
+// Google cuts titles after about 60 characters: only add the brand when it fits.
+const seoTitle = post.data.seoTitle ?? post.data.title;
+const pageTitle = seoTitle.length <= 50 ? `${seoTitle} — DarPaws` : seoTitle;
 const jsonLd = [
   { '@type': 'BlogPosting', headline: post.data.title, description: post.data.description, inLanguage: lang,
     datePublished: post.data.date.toISOString(), dateModified: post.data.date.toISOString(), url, mainEntityOfPage: url,
@@ -22,7 +25,7 @@ const jsonLd = [
     { '@type': 'ListItem', position: 3, name: post.data.title, item: url } ] },
 ];
 ---
-<Base lang={lang} title={`${post.data.title} — DarPaws`} description={post.data.description} ogType="article" jsonLd={jsonLd}>
+<Base lang={lang} title={pageTitle} description={post.data.description} ogType="article" jsonLd={jsonLd}>
   <article class="article">
     <div class="container narrow">
       <a class="back" href={`${base(lang)}/blog`}>

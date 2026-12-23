@@ -1,6 +1,7 @@
 ---
 title: "Pet-sitter à Casablanca : combien ça coûte et comment bien choisir ?"
-description: "Garde à domicile, promenade, pension : quels prix pour un pet-sitter à Casablanca en 2026 ? Ce qui fait varier le tarif et comment trouver une personne de confiance près de chez vous."
+seoTitle: "Pet-sitter à Casablanca : prix 2026 et conseils"
+description: "Garde à domicile, promenade, pension : les prix d'un pet-sitter à Casablanca en 2026, ce qui fait varier le tarif et comment bien choisir."
 date: 2026-10-21
 emoji: "💰"
 ---

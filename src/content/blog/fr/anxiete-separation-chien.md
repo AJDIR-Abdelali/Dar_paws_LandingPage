@@ -1,5 +1,6 @@
 ---
 title: "Mon chien aboie et détruit tout quand je pars : l'anxiété de séparation"
+seoTitle: "Mon chien aboie quand je pars : anxiété de séparation"
 description: "Aboiements, portes griffées, pipi dans la maison : comment reconnaître l'anxiété de séparation chez le chien et l'aider, pas à pas, à rester seul sereinement."
 date: 2026-11-04
 emoji: "🏠"

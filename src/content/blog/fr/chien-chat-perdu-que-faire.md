@@ -1,5 +1,6 @@
 ---
 title: "Chien ou chat perdu : que faire dans les premières 24 heures ?"
+seoTitle: "Chien ou chat perdu : que faire en premier ?"
 description: "Votre chien ou votre chat a disparu ? Les gestes à faire tout de suite, où chercher, comment prévenir le quartier et augmenter vos chances de le retrouver vite."
 date: 2026-10-26
 emoji: "🔴"

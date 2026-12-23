@@ -1,5 +1,6 @@
 ---
 title: "Combien donner à manger à son chien ou son chat ? Le guide simple"
+seoTitle: "Combien donner à manger à son chien ou son chat ?"
 description: "Quantité, nombre de repas, friandises, changement de croquettes, chat stérilisé : comment bien nourrir votre chien ou votre chat sans le faire grossir."
 date: 2026-11-03
 emoji: "🥣"

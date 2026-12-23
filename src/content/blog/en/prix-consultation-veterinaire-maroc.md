@@ -1,5 +1,6 @@
 ---
 title: "How much does a vet visit cost in Morocco? What to know in 2026"
+seoTitle: "Vet visit cost in Morocco: 2026 prices"
 description: "How much is a vet consultation in Morocco? Indicative 2026 prices, emergencies, vaccines, and tips to prepare your dog's or cat's visit."
 date: 2026-10-18
 emoji: "🏥"

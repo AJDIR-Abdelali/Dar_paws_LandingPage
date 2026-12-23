@@ -1,5 +1,6 @@
 ---
 title: "Pet sitter in Rabat and Temara: how to find trusted care for your dog or cat"
+seoTitle: "Pet sitter in Rabat and Temara: find trusted care"
 description: "Walks, home visits, overnight care: how to find a trusted pet sitter in Rabat, Salé and Temara, what affects the price and the questions to ask."
 date: 2026-12-20
 emoji: "🏙️"
