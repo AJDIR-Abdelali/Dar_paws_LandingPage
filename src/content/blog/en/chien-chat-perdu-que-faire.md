@@ -89,7 +89,7 @@ Check it for injuries, make sure it's eating and drinking, and visit the vet if 
 
 In the **Community** tab of DarPaws, post a **missing pet** notice with photos and the place of disappearance. DarPaws users **within 5 km** receive a notification right away. The notice appears on a map, and people who saw your pet can contact you. When you find it, mark the post as "found": photos are deleted automatically.
 
-Read also: [Adopting a dog or cat in Morocco](/en/blog/adopter-chien-chat-maroc) · [Travelling without your pet](/en/blog/partir-en-voyage-sans-son-animal) · [Spaying and neutering](/en/blog/prix-sterilisation-chat-chien-maroc)
+Read also: [Adopting a dog or cat in Morocco](/en/blog/adopter-chien-chat-maroc/) · [Travelling without your pet](/en/blog/partir-en-voyage-sans-son-animal/) · [Spaying and neutering](/en/blog/prix-sterilisation-chat-chien-maroc/)
 
 ---
 

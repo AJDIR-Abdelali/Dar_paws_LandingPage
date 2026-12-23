@@ -99,7 +99,7 @@ Oui, pour les chats et les petits chiens surtout, si votre logement est sûr et 
 **Combien peut-on gagner ?**
 Ça dépend de vos services, de vos prix et de votre disponibilité. Beaucoup commencent comme un revenu en plus.
 
-À lire aussi : [Prix d'un pet-sitter à Casablanca](/blog/prix-pet-sitter-casablanca) · [Comment choisir un bon pet-sitter](/blog/choisir-un-bon-pet-sitter) · [Éducation canine : les bases](/blog/education-canine-bases)
+À lire aussi : [Prix d'un pet-sitter à Casablanca](/blog/prix-pet-sitter-casablanca/) · [Comment choisir un bon pet-sitter](/blog/choisir-un-bon-pet-sitter/) · [Éducation canine : les bases](/blog/education-canine-bases/)
 
 ---
 

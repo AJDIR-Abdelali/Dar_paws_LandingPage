@@ -83,7 +83,7 @@ Les effets secondaires graves sont rares. Les bénéfices sont bien plus importa
 
 Dans **DarPaws**, ajoutez les vaccins de votre chat et leur date de rappel. L'appli vous montre les prochaines échéances sur l'écran d'accueil.
 
-À lire aussi : [Vaccins du chien : le calendrier](/blog/vaccins-chien-calendrier) · [Stérilisation : prix et âge idéal](/blog/prix-sterilisation-chat-chien-maroc) · [Partir en voyage sans son animal](/blog/partir-en-voyage-sans-son-animal)
+À lire aussi : [Vaccins du chien : le calendrier](/blog/vaccins-chien-calendrier/) · [Stérilisation : prix et âge idéal](/blog/prix-sterilisation-chat-chien-maroc/) · [Partir en voyage sans son animal](/blog/partir-en-voyage-sans-son-animal/)
 
 ---
 

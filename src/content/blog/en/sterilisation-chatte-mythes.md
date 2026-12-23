@@ -13,7 +13,7 @@ Spaying is one of the most useful things you can do for your female cat's health
 
 ## Myth 2: "She will get fat"
 
-**Not necessarily.** After the operation she burns a little less energy and is often hungrier. If you keep the same amount of food, she will gain weight. The answer: **adjust her portion** (or switch to food for spayed cats) and **play** with her. See [how much to feed your cat](/en/blog/combien-nourrir-chien-chat).
+**Not necessarily.** After the operation she burns a little less energy and is often hungrier. If you keep the same amount of food, she will gain weight. The answer: **adjust her portion** (or switch to food for spayed cats) and **play** with her. See [how much to feed your cat](/en/blog/combien-nourrir-chien-chat/).
 
 ## Myth 3: "It changes her personality"
 
@@ -37,7 +37,7 @@ It is a **routine** operation, done under general anaesthetic. The vet checks yo
 
 ## What about the price?
 
-It depends on the city and the vet. Guide and tips: [spaying prices in Morocco](/en/blog/prix-sterilisation-chat-chien-maroc). Some **associations** run low-cost campaigns.
+It depends on the city and the vet. Guide and tips: [spaying prices in Morocco](/en/blog/prix-sterilisation-chat-chien-maroc/). Some **associations** run low-cost campaigns.
 
 ## In short
 

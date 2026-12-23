@@ -100,7 +100,7 @@ emoji: "☀️"
 
 على **DarPaws**، اعثر على pet sitter للنزهات في الأوقات الباردة، أو على إيواء خلال عطلتك. ويمكنك أيضاً حفظ المعلومات الصحية لحيوانك لمشاركتها مع الـ pet sitter.
 
-اقرأ أيضاً: [الأطعمة السامة للكلاب والقطط](/ar/blog/aliments-toxiques-chien-chat) · [البراغيث والقراد](/ar/blog/puces-tiques-chien-chat) · [السفر بدون حيوانك الأليف](/ar/blog/partir-en-voyage-sans-son-animal)
+اقرأ أيضاً: [الأطعمة السامة للكلاب والقطط](/ar/blog/aliments-toxiques-chien-chat/) · [البراغيث والقراد](/ar/blog/puces-tiques-chien-chat/) · [السفر بدون حيوانك الأليف](/ar/blog/partir-en-voyage-sans-son-animal/)
 
 ---
 

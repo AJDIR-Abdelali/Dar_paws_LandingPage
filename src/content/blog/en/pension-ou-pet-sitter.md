@@ -111,7 +111,7 @@ Leave the sitter your vet's contact and agree in advance how to handle an emerge
 
 On **DarPaws**, filter sitters near you by service: home visits, walks, boarding, grooming or training. Each profile shows prices, available days and reviews. The app estimates the total before you send your request.
 
-Read also: [Pet sitter prices in Casablanca](/en/blog/prix-pet-sitter-casablanca) · [How to choose a good pet sitter](/en/blog/choisir-un-bon-pet-sitter) · [Travelling without your pet](/en/blog/partir-en-voyage-sans-son-animal)
+Read also: [Pet sitter prices in Casablanca](/en/blog/prix-pet-sitter-casablanca/) · [How to choose a good pet sitter](/en/blog/choisir-un-bon-pet-sitter/) · [Travelling without your pet](/en/blog/partir-en-voyage-sans-son-animal/)
 
 ---
 

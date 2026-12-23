@@ -94,7 +94,7 @@ Small, soft pieces it loves. Deduct them from its daily food.
 
 On **DarPaws**, filter professionals offering **Training & behaviour**. Each profile shows the price per session, available days and reviews. You contact them on WhatsApp once your request is accepted.
 
-Read also: [Welcoming a puppy: checklist](/en/blog/accueillir-un-chiot-checklist) · [Adopting a dog or cat in Morocco](/en/blog/adopter-chien-chat-maroc) · [How to choose a good pet sitter](/en/blog/choisir-un-bon-pet-sitter)
+Read also: [Welcoming a puppy: checklist](/en/blog/accueillir-un-chiot-checklist/) · [Adopting a dog or cat in Morocco](/en/blog/adopter-chien-chat-maroc/) · [How to choose a good pet sitter](/en/blog/choisir-un-bon-pet-sitter/)
 
 ---
 

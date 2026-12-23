@@ -83,7 +83,7 @@ Si vous partez à la plage, choisissez les heures fraîches, apportez de l'ombre
 **Mon chien halète beaucoup, est-ce normal ?**
 Haleter après un effort est normal. Un halètement très fort qui ne se calme pas au repos et à l'ombre est un signal d'alerte.
 
-À lire aussi : [Pension ou pet-sitter : que choisir ?](/blog/pension-ou-pet-sitter) · [Aliments toxiques pour les chiens et les chats](/blog/aliments-toxiques-chien-chat) · [Puces et tiques : comment protéger votre animal](/blog/puces-tiques-chien-chat)
+À lire aussi : [Pension ou pet-sitter : que choisir ?](/blog/pension-ou-pet-sitter/) · [Aliments toxiques pour les chiens et les chats](/blog/aliments-toxiques-chien-chat/) · [Puces et tiques : comment protéger votre animal](/blog/puces-tiques-chien-chat/)
 
 ---
 

@@ -25,7 +25,7 @@ Griffer est un **besoin naturel** : il entretient ses griffes et marque son terr
 - Dans un coin **calme**, loin de la gamelle.
 - Nettoyée **tous les jours**.
 
-Un chat qui fait ses besoins ailleurs a souvent un problème de litière ou de santé : voir [chat qui fait pipi hors de sa litière](/blog/chat-fait-pipi-hors-litiere).
+Un chat qui fait ses besoins ailleurs a souvent un problème de litière ou de santé : voir [chat qui fait pipi hors de sa litière](/blog/chat-fait-pipi-hors-litiere/).
 
 ## 5. Une fenêtre à regarder
 
@@ -33,15 +33,15 @@ Les oiseaux, les passants, les autres chats : c'est sa télévision. Mais **séc
 
 ## 6. Manger en « chassant »
 
-Au lieu de tout mettre dans la gamelle, cachez quelques croquettes dans la maison ou utilisez une **balle distributrice**. Il bouge, il réfléchit, il mange moins vite. Pour les quantités : [combien nourrir son chat](/blog/combien-nourrir-chien-chat).
+Au lieu de tout mettre dans la gamelle, cachez quelques croquettes dans la maison ou utilisez une **balle distributrice**. Il bouge, il réfléchit, il mange moins vite. Pour les quantités : [combien nourrir son chat](/blog/combien-nourrir-chien-chat/).
 
 ## 7. Attention aux plantes et aux produits
 
-Certaines plantes sont **toxiques** pour le chat (le lys par exemple, même son pollen). Rangez aussi produits ménagers et médicaments. Voir [les aliments toxiques](/blog/aliments-toxiques-chien-chat).
+Certaines plantes sont **toxiques** pour le chat (le lys par exemple, même son pollen). Rangez aussi produits ménagers et médicaments. Voir [les aliments toxiques](/blog/aliments-toxiques-chien-chat/).
 
 ## 8. Quand vous partez
 
-Un chat d'appartement préfère **rester chez lui**. Pour un week-end ou des vacances, une visite par jour d'un **pet sitter** (repas, litière, jeu) est souvent la meilleure solution. Voir [pension ou pet sitter](/blog/pension-ou-pet-sitter).
+Un chat d'appartement préfère **rester chez lui**. Pour un week-end ou des vacances, une visite par jour d'un **pet sitter** (repas, litière, jeu) est souvent la meilleure solution. Voir [pension ou pet sitter](/blog/pension-ou-pet-sitter/).
 
 ## En résumé
 

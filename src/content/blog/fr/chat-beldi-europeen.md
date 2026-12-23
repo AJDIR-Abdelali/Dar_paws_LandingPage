@@ -26,8 +26,8 @@ Un chat qui a vécu dehors peut porter des parasites ou une maladie qui ne se vo
 |---|---|
 | **Examen général** | yeux, oreilles, dents, poids, peau |
 | **Vermifuge** | les vers sont très fréquents chez les chats de rue |
-| **Puces** | traitement adapté à son poids (voir [puces et tiques](/blog/puces-tiques-chien-chat)) |
-| **Vaccins** | typhus, coryza, et rage selon le vétérinaire (voir [vaccins du chat](/blog/vaccins-chat-calendrier)) |
+| **Puces** | traitement adapté à son poids (voir [puces et tiques](/blog/puces-tiques-chien-chat/)) |
+| **Vaccins** | typhus, coryza, et rage selon le vétérinaire (voir [vaccins du chat](/blog/vaccins-chat-calendrier/)) |
 | **Tests** | le vétérinaire peut proposer un test FIV / FeLV |
 | **Stérilisation** | conseillée, dès l'âge indiqué par le vétérinaire |
 
@@ -40,7 +40,7 @@ Si vous avez déjà un chat, gardez le nouveau **à part** jusqu'à l'avis du v�
 - Une **pièce calme** au début, avec eau, nourriture, litière et une cachette.
 - Laissez-le venir vers vous. Pas de câlins forcés.
 - Une **litière** propre, loin de la gamelle.
-- Une alimentation de qualité, en petites quantités au début (voir [combien nourrir son chat](/blog/combien-nourrir-chien-chat)).
+- Une alimentation de qualité, en petites quantités au début (voir [combien nourrir son chat](/blog/combien-nourrir-chien-chat/)).
 - Fermez les fenêtres et les terrasses tant qu'il ne connaît pas les lieux.
 
 ## Où l'adopter ?
@@ -49,7 +49,7 @@ Si vous avez déjà un chat, gardez le nouveau **à part** jusqu'à l'avis du v�
 - Un chaton trouvé dans la rue ? Demandez conseil à un vétérinaire avant tout.
 - Dans DarPaws, la rubrique **Communauté** affiche les annonces d'adoption gratuites près de chez vous.
 
-Tout le guide : [adopter un chien ou un chat au Maroc](/blog/adopter-chien-chat-maroc).
+Tout le guide : [adopter un chien ou un chat au Maroc](/blog/adopter-chien-chat-maroc/).
 
 ## En résumé
 

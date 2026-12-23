@@ -57,7 +57,7 @@ Give it **hiding places** and **high spots**, keep a steady routine, and play wi
 
 ## Marking
 
-Pee **sprayed onto a vertical surface** (wall, curtain, door) isn't an "accident": it's **marking**. It's common in **unneutered** cats, male and female. **Neutering** greatly reduces it, especially when done early. See our article on [neutering prices](/en/blog/prix-sterilisation-chat-chien-maroc).
+Pee **sprayed onto a vertical surface** (wall, curtain, door) isn't an "accident": it's **marking**. It's common in **unneutered** cats, male and female. **Neutering** greatly reduces it, especially when done early. See our article on [neutering prices](/en/blog/prix-sterilisation-chat-chien-maroc/).
 
 ## Clean it properly
 
@@ -82,7 +82,7 @@ Use an **enzymatic cleaner** (from pet shops or vets), or failing that, hot soap
 
 A cat left alone too long with a dirty box is often where problems start. On **DarPaws**, find a sitter near you to **drop by every day**: food, water, litter and cuddles.
 
-Read also: [Cat vaccination schedule](/en/blog/vaccins-chat-calendrier) · [Neutering prices in Morocco](/en/blog/prix-sterilisation-chat-chien-maroc) · [Vet consultation prices](/en/blog/prix-consultation-veterinaire-maroc)
+Read also: [Cat vaccination schedule](/en/blog/vaccins-chat-calendrier/) · [Neutering prices in Morocco](/en/blog/prix-sterilisation-chat-chien-maroc/) · [Vet consultation prices](/en/blog/prix-consultation-veterinaire-maroc/)
 
 ---
 

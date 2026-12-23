@@ -104,7 +104,7 @@ Pas forcément. Un pet-sitter sérieux, avec de bons avis, peut offrir un suivi 
 
 Sur DarPaws, les gardiens près de chez vous affichent leurs services, **garde, promenade, pension, toilettage, éducation**, avec un prix pour chacun et leurs jours de disponibilité. Vous voyez le total estimé avant de réserver.
 
-À lire aussi : [Prix d'un pet-sitter à Casablanca](/blog/prix-pet-sitter-casablanca) · [Comment choisir un bon pet-sitter](/blog/choisir-un-bon-pet-sitter) · [Partir en voyage sans son animal](/blog/partir-en-voyage-sans-son-animal)
+À lire aussi : [Prix d'un pet-sitter à Casablanca](/blog/prix-pet-sitter-casablanca/) · [Comment choisir un bon pet-sitter](/blog/choisir-un-bon-pet-sitter/) · [Partir en voyage sans son animal](/blog/partir-en-voyage-sans-son-animal/)
 
 ---
 

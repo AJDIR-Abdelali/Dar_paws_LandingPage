@@ -39,13 +39,13 @@ All other dogs are allowed, but **the owner is responsible**. Good habits:
 
 - **Rabies vaccine** up to date, with the health booklet.
 - **Lead in town**, and a muzzle if your dog is nervous with strangers.
-- **Training** from an early age: recall, loose-lead walking, socialisation (see our [dog training basics](/en/blog/education-canine-bases)).
+- **Training** from an early age: recall, loose-lead walking, socialisation (see our [dog training basics](/en/blog/education-canine-bases/)).
 - **Never alone with a young child**, whatever the breed.
 - **Registration**: the new law 19-25 plans to register animals. Keep your documents up to date.
 
 ## Want a dog? Think adoption
 
-The **beldi** dog (the Moroccan dog) is tough, suited to the climate and often very loving. Associations all over Morocco are looking for families for dogs and puppies. Before you start, read our guide to [adopting a dog or cat in Morocco](/en/blog/adopter-chien-chat-maroc).
+The **beldi** dog (the Moroccan dog) is tough, suited to the climate and often very loving. Associations all over Morocco are looking for families for dogs and puppies. Before you start, read our guide to [adopting a dog or cat in Morocco](/en/blog/adopter-chien-chat-maroc/).
 
 ## In short
 
@@ -55,7 +55,7 @@ The **beldi** dog (the Moroccan dog) is tough, suited to the climate and often v
 
 *Sources: law 56-12 and decree 2-18-456 (Ministry of Justice Adala portal); Hespress, Bladi, Afrik.com (2021-2026). This article informs; it is not legal advice.*
 
-Read also: [Dog vaccination schedule](/en/blog/vaccins-chien-calendrier) · [Welcoming a puppy: checklist](/en/blog/accueillir-un-chiot-checklist)
+Read also: [Dog vaccination schedule](/en/blog/vaccins-chien-calendrier/) · [Welcoming a puppy: checklist](/en/blog/accueillir-un-chiot-checklist/)
 
 ---
 

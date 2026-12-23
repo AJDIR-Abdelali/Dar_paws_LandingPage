@@ -89,7 +89,7 @@ emoji: "💛"
 
 يتيح لك قسم **المجتمع** في DarPaws نشر أو إيجاد حيوانات **للتبنّي مجاناً** بالقرب منك، مع الصور. تتواصل مباشرة مع الشخص بعد قبوله لرسالتك. ويمكنك أيضاً نشر إعلان عن **حيوان مفقود**، مع تنبيه يُرسل للجيران في محيط 5 كلم.
 
-اقرأ أيضاً: [كلب أو قط مفقود: ماذا تفعل](/ar/blog/chien-chat-perdu-que-faire) · [استقبال جرو: قائمة التحضير](/ar/blog/accueillir-un-chiot-checklist) · [تعقيم القطط والكلاب: الأسعار](/ar/blog/prix-sterilisation-chat-chien-maroc)
+اقرأ أيضاً: [كلب أو قط مفقود: ماذا تفعل](/ar/blog/chien-chat-perdu-que-faire/) · [استقبال جرو: قائمة التحضير](/ar/blog/accueillir-un-chiot-checklist/) · [تعقيم القطط والكلاب: الأسعار](/ar/blog/prix-sterilisation-chat-chien-maroc/)
 
 ---
 

@@ -6,7 +6,7 @@ interface Props { post: CollectionEntry<'blog'>; lang: Lang }
 const { post, lang } = Astro.props;
 const s = t(lang);
 ---
-<a class="card" href={`${base(lang)}/blog/${postSlug(post)}`}>
+<a class="card" href={`${base(lang)}/blog/${postSlug(post)}/`}>
   <div class="art" aria-hidden="true"><span>{post.data.emoji}</span></div>
   <div class="body">
     <time datetime={post.data.date.toISOString()}>{formatDate(post.data.date, lang)}</time>

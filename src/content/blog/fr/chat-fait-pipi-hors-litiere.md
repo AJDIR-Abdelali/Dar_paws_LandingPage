@@ -58,7 +58,7 @@ Donnez-lui des **cachettes** et des **endroits en hauteur**, gardez une routine 
 
 ## Le marquage
 
-Un pipi **en jet, sur une surface verticale** (mur, rideau, porte) n'est pas un « accident » : c'est du **marquage**. Il est fréquent chez les chats **non stérilisés**, mâles et femelles. La **stérilisation** le réduit beaucoup, surtout si elle est faite tôt. Voir notre article sur le [prix de la stérilisation](/blog/prix-sterilisation-chat-chien-maroc).
+Un pipi **en jet, sur une surface verticale** (mur, rideau, porte) n'est pas un « accident » : c'est du **marquage**. Il est fréquent chez les chats **non stérilisés**, mâles et femelles. La **stérilisation** le réduit beaucoup, surtout si elle est faite tôt. Voir notre article sur le [prix de la stérilisation](/blog/prix-sterilisation-chat-chien-maroc/).
 
 ## Bien nettoyer
 
@@ -83,7 +83,7 @@ Utilisez un **nettoyant enzymatique** (vendu en animalerie ou chez le vétérina
 
 Un chat seul trop longtemps avec une litière sale, c'est souvent le début des problèmes. Sur **DarPaws**, trouvez un gardien près de chez vous pour **passer chaque jour** : nourriture, eau, litière et câlins.
 
-À lire aussi : [Vaccins du chat : le calendrier](/blog/vaccins-chat-calendrier) · [Prix de la stérilisation au Maroc](/blog/prix-sterilisation-chat-chien-maroc) · [Prix d'une consultation vétérinaire](/blog/prix-consultation-veterinaire-maroc)
+À lire aussi : [Vaccins du chat : le calendrier](/blog/vaccins-chat-calendrier/) · [Prix de la stérilisation au Maroc](/blog/prix-sterilisation-chat-chien-maroc/) · [Prix d'une consultation vétérinaire](/blog/prix-consultation-veterinaire-maroc/)
 
 ---
 

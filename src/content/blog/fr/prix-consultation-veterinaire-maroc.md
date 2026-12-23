@@ -91,7 +91,7 @@ Au moins une fois par an pour un adulte en bonne santé, plus souvent pour un ch
 
 Avec **DarPaws**, notez chaque visite chez le vétérinaire, les vaccins et les traitements dans le profil de votre animal. L'appli vous rappelle les prochains rendez-vous : plus besoin de chercher le carnet.
 
-À lire aussi : [Vaccins du chien : le calendrier complet](/blog/vaccins-chien-calendrier) · [Stérilisation : prix et déroulement](/blog/prix-sterilisation-chat-chien-maroc) · [Puces et tiques : comment protéger votre animal](/blog/puces-tiques-chien-chat)
+À lire aussi : [Vaccins du chien : le calendrier complet](/blog/vaccins-chien-calendrier/) · [Stérilisation : prix et déroulement](/blog/prix-sterilisation-chat-chien-maroc/) · [Puces et tiques : comment protéger votre animal](/blog/puces-tiques-chien-chat/)
 
 ---
 

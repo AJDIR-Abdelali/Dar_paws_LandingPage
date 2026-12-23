@@ -81,7 +81,7 @@ Un animal âgé a toujours besoin de bouger, mais **autrement** :
 
 Un animal âgé supporte souvent mal la pension et le changement. Un gardien qui vient **chez vous**, ou qui accueille peu d'animaux, est souvent plus rassurant. Sur **DarPaws**, notez son âge, son poids et ses soins dans son profil, et écrivez ses médicaments dans le message de la réservation.
 
-À lire aussi : [Pension ou pet-sitter ?](/blog/pension-ou-pet-sitter) · [Combien donner à manger à son animal](/blog/combien-nourrir-chien-chat) · [Prix d'une consultation vétérinaire](/blog/prix-consultation-veterinaire-maroc)
+À lire aussi : [Pension ou pet-sitter ?](/blog/pension-ou-pet-sitter/) · [Combien donner à manger à son animal](/blog/combien-nourrir-chien-chat/) · [Prix d'une consultation vétérinaire](/blog/prix-consultation-veterinaire-maroc/)
 
 ---
 

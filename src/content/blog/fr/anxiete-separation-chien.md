@@ -66,7 +66,7 @@ Si votre chien **se blesse**, ne mange plus, ou si rien ne s'améliore après qu
 
 Si vous travaillez 9 heures par jour, c'est long pour un chien. Une **visite ou une promenade** au milieu de la journée change tout : il sort, il se dépense, il voit quelqu'un. Sur **DarPaws**, trouvez un gardien près de chez vous pour une promenade ou une visite, avec les prix affichés avant de réserver.
 
-À lire aussi : [Éducation du chien : les bases](/blog/education-canine-bases) · [Choisir un bon pet-sitter](/blog/choisir-un-bon-pet-sitter) · [Pension ou pet-sitter ?](/blog/pension-ou-pet-sitter)
+À lire aussi : [Éducation du chien : les bases](/blog/education-canine-bases/) · [Choisir un bon pet-sitter](/blog/choisir-un-bon-pet-sitter/) · [Pension ou pet-sitter ?](/blog/pension-ou-pet-sitter/)
 
 ---
 

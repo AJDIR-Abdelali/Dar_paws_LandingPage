@@ -80,7 +80,7 @@ emoji: "🕰️"
 
 الحيوان المسنّ غالباً لا يتحمّل الإيواء والتغيير. الـ pet sitter الذي يأتي **إلى منزلك**، أو الذي يعتني بعدد قليل من الحيوانات، يكون غالباً أكثر طمأنة. على **DarPaws**، سجّل عمره ووزنه وعلاجاته في ملفه، واكتب أدويته في رسالة الحجز.
 
-اقرأ أيضاً: [الإيواء أم الـ pet sitter؟](/ar/blog/pension-ou-pet-sitter) · [كم أُطعم حيواني؟](/ar/blog/combien-nourrir-chien-chat) · [سعر استشارة البيطري](/ar/blog/prix-consultation-veterinaire-maroc)
+اقرأ أيضاً: [الإيواء أم الـ pet sitter؟](/ar/blog/pension-ou-pet-sitter/) · [كم أُطعم حيواني؟](/ar/blog/combien-nourrir-chien-chat/) · [سعر استشارة البيطري](/ar/blog/prix-consultation-veterinaire-maroc/)
 
 ---
 

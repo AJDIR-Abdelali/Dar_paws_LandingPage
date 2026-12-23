@@ -26,19 +26,19 @@ Beaucoup de chiens beldi ont vécu dans la rue. Ils peuvent être :
 - **sensibles** aux gestes brusques ;
 - **indépendants**.
 
-Avec de la **patience**, des **récompenses** et une routine, ils deviennent des compagnons formidables. Évitez les cris et les punitions. Commencez par les bases : nom, rappel, marche en laisse (voir [éducation canine : les bases](/blog/education-canine-bases)).
+Avec de la **patience**, des **récompenses** et une routine, ils deviennent des compagnons formidables. Évitez les cris et les punitions. Commencez par les bases : nom, rappel, marche en laisse (voir [éducation canine : les bases](/blog/education-canine-bases/)).
 
 ## Les soins de base
 
 | Soin | Quand |
 |---|---|
 | **Visite chez le vétérinaire** | dès l'adoption |
-| **Vaccins** (dont la rage) | selon le calendrier, puis rappels (voir [vaccins du chien](/blog/vaccins-chien-calendrier)) |
+| **Vaccins** (dont la rage) | selon le calendrier, puis rappels (voir [vaccins du chien](/blog/vaccins-chien-calendrier/)) |
 | **Vermifuge** | régulièrement, selon le vétérinaire |
-| **Puces et tiques** | traitement surtout au printemps et en été (voir [puces et tiques](/blog/puces-tiques-chien-chat)) |
-| **Stérilisation** | conseillée, pour sa santé et pour éviter des portées (voir [stérilisation : prix](/blog/prix-sterilisation-chat-chien-maroc)) |
+| **Puces et tiques** | traitement surtout au printemps et en été (voir [puces et tiques](/blog/puces-tiques-chien-chat/)) |
+| **Stérilisation** | conseillée, pour sa santé et pour éviter des portées (voir [stérilisation : prix](/blog/prix-sterilisation-chat-chien-maroc/)) |
 
-Côté alimentation, une ration adaptée à son poids suffit (voir [combien nourrir son chien](/blog/combien-nourrir-chien-chat)). Il a besoin de **promenades tous les jours** et de jeux pour se dépenser.
+Côté alimentation, une ration adaptée à son poids suffit (voir [combien nourrir son chien](/blog/combien-nourrir-chien-chat/)). Il a besoin de **promenades tous les jours** et de jeux pour se dépenser.
 
 ## Comment l'adopter
 
@@ -47,7 +47,7 @@ Côté alimentation, une ration adaptée à son poids suffit (voir [combien nour
 - Prévoyez les **premiers jours** au calme, avec un coin à lui.
 - Pensez à qui le gardera quand vous partirez en voyage.
 
-Tout le guide : [adopter un chien ou un chat au Maroc](/blog/adopter-chien-chat-maroc) · [accueillir un chiot : la checklist](/blog/accueillir-un-chiot-checklist).
+Tout le guide : [adopter un chien ou un chat au Maroc](/blog/adopter-chien-chat-maroc/) · [accueillir un chiot : la checklist](/blog/accueillir-un-chiot-checklist/).
 
 ## En résumé
 

@@ -92,7 +92,7 @@ emoji: "🩺"
 
 في تطبيق **DarPaws**، يمكنك تسجيل التعقيم واللقاحات وكل زيارة للبيطري في ملف حيوانك، مع تذكير بالمواعيد القادمة.
 
-اقرأ أيضاً: [سعر استشارة البيطري في المغرب](/ar/blog/prix-consultation-veterinaire-maroc) · [جدول لقاحات القطط](/ar/blog/vaccins-chat-calendrier) · [تبنّي كلب أو قط في المغرب](/ar/blog/adopter-chien-chat-maroc)
+اقرأ أيضاً: [سعر استشارة البيطري في المغرب](/ar/blog/prix-consultation-veterinaire-maroc/) · [جدول لقاحات القطط](/ar/blog/vaccins-chat-calendrier/) · [تبنّي كلب أو قط في المغرب](/ar/blog/adopter-chien-chat-maroc/)
 
 ---
 

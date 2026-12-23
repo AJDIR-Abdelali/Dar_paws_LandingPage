@@ -92,7 +92,7 @@ emoji: "🦟"
 
 في **DarPaws**، سجّل علاجات حيوانك (ضد الطفيليات، ضد الديدان) ولقاحاته مع تواريخها. كل شيء موجود في ملفه، جاهز لعرضه على البيطري أو الـ pet sitter.
 
-اقرأ أيضاً: [جدول لقاحات الكلاب](/ar/blog/vaccins-chien-calendrier) · [سعر استشارة البيطري](/ar/blog/prix-consultation-veterinaire-maroc) · [ضربة الشمس عند الكلاب والقطط](/ar/blog/coup-de-chaleur-chien-chat)
+اقرأ أيضاً: [جدول لقاحات الكلاب](/ar/blog/vaccins-chien-calendrier/) · [سعر استشارة البيطري](/ar/blog/prix-consultation-veterinaire-maroc/) · [ضربة الشمس عند الكلاب والقطط](/ar/blog/coup-de-chaleur-chien-chat/)
 
 ---
 

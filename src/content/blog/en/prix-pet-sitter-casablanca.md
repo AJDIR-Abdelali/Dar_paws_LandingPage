@@ -77,7 +77,7 @@ Their experience, how they handle an emergency, whether they have other pets, an
 **How far ahead should I book?**
 One to two weeks, and earlier for holidays and summer.
 
-Read also: [Boarding or pet sitter: which to choose?](/en/blog/pension-ou-pet-sitter) · [How to choose a good pet sitter](/en/blog/choisir-un-bon-pet-sitter) · [Travelling without your pet](/en/blog/partir-en-voyage-sans-son-animal)
+Read also: [Boarding or pet sitter: which to choose?](/en/blog/pension-ou-pet-sitter/) · [How to choose a good pet sitter](/en/blog/choisir-un-bon-pet-sitter/) · [Travelling without your pet](/en/blog/partir-en-voyage-sans-son-animal/)
 
 ---
 

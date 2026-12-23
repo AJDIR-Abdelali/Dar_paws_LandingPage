@@ -39,13 +39,13 @@ Tous les autres chiens sont autorisés, mais **le propriétaire reste responsabl
 
 - **Vaccin contre la rage** à jour, avec le carnet de santé.
 - **Laisse en ville**, et muselière si votre chien est nerveux avec les inconnus.
-- **Éducation** dès le plus jeune âge : rappel, marche en laisse, socialisation (voir notre guide [éducation canine : les bases](/blog/education-canine-bases)).
+- **Éducation** dès le plus jeune âge : rappel, marche en laisse, socialisation (voir notre guide [éducation canine : les bases](/blog/education-canine-bases/)).
 - **Jamais seul avec un jeune enfant**, quelle que soit la race.
 - **Identification** : la nouvelle loi 19-25 prévoit un enregistrement des animaux. Gardez vos documents à jour.
 
 ## Vous voulez un chien ? Pensez à l'adoption
 
-Le chien **beldi** (chien marocain) est robuste, adapté au climat et souvent très attachant. Des associations dans tout le Maroc cherchent des familles pour des chiens et des chiots. Avant de vous lancer, lisez notre guide [adopter un chien ou un chat au Maroc](/blog/adopter-chien-chat-maroc).
+Le chien **beldi** (chien marocain) est robuste, adapté au climat et souvent très attachant. Des associations dans tout le Maroc cherchent des familles pour des chiens et des chiots. Avant de vous lancer, lisez notre guide [adopter un chien ou un chat au Maroc](/blog/adopter-chien-chat-maroc/).
 
 ## En résumé
 
@@ -55,7 +55,7 @@ Le chien **beldi** (chien marocain) est robuste, adapté au climat et souvent tr
 
 *Sources : loi 56-12 et décret 2-18-456 (portail Adala du ministère de la Justice) ; Hespress, Bladi, Afrik.com (2021-2026). Cet article informe, il ne remplace pas un avis juridique.*
 
-À lire aussi : [Vaccins du chien : le calendrier](/blog/vaccins-chien-calendrier) · [Accueillir un chiot : la checklist](/blog/accueillir-un-chiot-checklist)
+À lire aussi : [Vaccins du chien : le calendrier](/blog/vaccins-chien-calendrier/) · [Accueillir un chiot : la checklist](/blog/accueillir-un-chiot-checklist/)
 
 ---
 

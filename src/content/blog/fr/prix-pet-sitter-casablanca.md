@@ -75,7 +75,7 @@ Son expérience, comment il gère une urgence, s'il a d'autres animaux, et s'il 
 **Combien de temps à l'avance réserver ?**
 Une à deux semaines, et plus tôt pour les fêtes et l'été.
 
-À lire aussi : [Pension ou pet-sitter à domicile : que choisir ?](/blog/pension-ou-pet-sitter) · [Comment choisir un bon pet-sitter](/blog/choisir-un-bon-pet-sitter) · [Partir en voyage sans son animal](/blog/partir-en-voyage-sans-son-animal)
+À lire aussi : [Pension ou pet-sitter à domicile : que choisir ?](/blog/pension-ou-pet-sitter/) · [Comment choisir un bon pet-sitter](/blog/choisir-un-bon-pet-sitter/) · [Partir en voyage sans son animal](/blog/partir-en-voyage-sans-son-animal/)
 
 ---
 

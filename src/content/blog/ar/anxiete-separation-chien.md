@@ -65,7 +65,7 @@ emoji: "🏠"
 
 إذا كنت تعمل 9 ساعات في اليوم، فهذا وقت طويل بالنسبة للكلب. **زيارة أو نزهة** في منتصف النهار تغيّر كل شيء: يخرج، يصرف طاقته، يرى أحداً. على **DarPaws**، اعثر على pet sitter قريب منك لنزهة أو زيارة، مع الأسعار واضحة قبل الحجز.
 
-اقرأ أيضاً: [أساسيات تربية الكلب](/ar/blog/education-canine-bases) · [كيف تختار pet sitter جيداً](/ar/blog/choisir-un-bon-pet-sitter) · [الإيواء أم الـ pet sitter؟](/ar/blog/pension-ou-pet-sitter)
+اقرأ أيضاً: [أساسيات تربية الكلب](/ar/blog/education-canine-bases/) · [كيف تختار pet sitter جيداً](/ar/blog/choisir-un-bon-pet-sitter/) · [الإيواء أم الـ pet sitter؟](/ar/blog/pension-ou-pet-sitter/)
 
 ---
 

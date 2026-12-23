@@ -35,9 +35,9 @@ La nuit du 31 décembre, et parfois plusieurs jours avant, les **pétards et feu
 
 - Vérifiez qu'il n'a **rien avalé** (restes de pétards) ni rien cassé en paniquant.
 - Le lendemain, ramassez les **débris de pétards** avant la promenade : ils sont toxiques.
-- Si votre animal s'est échappé, agissez vite : lisez [animal perdu : que faire ?](/blog/chien-chat-perdu-que-faire)
+- Si votre animal s'est échappé, agissez vite : lisez [animal perdu : que faire ?](/blog/chien-chat-perdu-que-faire/)
 
-> Et si vous partez fêter le Nouvel An ailleurs, ne laissez pas votre animal seul toute la nuit : un pet sitter peut rester avec lui. Voir [comment choisir un bon pet sitter](/blog/choisir-un-bon-pet-sitter).
+> Et si vous partez fêter le Nouvel An ailleurs, ne laissez pas votre animal seul toute la nuit : un pet sitter peut rester avec lui. Voir [comment choisir un bon pet sitter](/blog/choisir-un-bon-pet-sitter/).
 
 ## En résumé
 
@@ -45,7 +45,7 @@ La nuit du 31 décembre, et parfois plusieurs jours avant, les **pétards et feu
 - Le jour J : promenade tôt et en laisse, tout fermer, musique, rester près de lui.
 - Après : vérifier qu'il va bien, ramasser les débris.
 
-À lire aussi : [Anxiété de séparation chez le chien](/blog/anxiete-separation-chien) · [Protéger son animal du froid](/blog/proteger-chien-chat-froid-hiver)
+À lire aussi : [Anxiété de séparation chez le chien](/blog/anxiete-separation-chien/) · [Protéger son animal du froid](/blog/proteger-chien-chat-froid-hiver/)
 
 ---
 

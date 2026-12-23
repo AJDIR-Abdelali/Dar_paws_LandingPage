@@ -83,7 +83,7 @@ emoji: "🐶"
 
 في **DarPaws**، أضف كل لقاح مع تاريخ تجديده. التطبيق يعرض المواعيد القادمة في الصفحة الرئيسية، لكل حيواناتك.
 
-اقرأ أيضاً: [جدول لقاحات القطط](/ar/blog/vaccins-chat-calendrier) · [استقبال جرو: قائمة التحضير](/ar/blog/accueillir-un-chiot-checklist) · [سعر استشارة البيطري](/ar/blog/prix-consultation-veterinaire-maroc)
+اقرأ أيضاً: [جدول لقاحات القطط](/ar/blog/vaccins-chat-calendrier/) · [استقبال جرو: قائمة التحضير](/ar/blog/accueillir-un-chiot-checklist/) · [سعر استشارة البيطري](/ar/blog/prix-consultation-veterinaire-maroc/)
 
 ---
 

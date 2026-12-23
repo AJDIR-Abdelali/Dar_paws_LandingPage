@@ -32,15 +32,15 @@ Consultez **rapidement** si votre chat :
 
 Une boule de poils peut, rarement, **bloquer l'intestin**. C'est une urgence. Et des vomissements fréquents peuvent aussi venir d'une autre maladie.
 
-> Ne donnez **jamais** de laxatif ou de médicament humain à votre chat sans avis du vétérinaire. Certains sont toxiques pour lui (voir [aliments toxiques](/blog/aliments-toxiques-chien-chat)).
+> Ne donnez **jamais** de laxatif ou de médicament humain à votre chat sans avis du vétérinaire. Certains sont toxiques pour lui (voir [aliments toxiques](/blog/aliments-toxiques-chien-chat/)).
 
 ## Comment les limiter
 
 - **Brossez** votre chat régulièrement : tous les jours pour un poil long, une à deux fois par semaine pour un poil court. Chaque poil retiré dans la brosse n'ira pas dans son estomac.
 - Demandez au vétérinaire une **pâte anti-boules de poils** ou une alimentation riche en **fibres**.
 - Faites-le **boire** : plusieurs bols d'eau, une fontaine, un peu de nourriture humide.
-- Traitez les **puces** : elles font lécher davantage (voir [puces et tiques](/blog/puces-tiques-chien-chat)).
-- Occupez-le : un chat qui s'ennuie se lèche plus (voir [chat d'appartement heureux](/blog/chat-appartement-heureux)).
+- Traitez les **puces** : elles font lécher davantage (voir [puces et tiques](/blog/puces-tiques-chien-chat/)).
+- Occupez-le : un chat qui s'ennuie se lèche plus (voir [chat d'appartement heureux](/blog/chat-appartement-heureux/)).
 
 ## En résumé
 

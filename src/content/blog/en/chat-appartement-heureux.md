@@ -25,7 +25,7 @@ Scratching is a **natural need**: it keeps claws healthy and marks territory. Pu
 - In a **quiet** corner, away from the food bowl.
 - Cleaned **every day**.
 
-A cat that goes elsewhere often has a litter box or health problem: see [cat peeing outside the litter box](/en/blog/chat-fait-pipi-hors-litiere).
+A cat that goes elsewhere often has a litter box or health problem: see [cat peeing outside the litter box](/en/blog/chat-fait-pipi-hors-litiere/).
 
 ## 5. A window to watch
 
@@ -33,15 +33,15 @@ Birds, people, other cats: it is its TV. But **make windows and balconies safe**
 
 ## 6. Eat by "hunting"
 
-Instead of filling the bowl, hide a few kibbles around the home or use a **treat ball**. It moves, it thinks, it eats more slowly. For amounts: [how much to feed your cat](/en/blog/combien-nourrir-chien-chat).
+Instead of filling the bowl, hide a few kibbles around the home or use a **treat ball**. It moves, it thinks, it eats more slowly. For amounts: [how much to feed your cat](/en/blog/combien-nourrir-chien-chat/).
 
 ## 7. Watch out for plants and products
 
-Some plants are **toxic** to cats (lilies, for example, even the pollen). Also put away cleaning products and medicines. See [toxic foods](/en/blog/aliments-toxiques-chien-chat).
+Some plants are **toxic** to cats (lilies, for example, even the pollen). Also put away cleaning products and medicines. See [toxic foods](/en/blog/aliments-toxiques-chien-chat/).
 
 ## 8. When you go away
 
-An indoor cat prefers to **stay at home**. For a weekend or a holiday, one visit a day from a **pet sitter** (food, litter, play) is often the best choice. See [boarding or pet sitter](/en/blog/pension-ou-pet-sitter).
+An indoor cat prefers to **stay at home**. For a weekend or a holiday, one visit a day from a **pet sitter** (food, litter, play) is often the best choice. See [boarding or pet sitter](/en/blog/pension-ou-pet-sitter/).
 
 ## In short
 

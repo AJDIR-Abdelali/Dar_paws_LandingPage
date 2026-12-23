@@ -109,7 +109,7 @@ emoji: "🐕"
 
 في **DarPaws**، أنشئ ملف جروك: الوزن، اللقاحات، العلاجات، زيارات البيطري. وعندما تسافر، اعثر على pet sitter أو مدرّب بالقرب منك.
 
-اقرأ أيضاً: [جدول لقاحات الكلاب](/ar/blog/vaccins-chien-calendrier) · [تدريب الكلاب: الأساسيات](/ar/blog/education-canine-bases) · [الأطعمة السامة للكلاب والقطط](/ar/blog/aliments-toxiques-chien-chat)
+اقرأ أيضاً: [جدول لقاحات الكلاب](/ar/blog/vaccins-chien-calendrier/) · [تدريب الكلاب: الأساسيات](/ar/blog/education-canine-bases/) · [الأطعمة السامة للكلاب والقطط](/ar/blog/aliments-toxiques-chien-chat/)
 
 ---
 

@@ -15,7 +15,7 @@ Vous habitez Guéliz, l'Hivernage, Targa, Massira, la Palmeraie ou la médina, e
 - **Garde de quelques heures** : pour une soirée, un mariage, une longue journée.
 - **Garde de nuit** : l'animal dort chez le pet sitter ou le pet sitter vient chez vous.
 
-Pour comparer avec une pension : [pension ou pet sitter : que choisir ?](/blog/pension-ou-pet-sitter)
+Pour comparer avec une pension : [pension ou pet sitter : que choisir ?](/blog/pension-ou-pet-sitter/)
 
 ## Marrakech : attention à la chaleur
 
@@ -25,7 +25,7 @@ En été, il fait souvent **plus de 40 °C** à Marrakech. Demandez au pet sitte
 - de vérifier que l'animal a **toujours de l'eau fraîche** et de l'ombre ;
 - de reconnaître les signes d'un **coup de chaleur** (halètement fort, faiblesse, vomissements).
 
-Tout savoir : [coup de chaleur chez le chien et le chat](/blog/coup-de-chaleur-chien-chat).
+Tout savoir : [coup de chaleur chez le chien et le chat](/blog/coup-de-chaleur-chien-chat/).
 
 ## Combien ça coûte ?
 
@@ -36,7 +36,7 @@ Il n'y a pas de tarif officiel : **chaque pet sitter fixe ses prix**. Ce qui fai
 - le **nombre d'animaux** et leurs besoins (chiot, animal âgé, médicaments) ;
 - les **périodes chargées** : vacances, Aïd, fin d'année.
 
-> Exemple sur DarPaws : un gardien peut afficher **50 DH l'heure de garde, 30 DH la promenade et 150 DH la nuit**. Ce sont des exemples ; chaque gardien choisit les siens. Repères à Casablanca : [prix d'un pet sitter à Casablanca](/blog/prix-pet-sitter-casablanca).
+> Exemple sur DarPaws : un gardien peut afficher **50 DH l'heure de garde, 30 DH la promenade et 150 DH la nuit**. Ce sont des exemples ; chaque gardien choisit les siens. Repères à Casablanca : [prix d'un pet sitter à Casablanca](/blog/prix-pet-sitter-casablanca/).
 
 ## Les questions à poser avant de confier votre animal
 
@@ -46,11 +46,11 @@ Il n'y a pas de tarif officiel : **chaque pet sitter fixe ses prix**. Ce qui fai
 4. **Urgences** : donnez le numéro de votre vétérinaire et d'une personne de confiance.
 5. **Nouvelles** : demandez une photo ou un message après chaque visite.
 
-Plus de conseils : [comment choisir un bon pet sitter](/blog/choisir-un-bon-pet-sitter).
+Plus de conseils : [comment choisir un bon pet sitter](/blog/choisir-un-bon-pet-sitter/).
 
 ## Trouver un pet sitter près de chez vous
 
-Sur **DarPaws**, vous voyez les pet sitters proches de votre quartier, leurs **services et leurs prix** avant de réserver. Vous envoyez une demande, et le pet sitter accepte ou propose une autre heure. Vous aimez les animaux ? Vous pouvez aussi **devenir pet sitter** à Marrakech : voir [devenir pet sitter au Maroc](/blog/devenir-pet-sitter-maroc).
+Sur **DarPaws**, vous voyez les pet sitters proches de votre quartier, leurs **services et leurs prix** avant de réserver. Vous envoyez une demande, et le pet sitter accepte ou propose une autre heure. Vous aimez les animaux ? Vous pouvez aussi **devenir pet sitter** à Marrakech : voir [devenir pet sitter au Maroc](/blog/devenir-pet-sitter-maroc/).
 
 ## En résumé
 
@@ -58,7 +58,7 @@ Sur **DarPaws**, vous voyez les pet sitters proches de votre quartier, leurs **s
 - À Marrakech, la chaleur compte : sorties tôt ou tard, eau et ombre.
 - Prix libres : comparez service, distance et période.
 
-À lire aussi : [Pet sitter à Rabat et Témara](/blog/pet-sitter-rabat-temara) · [Partir en voyage sans son animal](/blog/partir-en-voyage-sans-son-animal)
+À lire aussi : [Pet sitter à Rabat et Témara](/blog/pet-sitter-rabat-temara/) · [Partir en voyage sans son animal](/blog/partir-en-voyage-sans-son-animal/)
 
 ---
 

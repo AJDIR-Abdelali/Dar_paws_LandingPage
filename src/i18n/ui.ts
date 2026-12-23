@@ -118,6 +118,7 @@ const fr = {
     read: 'Lire l’article',
     empty: 'Les premiers articles arrivent bientôt.',
     back: 'Tous les articles',
+    related: 'À lire aussi',
     pageTitle: 'Le blog DarPaws',
     pageText: 'Conseils pratiques pour prendre soin de vos animaux au Maroc.',
     pageMeta: 'Santé, vaccins, prix, lois et garde : des conseils pratiques et gratuits pour prendre soin de votre chien ou de votre chat au Maroc.',
@@ -251,6 +252,7 @@ const ar: typeof fr = {
     read: 'اقرأ المقال',
     empty: 'المقالات الأولى قادمة قريباً.',
     back: 'كل المقالات',
+    related: 'مقالات قد تهمّك',
     pageTitle: 'مدونة DarPaws',
     pageText: 'نصائح عملية للعناية بحيواناتك في المغرب.',
     pageMeta: 'الصحة، التلقيح، الأسعار، القوانين والرعاية: نصائح عملية ومجانية للعناية بكلبك أو قطك في المغرب.',
@@ -384,6 +386,7 @@ const en: typeof fr = {
     read: 'Read the article',
     empty: 'The first articles are coming soon.',
     back: 'All articles',
+    related: 'You may also like',
     pageTitle: 'The DarPaws blog',
     pageText: 'Practical tips for caring for your pets in Morocco.',
     pageMeta: 'Health, vaccines, prices, laws and pet sitting: free practical tips for taking care of your dog or cat in Morocco.',
@@ -416,4 +419,4 @@ export const stripLang = (pathname: string) => {
 };
 // Same page in another language: ("ar", "/blog/x") → "/ar/blog/x"
 export const localizedPath = (lang: Lang, barePath: string) =>
-  lang === 'fr' ? barePath : barePath === '/' ? `/${lang}` : `/${lang}${barePath}`;
+  lang === 'fr' ? barePath : barePath === '/' ? `/${lang}/` : `/${lang}${barePath}`;

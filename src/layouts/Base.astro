@@ -26,7 +26,8 @@ const description = Astro.props.description ?? s.meta.description;
 // Static hosting serves every page as a folder (/blog/), so canonical URLs end with a slash.
 const slash = (p: string) => (p.endsWith('/') ? p : `${p}/`);
 const canonical = new URL(slash(Astro.url.pathname), Astro.site);
-const bare = stripLang(Astro.url.pathname);
+const path = stripLang(Astro.url.pathname);
+const bare = path.startsWith('/404') ? '/' : path; // the 404 page has no translated versions
 const alternates = LANGS.map((l) => ({ lang: l, href: new URL(slash(localizedPath(l, bare)), Astro.site) }));
 const ogLocale = { fr: 'fr_MA', en: 'en_US', ar: 'ar_MA' }[lang];
 

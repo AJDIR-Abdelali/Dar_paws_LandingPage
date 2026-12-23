@@ -89,7 +89,7 @@ emoji: "🔴"
 
 في قسم **المجتمع** في DarPaws، انشر إعلاناً عن **حيوان مفقود** مع صور ومكان الاختفاء. يتلقّى مستخدمو DarPaws **في محيط 5 كلم** إشعاراً فورياً. يظهر الإعلان على الخريطة، ويمكن لمن رأى حيوانك التواصل معك. وعندما تجده، علّم المنشور كـ"تم العثور عليه": تُحذف الصور تلقائياً.
 
-اقرأ أيضاً: [تبنّي كلب أو قط في المغرب](/ar/blog/adopter-chien-chat-maroc) · [السفر بدون حيوانك الأليف](/ar/blog/partir-en-voyage-sans-son-animal) · [تعقيم القطط والكلاب](/ar/blog/prix-sterilisation-chat-chien-maroc)
+اقرأ أيضاً: [تبنّي كلب أو قط في المغرب](/ar/blog/adopter-chien-chat-maroc/) · [السفر بدون حيوانك الأليف](/ar/blog/partir-en-voyage-sans-son-animal/) · [تعقيم القطط والكلاب](/ar/blog/prix-sterilisation-chat-chien-maroc/)
 
 ---
 

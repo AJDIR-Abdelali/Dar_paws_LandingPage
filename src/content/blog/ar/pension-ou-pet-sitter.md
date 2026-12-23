@@ -109,7 +109,7 @@ emoji: "🏠"
 
 على **DarPaws**، صفِّ الـ pet sitters القريبين منك حسب الخدمة: زيارات منزلية، تمشية، إيواء، تنظيف أو تدريب. كل ملف يعرض الأسعار وأيام التوفّر والآراء. ويحسب التطبيق المجموع التقديري قبل إرسال طلبك.
 
-اقرأ أيضاً: [أسعار الـ pet sitters في الدار البيضاء](/ar/blog/prix-pet-sitter-casablanca) · [كيف تختار pet sitter جيداً](/ar/blog/choisir-un-bon-pet-sitter) · [السفر بدون حيوانك الأليف](/ar/blog/partir-en-voyage-sans-son-animal)
+اقرأ أيضاً: [أسعار الـ pet sitters في الدار البيضاء](/ar/blog/prix-pet-sitter-casablanca/) · [كيف تختار pet sitter جيداً](/ar/blog/choisir-un-bon-pet-sitter/) · [السفر بدون حيوانك الأليف](/ar/blog/partir-en-voyage-sans-son-animal/)
 
 ---
 

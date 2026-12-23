@@ -101,7 +101,7 @@ emoji: "🏡"
 
 على **DarPaws**، أنشئ **ملفك كـ pet sitter** مجاناً: اختر خدماتك (رعاية، تمشية، إيواء، تنظيف، تدريب)، أسعارك وأيام توفّرك. يجدك أصحاب الحيوانات القريبون على الخريطة، يرسلون لك طلبات ويتواصلون معك على واتساب بعد قبولك.
 
-اقرأ أيضاً: [كيف تختار pet sitter جيداً](/ar/blog/choisir-un-bon-pet-sitter) · [أسعار الـ pet sitters في الدار البيضاء](/ar/blog/prix-pet-sitter-casablanca) · [الإيواء أم الـ pet sitter؟](/ar/blog/pension-ou-pet-sitter)
+اقرأ أيضاً: [كيف تختار pet sitter جيداً](/ar/blog/choisir-un-bon-pet-sitter/) · [أسعار الـ pet sitters في الدار البيضاء](/ar/blog/prix-pet-sitter-casablanca/) · [الإيواء أم الـ pet sitter؟](/ar/blog/pension-ou-pet-sitter/)
 
 ---
 

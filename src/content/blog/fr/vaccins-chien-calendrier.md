@@ -84,7 +84,7 @@ Pour l'étranger, le vaccin contre la rage et des documents sont exigés. Rensei
 
 Dans **DarPaws**, ajoutez chaque vaccin avec sa date de rappel. L'appli vous montre ce qui arrive bientôt sur l'écran d'accueil, pour tous vos animaux.
 
-À lire aussi : [Vaccins du chat : le calendrier](/blog/vaccins-chat-calendrier) · [Accueillir un chiot : la checklist](/blog/accueillir-un-chiot-checklist) · [Prix d'une consultation vétérinaire](/blog/prix-consultation-veterinaire-maroc)
+À lire aussi : [Vaccins du chat : le calendrier](/blog/vaccins-chat-calendrier/) · [Accueillir un chiot : la checklist](/blog/accueillir-un-chiot-checklist/) · [Prix d'une consultation vétérinaire](/blog/prix-consultation-veterinaire-maroc/)
 
 ---
 

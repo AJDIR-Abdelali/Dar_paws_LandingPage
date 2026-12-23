@@ -101,7 +101,7 @@ Never take risks. Talk with the owner beforehand, and refuse a sitting if you do
 
 On **DarPaws**, create your **pet sitter profile** for free: choose your services (sitting, walks, boarding, grooming, training), your prices and your available days. Owners nearby find you on the map, send you requests and chat with you on WhatsApp once you accept.
 
-Read also: [How to choose a good pet sitter](/en/blog/choisir-un-bon-pet-sitter) · [Pet sitter prices in Casablanca](/en/blog/prix-pet-sitter-casablanca) · [Boarding or pet sitter?](/en/blog/pension-ou-pet-sitter)
+Read also: [How to choose a good pet sitter](/en/blog/choisir-un-bon-pet-sitter/) · [Pet sitter prices in Casablanca](/en/blog/prix-pet-sitter-casablanca/) · [Boarding or pet sitter?](/en/blog/pension-ou-pet-sitter/)
 
 ---
 

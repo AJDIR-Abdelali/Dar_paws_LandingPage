@@ -41,17 +41,17 @@ These cats come from cold countries. Their thick coat needs care in summer:
 - **Brush 2 to 3 times a week**, daily during the spring moult.
 - A **cool, shaded** room and **fresh water** in several bowls.
 - **Never shut in** a car or a room without air.
-- Watch for **heatstroke**: panting, open mouth, weakness (see [heatstroke in dogs and cats](/en/blog/coup-de-chaleur-chien-chat)).
+- Watch for **heatstroke**: panting, open mouth, weakness (see [heatstroke in dogs and cats](/en/blog/coup-de-chaleur-chien-chat/)).
 
 > Don't shave them without your vet's advice: the coat also protects from the sun.
 
 ## Health
 
-Like all large cats, watch their **weight**, **heart** and **joints**. Keep vaccines up to date (see [cat vaccination schedule](/en/blog/vaccins-chat-calendrier)).
+Like all large cats, watch their **weight**, **heart** and **joints**. Keep vaccines up to date (see [cat vaccination schedule](/en/blog/vaccins-chat-calendrier/)).
 
 ## Dreaming of a big cat?
 
-Think about **adoption**: long-haired cats, and many beautiful beldi cats, are waiting for a family at associations. Read [adopting a dog or cat in Morocco](/en/blog/adopter-chien-chat-maroc).
+Think about **adoption**: long-haired cats, and many beautiful beldi cats, are waiting for a family at associations. Read [adopting a dog or cat in Morocco](/en/blog/adopter-chien-chat-maroc/).
 
 ## In short
 

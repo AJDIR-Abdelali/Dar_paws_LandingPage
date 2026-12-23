@@ -92,7 +92,7 @@ Demandez-le à l'association ou à l'ancien propriétaire, et vérifiez avec vot
 
 Dans l'application **DarPaws**, vous pouvez noter la stérilisation, les vaccins et chaque visite chez le vétérinaire dans le profil de votre animal, avec des rappels pour les prochains rendez-vous.
 
-À lire aussi : [Prix d'une consultation vétérinaire au Maroc](/blog/prix-consultation-veterinaire-maroc) · [Vaccins du chat : le calendrier complet](/blog/vaccins-chat-calendrier) · [Adopter un chien ou un chat au Maroc](/blog/adopter-chien-chat-maroc)
+À lire aussi : [Prix d'une consultation vétérinaire au Maroc](/blog/prix-consultation-veterinaire-maroc/) · [Vaccins du chat : le calendrier complet](/blog/vaccins-chat-calendrier/) · [Adopter un chien ou un chat au Maroc](/blog/adopter-chien-chat-maroc/)
 
 ---
 

@@ -94,7 +94,7 @@ Ask the association or previous owner, and check with your vet.
 
 In the **DarPaws** app, you can record the neutering, vaccines and every vet visit in your pet's profile, with reminders for upcoming appointments.
 
-Read also: [Vet consultation prices in Morocco](/en/blog/prix-consultation-veterinaire-maroc) · [Cat vaccination schedule](/en/blog/vaccins-chat-calendrier) · [Adopting a dog or cat in Morocco](/en/blog/adopter-chien-chat-maroc)
+Read also: [Vet consultation prices in Morocco](/en/blog/prix-consultation-veterinaire-maroc/) · [Cat vaccination schedule](/en/blog/vaccins-chat-calendrier/) · [Adopting a dog or cat in Morocco](/en/blog/adopter-chien-chat-maroc/)
 
 ---
 

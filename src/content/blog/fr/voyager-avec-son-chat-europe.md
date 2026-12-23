@@ -48,7 +48,7 @@ Chaque compagnie a ses règles : **cabine** (souvent jusqu'à 8 kg avec le sac),
 
 ## Si vous ne pouvez pas emmener votre animal
 
-Parfois, les délais sont trop courts. Une solution de garde fiable au Maroc vous laisse le temps de faire les démarches : lisez [partir en voyage sans son animal](/blog/partir-en-voyage-sans-son-animal).
+Parfois, les délais sont trop courts. Une solution de garde fiable au Maroc vous laisse le temps de faire les démarches : lisez [partir en voyage sans son animal](/blog/partir-en-voyage-sans-son-animal/).
 
 ## En résumé
 
@@ -58,7 +58,7 @@ Parfois, les délais sont trop courts. Une solution de garde fiable au Maroc vou
 
 *Sources : service-public.fr, douane.gouv.fr, ministère de l'Agriculture (France), LesMRE. Les règles peuvent changer : vérifiez avant le départ.*
 
-À lire aussi : [Vaccins du chat : le calendrier](/blog/vaccins-chat-calendrier) · [Vaccins du chien : le calendrier](/blog/vaccins-chien-calendrier)
+À lire aussi : [Vaccins du chat : le calendrier](/blog/vaccins-chat-calendrier/) · [Vaccins du chien : le calendrier](/blog/vaccins-chien-calendrier/)
 
 ---
 

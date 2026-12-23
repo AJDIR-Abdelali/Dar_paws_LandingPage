@@ -38,7 +38,7 @@ C'est le point qui a fait le plus réagir. Selon la presse, **nourrir des animau
 
 - **Vaccin contre la rage** à jour et carnet de santé complet.
 - Gardez vos **documents** (carnet, factures du vétérinaire) au même endroit.
-- Faites **stériliser** votre animal si vous ne voulez pas de portées : moins de chatons et chiots à la rue (voir [stérilisation : prix et âge idéal](/blog/prix-sterilisation-chat-chien-maroc)).
+- Faites **stériliser** votre animal si vous ne voulez pas de portées : moins de chatons et chiots à la rue (voir [stérilisation : prix et âge idéal](/blog/prix-sterilisation-chat-chien-maroc/)).
 - Prévoyez une solution de garde quand vous partez, plutôt que de laisser l'animal seul.
 
 ## En résumé
@@ -50,7 +50,7 @@ C'est le point qui a fait le plus réagir. Selon la presse, **nourrir des animau
 
 *Sources : Hespress, Le360, Le Matin, Medias24, TelQuel (2025-2026). Cet article informe, il ne remplace pas le texte officiel ni un avis juridique.*
 
-À lire aussi : [Chiens interdits au Maroc : la loi 56-12](/blog/chiens-interdits-maroc-loi-56-12) · [Animal perdu : que faire ?](/blog/chien-chat-perdu-que-faire)
+À lire aussi : [Chiens interdits au Maroc : la loi 56-12](/blog/chiens-interdits-maroc-loi-56-12/) · [Animal perdu : que faire ?](/blog/chien-chat-perdu-que-faire/)
 
 ---
 

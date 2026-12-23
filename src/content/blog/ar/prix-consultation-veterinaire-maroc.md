@@ -91,7 +91,7 @@ emoji: "🏥"
 
 مع **DarPaws**، سجّل كل زيارة للبيطري وكل لقاح وعلاج في ملف حيوانك. التطبيق يذكّرك بالمواعيد القادمة، فلن تبحث عن الدفتر بعد اليوم.
 
-اقرأ أيضاً: [جدول لقاحات الكلاب](/ar/blog/vaccins-chien-calendrier) · [تعقيم القطط والكلاب: الأسعار](/ar/blog/prix-sterilisation-chat-chien-maroc) · [البراغيث والقراد: كيف تحمي حيوانك](/ar/blog/puces-tiques-chien-chat)
+اقرأ أيضاً: [جدول لقاحات الكلاب](/ar/blog/vaccins-chien-calendrier/) · [تعقيم القطط والكلاب: الأسعار](/ar/blog/prix-sterilisation-chat-chien-maroc/) · [البراغيث والقراد: كيف تحمي حيوانك](/ar/blog/puces-tiques-chien-chat/)
 
 ---
 

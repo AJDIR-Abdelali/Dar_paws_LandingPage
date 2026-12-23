@@ -15,7 +15,7 @@ Do you live in Agdal, Hay Riad, Souissi, Salé or Temara and you're going away f
 - **A few hours of care**: for an evening, a wedding, a long day.
 - **Overnight care**: the animal sleeps at the sitter's, or the sitter comes to you.
 
-To compare with a boarding kennel, read [boarding or pet sitter: which to choose?](/en/blog/pension-ou-pet-sitter)
+To compare with a boarding kennel, read [boarding or pet sitter: which to choose?](/en/blog/pension-ou-pet-sitter/)
 
 ## How much does it cost?
 
@@ -26,7 +26,7 @@ There's no official rate: **each pet sitter sets their own prices**. What change
 - the **number of animals** and their needs (puppy, older pet, medication);
 - **busy periods**: summer holidays, Eid, the end of the year.
 
-> Example on DarPaws: a sitter might list **50 MAD per hour of care, 30 MAD per walk and 150 MAD per night**. These are examples; each sitter chooses their own. For Casablanca benchmarks, see [pet sitter prices in Casablanca](/en/blog/prix-pet-sitter-casablanca).
+> Example on DarPaws: a sitter might list **50 MAD per hour of care, 30 MAD per walk and 150 MAD per night**. These are examples; each sitter chooses their own. For Casablanca benchmarks, see [pet sitter prices in Casablanca](/en/blog/prix-pet-sitter-casablanca/).
 
 ## Questions to ask before you trust someone with your pet
 
@@ -36,7 +36,7 @@ There's no official rate: **each pet sitter sets their own prices**. What change
 4. **Emergencies**: give your vet's number and a contact person.
 5. **Updates**: ask for a photo or message after each visit.
 
-More tips: [how to choose a good pet sitter](/en/blog/choisir-un-bon-pet-sitter).
+More tips: [how to choose a good pet sitter](/en/blog/choisir-un-bon-pet-sitter/).
 
 ## Getting ready
 
@@ -47,7 +47,7 @@ More tips: [how to choose a good pet sitter](/en/blog/choisir-un-bon-pet-sitter)
 
 ## Find a pet sitter near you
 
-On **DarPaws**, you see pet sitters near your neighbourhood, with their **services and prices** before you book. You send a request, and the sitter accepts or suggests another time. And if you love animals, you can also **become a pet sitter** in Rabat or Temara: see [becoming a pet sitter in Morocco](/en/blog/devenir-pet-sitter-maroc).
+On **DarPaws**, you see pet sitters near your neighbourhood, with their **services and prices** before you book. You send a request, and the sitter accepts or suggests another time. And if you love animals, you can also **become a pet sitter** in Rabat or Temara: see [becoming a pet sitter in Morocco](/en/blog/devenir-pet-sitter-maroc/).
 
 ## In short
 
@@ -55,7 +55,7 @@ On **DarPaws**, you see pet sitters near your neighbourhood, with their **servic
 - Prices are free: compare service, distance and period.
 - Meet first, write instructions, share your vet's contact.
 
-Read also: [Separation anxiety in dogs](/en/blog/anxiete-separation-chien) · [Travelling without your pet](/en/blog/partir-en-voyage-sans-son-animal)
+Read also: [Separation anxiety in dogs](/en/blog/anxiete-separation-chien/) · [Travelling without your pet](/en/blog/partir-en-voyage-sans-son-animal/)
 
 ---
 

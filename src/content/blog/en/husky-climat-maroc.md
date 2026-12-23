@@ -29,7 +29,7 @@ This is the most common mistake. The double coat **also protects from the sun** 
 - **Never** in a car in the sun, not even for a few minutes.
 - Calm games in the hot hours: chew toys, treat searches.
 
-Know the signs of **heatstroke**: very heavy panting, a very red tongue, weakness, vomiting. It is an emergency: see [heatstroke in dogs and cats](/en/blog/coup-de-chaleur-chien-chat).
+Know the signs of **heatstroke**: very heavy panting, a very red tongue, weakness, vomiting. It is an emergency: see [heatstroke in dogs and cats](/en/blog/coup-de-chaleur-chien-chat/).
 
 ## Before adopting a husky, ask yourself
 
@@ -39,7 +39,7 @@ Know the signs of **heatstroke**: very heavy panting, a very red tongue, weaknes
 4. Can I live with **a lot of hair** in the house?
 5. Who will look after it, with the right care, when I go on holiday?
 
-If the answer is no, another dog may be happier with you. The [beldi dog](/en/blog/chien-beldi-adoption), for example, is well suited to Morocco's climate.
+If the answer is no, another dog may be happier with you. The [beldi dog](/en/blog/chien-beldi-adoption/), for example, is well suited to Morocco's climate.
 
 ## In short
 

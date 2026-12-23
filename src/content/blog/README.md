@@ -18,5 +18,7 @@
    ---
    ```
 3. Write the article in Markdown: `## Title`, `**bold**`, `- list`, `> tip`.
+   Links to other articles end with a slash: `[text](/ar/blog/some-article/)`.
+   Three related articles are added under each article automatically.
 4. Commit and push to `main`. Render rebuilds the site and the article is online in ~1 minute
    (home page "Blog" section, the blog list, and the sitemap).

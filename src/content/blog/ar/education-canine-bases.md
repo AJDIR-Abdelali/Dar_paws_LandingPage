@@ -94,7 +94,7 @@ emoji: "🎓"
 
 على **DarPaws**، صفِّ المختصين الذين يقدّمون خدمة **التدريب وتعديل السلوك**. كل ملف يعرض السعر لكل جلسة، أيام التوفّر والآراء. وتتواصل معهم على واتساب بعد قبول طلبك.
 
-اقرأ أيضاً: [استقبال جرو: قائمة التحضير](/ar/blog/accueillir-un-chiot-checklist) · [تبنّي كلب أو قط في المغرب](/ar/blog/adopter-chien-chat-maroc) · [كيف تختار pet sitter جيداً](/ar/blog/choisir-un-bon-pet-sitter)
+اقرأ أيضاً: [استقبال جرو: قائمة التحضير](/ar/blog/accueillir-un-chiot-checklist/) · [تبنّي كلب أو قط في المغرب](/ar/blog/adopter-chien-chat-maroc/) · [كيف تختار pet sitter جيداً](/ar/blog/choisir-un-bon-pet-sitter/)
 
 ---
 

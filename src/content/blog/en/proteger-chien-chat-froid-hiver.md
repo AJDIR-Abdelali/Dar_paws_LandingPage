@@ -78,7 +78,7 @@ If you'd like to help the neighbourhood cats: a **cardboard box or plastic crate
 
 A pet left alone in a cold house suffers quickly. On **DarPaws**, find a sitter near you for a visit, pet sitting or boarding, with prices shown before you book.
 
-Read also: [Travelling without your pet](/en/blog/partir-en-voyage-sans-son-animal) · [Fleas and ticks all year round](/en/blog/puces-tiques-chien-chat) · [Vet consultation prices](/en/blog/prix-consultation-veterinaire-maroc)
+Read also: [Travelling without your pet](/en/blog/partir-en-voyage-sans-son-animal/) · [Fleas and ticks all year round](/en/blog/puces-tiques-chien-chat/) · [Vet consultation prices](/en/blog/prix-consultation-veterinaire-maroc/)
 
 ---
 

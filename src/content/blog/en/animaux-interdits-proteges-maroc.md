@@ -42,7 +42,7 @@ Good intention, but **don't keep it**. A wild animal needs very specific food, s
 
 ## The right pets
 
-If you want an animal, choose a **domestic** one: cat, dog, rabbit, fish… And think about **adoption** first: associations across Morocco are looking for families. Read our guide to [adopting a dog or cat in Morocco](/en/blog/adopter-chien-chat-maroc).
+If you want an animal, choose a **domestic** one: cat, dog, rabbit, fish… And think about **adoption** first: associations across Morocco are looking for families. Read our guide to [adopting a dog or cat in Morocco](/en/blog/adopter-chien-chat-maroc/).
 
 ## In short
 
@@ -52,7 +52,7 @@ If you want an animal, choose a **domestic** one: cat, dog, rabbit, fish… And 
 
 *Sources: law 29-05 and decree 2-12-484 (Adala portal); CITES; Hespress and Le360 (ANEF seizures, 2025). This article informs; it is not legal advice.*
 
-Read also: [Banned dog breeds in Morocco: law 56-12](/en/blog/chiens-interdits-maroc-loi-56-12)
+Read also: [Banned dog breeds in Morocco: law 56-12](/en/blog/chiens-interdits-maroc-loi-56-12/)
 
 ---
 

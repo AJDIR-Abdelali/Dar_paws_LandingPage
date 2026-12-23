@@ -77,7 +77,7 @@ emoji: "❄️"
 
 الحيوان الذي يُترك وحده في منزل بارد يتألّم بسرعة. على **DarPaws**، اعثر على pet sitter قريب منك لزيارة أو رعاية أو إيواء، مع الأسعار واضحة قبل الحجز.
 
-اقرأ أيضاً: [السفر بدون حيوانك الأليف](/ar/blog/partir-en-voyage-sans-son-animal) · [البراغيث والقراد طوال السنة](/ar/blog/puces-tiques-chien-chat) · [سعر استشارة البيطري](/ar/blog/prix-consultation-veterinaire-maroc)
+اقرأ أيضاً: [السفر بدون حيوانك الأليف](/ar/blog/partir-en-voyage-sans-son-animal/) · [البراغيث والقراد طوال السنة](/ar/blog/puces-tiques-chien-chat/) · [سعر استشارة البيطري](/ar/blog/prix-consultation-veterinaire-maroc/)
 
 ---
 

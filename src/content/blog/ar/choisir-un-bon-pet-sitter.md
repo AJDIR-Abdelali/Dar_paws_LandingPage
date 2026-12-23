@@ -94,7 +94,7 @@ emoji: "⭐"
 
 على **DarPaws**، تُكتب الآراء بعد حجوزات حقيقية. ترى خدمات الـ pet sitter وأسعاره وأيام توفّره، وتتواصل معه على واتساب بعد قبول طلبك. ويمكن للـ pet sitters أيضاً توثيق هويتهم.
 
-اقرأ أيضاً: [أسعار الـ pet sitters في الدار البيضاء](/ar/blog/prix-pet-sitter-casablanca) · [الإيواء أم الـ pet sitter؟](/ar/blog/pension-ou-pet-sitter) · [كيف تصبح pet sitter في المغرب](/ar/blog/devenir-pet-sitter-maroc)
+اقرأ أيضاً: [أسعار الـ pet sitters في الدار البيضاء](/ar/blog/prix-pet-sitter-casablanca/) · [الإيواء أم الـ pet sitter؟](/ar/blog/pension-ou-pet-sitter/) · [كيف تصبح pet sitter في المغرب](/ar/blog/devenir-pet-sitter-maroc/)
 
 ---
 

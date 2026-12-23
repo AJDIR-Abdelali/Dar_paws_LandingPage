@@ -92,7 +92,7 @@ Si l'adoption ne se passe pas bien, contactez la personne ou l'association plut�
 
 Vous cherchez une famille pour un animal ? Publiez une annonce d'adoption dans DarPaws : vous choisissez à qui vous le confiez, et votre téléphone n'est partagé qu'après votre accord.
 
-À lire aussi : [Accueillir un chiot : la checklist](/blog/accueillir-un-chiot-checklist) · [Stérilisation : prix et âge idéal](/blog/prix-sterilisation-chat-chien-maroc) · [Vaccins du chat](/blog/vaccins-chat-calendrier)
+À lire aussi : [Accueillir un chiot : la checklist](/blog/accueillir-un-chiot-checklist/) · [Stérilisation : prix et âge idéal](/blog/prix-sterilisation-chat-chien-maroc/) · [Vaccins du chat](/blog/vaccins-chat-calendrier/)
 
 ---
 

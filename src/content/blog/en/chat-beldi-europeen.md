@@ -26,8 +26,8 @@ A cat that lived outside may carry parasites or an illness you cannot see. Book 
 |---|---|
 | **Full check-up** | eyes, ears, teeth, weight, skin |
 | **Deworming** | worms are very common in street cats |
-| **Fleas** | a treatment that fits its weight (see [fleas and ticks](/en/blog/puces-tiques-chien-chat)) |
-| **Vaccines** | cat flu and panleukopenia, plus rabies as your vet advises (see [cat vaccines](/en/blog/vaccins-chat-calendrier)) |
+| **Fleas** | a treatment that fits its weight (see [fleas and ticks](/en/blog/puces-tiques-chien-chat/)) |
+| **Vaccines** | cat flu and panleukopenia, plus rabies as your vet advises (see [cat vaccines](/en/blog/vaccins-chat-calendrier/)) |
 | **Tests** | your vet may suggest an FIV / FeLV test |
 | **Spaying or neutering** | recommended, from the age your vet gives |
 
@@ -40,7 +40,7 @@ If you already have a cat, keep the newcomer **apart** until the vet says it is 
 - A **quiet room** at first, with water, food, a litter box and a hiding place.
 - Let it come to you. No forced cuddles.
 - A clean **litter box**, away from the food bowl.
-- Good food, in small amounts at first (see [how much to feed your cat](/en/blog/combien-nourrir-chien-chat)).
+- Good food, in small amounts at first (see [how much to feed your cat](/en/blog/combien-nourrir-chien-chat/)).
 - Keep windows and terraces closed until it knows the place.
 
 ## Where to adopt one?
@@ -49,7 +49,7 @@ If you already have a cat, keep the newcomer **apart** until the vet says it is 
 - Found a kitten in the street? Ask a vet for advice first.
 - In DarPaws, the **Community** section shows free adoption posts near you.
 
-The full guide: [adopting a dog or cat in Morocco](/en/blog/adopter-chien-chat-maroc).
+The full guide: [adopting a dog or cat in Morocco](/en/blog/adopter-chien-chat-maroc/).
 
 ## In short
 

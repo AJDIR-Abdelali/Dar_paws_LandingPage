@@ -99,7 +99,7 @@ emoji: "🍫"
 
 في **DarPaws**، احفظ المعلومات الصحية وزيارات البيطري والعلاجات في ملف حيوانك. مفيد لتجد كل شيء معك في حالة طارئة.
 
-اقرأ أيضاً: [ضربة الشمس عند الكلاب والقطط](/ar/blog/coup-de-chaleur-chien-chat) · [سعر استشارة البيطري](/ar/blog/prix-consultation-veterinaire-maroc) · [استقبال جرو: قائمة التحضير](/ar/blog/accueillir-un-chiot-checklist)
+اقرأ أيضاً: [ضربة الشمس عند الكلاب والقطط](/ar/blog/coup-de-chaleur-chien-chat/) · [سعر استشارة البيطري](/ar/blog/prix-consultation-veterinaire-maroc/) · [استقبال جرو: قائمة التحضير](/ar/blog/accueillir-un-chiot-checklist/)
 
 ---
 

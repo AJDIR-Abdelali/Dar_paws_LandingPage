@@ -66,7 +66,7 @@ If your dog **hurts itself**, stops eating, or nothing improves after a few week
 
 If you work 9 hours a day, that's long for a dog. A **visit or a walk** in the middle of the day changes everything: it goes out, burns energy, sees someone. On **DarPaws**, find a sitter near you for a walk or a visit, with prices shown before you book.
 
-Read also: [Dog training basics](/en/blog/education-canine-bases) · [Choosing a good pet sitter](/en/blog/choisir-un-bon-pet-sitter) · [Boarding or pet sitter?](/en/blog/pension-ou-pet-sitter)
+Read also: [Dog training basics](/en/blog/education-canine-bases/) · [Choosing a good pet sitter](/en/blog/choisir-un-bon-pet-sitter/) · [Boarding or pet sitter?](/en/blog/pension-ou-pet-sitter/)
 
 ---
 

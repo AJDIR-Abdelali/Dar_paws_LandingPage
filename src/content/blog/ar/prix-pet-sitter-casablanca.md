@@ -74,7 +74,7 @@ emoji: "💰"
 **كم من الوقت مسبقاً يجب أن أحجز؟**
 من أسبوع إلى أسبوعين، وأبكر في العطل والصيف.
 
-اقرأ أيضاً: [الإيواء أم الـ pet sitter: ماذا تختار؟](/ar/blog/pension-ou-pet-sitter) · [كيف تختار pet sitter جيداً](/ar/blog/choisir-un-bon-pet-sitter) · [السفر بدون حيوانك الأليف](/ar/blog/partir-en-voyage-sans-son-animal)
+اقرأ أيضاً: [الإيواء أم الـ pet sitter: ماذا تختار؟](/ar/blog/pension-ou-pet-sitter/) · [كيف تختار pet sitter جيداً](/ar/blog/choisir-un-bon-pet-sitter/) · [السفر بدون حيوانك الأليف](/ar/blog/partir-en-voyage-sans-son-animal/)
 
 ---
 

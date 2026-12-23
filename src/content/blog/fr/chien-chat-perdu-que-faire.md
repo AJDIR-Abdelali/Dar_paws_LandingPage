@@ -87,7 +87,7 @@ Parfois plusieurs jours sans bouger, surtout s'il a eu peur. Continuez à cherch
 **J'ai trouvé un animal, que faire ?**
 Vérifiez s'il porte un collier, faites lire une éventuelle puce chez un vétérinaire, et regardez les annonces d'animaux perdus près de chez vous.
 
-À lire aussi : [Stérilisation : prix et âge idéal](/blog/prix-sterilisation-chat-chien-maroc) · [Adopter un chien ou un chat au Maroc](/blog/adopter-chien-chat-maroc) · [Comment choisir un bon pet-sitter](/blog/choisir-un-bon-pet-sitter)
+À lire aussi : [Stérilisation : prix et âge idéal](/blog/prix-sterilisation-chat-chien-maroc/) · [Adopter un chien ou un chat au Maroc](/blog/adopter-chien-chat-maroc/) · [Comment choisir un bon pet-sitter](/blog/choisir-un-bon-pet-sitter/)
 
 ---
 

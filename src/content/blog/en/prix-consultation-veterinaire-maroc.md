@@ -93,7 +93,7 @@ At least once a year for a healthy adult, more often for puppies, kittens and se
 
 With **DarPaws**, record every vet visit, vaccine and treatment in your pet's profile. The app reminds you of upcoming appointments, no more searching for the booklet.
 
-Read also: [Dog vaccination schedule](/en/blog/vaccins-chien-calendrier) · [Spaying and neutering: prices](/en/blog/prix-sterilisation-chat-chien-maroc) · [Fleas and ticks: how to protect your pet](/en/blog/puces-tiques-chien-chat)
+Read also: [Dog vaccination schedule](/en/blog/vaccins-chien-calendrier/) · [Spaying and neutering: prices](/en/blog/prix-sterilisation-chat-chien-maroc/) · [Fleas and ticks: how to protect your pet](/en/blog/puces-tiques-chien-chat/)
 
 ---
 

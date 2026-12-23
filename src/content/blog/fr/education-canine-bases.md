@@ -92,7 +92,7 @@ Dès l'arrivée du chiot, avec des exercices simples et des jeux.
 **Un chien adulte peut-il encore apprendre ?**
 Oui ! Il faut parfois un peu plus de patience, mais un chien apprend à tout âge.
 
-À lire aussi : [Accueillir un chiot : la checklist](/blog/accueillir-un-chiot-checklist) · [Comment choisir un bon pet-sitter](/blog/choisir-un-bon-pet-sitter) · [Adopter un chien ou un chat au Maroc](/blog/adopter-chien-chat-maroc)
+À lire aussi : [Accueillir un chiot : la checklist](/blog/accueillir-un-chiot-checklist/) · [Comment choisir un bon pet-sitter](/blog/choisir-un-bon-pet-sitter/) · [Adopter un chien ou un chat au Maroc](/blog/adopter-chien-chat-maroc/)
 
 ---
 

@@ -32,15 +32,15 @@ See a vet **quickly** if your cat:
 
 In rare cases, a hairball can **block the intestine**. That is an emergency. And frequent vomiting can also come from another illness.
 
-> **Never** give your cat a laxative or human medicine without your vet's advice. Some are toxic to cats (see [toxic foods](/en/blog/aliments-toxiques-chien-chat)).
+> **Never** give your cat a laxative or human medicine without your vet's advice. Some are toxic to cats (see [toxic foods](/en/blog/aliments-toxiques-chien-chat/)).
 
 ## How to reduce them
 
 - **Brush** your cat regularly: every day for long hair, once or twice a week for short hair. Every hair in the brush is one less in the stomach.
 - Ask your vet about a **hairball paste** or a high-**fibre** food.
 - Help it **drink**: several water bowls, a fountain, some wet food.
-- Treat **fleas**: they make cats lick more (see [fleas and ticks](/en/blog/puces-tiques-chien-chat)).
-- Keep it busy: a bored cat licks more (see [keeping an indoor cat happy](/en/blog/chat-appartement-heureux)).
+- Treat **fleas**: they make cats lick more (see [fleas and ticks](/en/blog/puces-tiques-chien-chat/)).
+- Keep it busy: a bored cat licks more (see [keeping an indoor cat happy](/en/blog/chat-appartement-heureux/)).
 
 ## In short
 

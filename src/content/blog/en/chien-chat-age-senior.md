@@ -80,7 +80,7 @@ An older pet still needs to move, but **differently**:
 
 Older pets often cope badly with boarding and change. A sitter who comes **to your home**, or who looks after few animals, is often more reassuring. On **DarPaws**, record its age, weight and care in its profile, and write its medication in the booking message.
 
-Read also: [Boarding or pet sitter?](/en/blog/pension-ou-pet-sitter) · [How much to feed your pet](/en/blog/combien-nourrir-chien-chat) · [Vet consultation prices](/en/blog/prix-consultation-veterinaire-maroc)
+Read also: [Boarding or pet sitter?](/en/blog/pension-ou-pet-sitter/) · [How much to feed your pet](/en/blog/combien-nourrir-chien-chat/) · [Vet consultation prices](/en/blog/prix-consultation-veterinaire-maroc/)
 
 ---
 

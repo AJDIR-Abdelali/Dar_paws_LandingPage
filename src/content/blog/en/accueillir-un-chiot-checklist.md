@@ -109,7 +109,7 @@ Often 3 to 4 meals for a young puppy, then 2 as an adult. Follow the food's reco
 
 In **DarPaws**, create your puppy's profile: weight, vaccines, treatments, vet visits. And when you travel, find a sitter or trainer nearby.
 
-Read also: [Dog vaccination schedule](/en/blog/vaccins-chien-calendrier) · [Dog training: the basics](/en/blog/education-canine-bases) · [Toxic foods for dogs and cats](/en/blog/aliments-toxiques-chien-chat)
+Read also: [Dog vaccination schedule](/en/blog/vaccins-chien-calendrier/) · [Dog training: the basics](/en/blog/education-canine-bases/) · [Toxic foods for dogs and cats](/en/blog/aliments-toxiques-chien-chat/)
 
 ---
 

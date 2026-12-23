@@ -100,7 +100,7 @@ Not always. Ask a groomer or vet: for some breeds, the coat protects from heat.
 
 On **DarPaws**, find a sitter for walks at cool times, or boarding during your holidays. You can also save your pet's health information to share it with the sitter.
 
-Read also: [Toxic foods for dogs and cats](/en/blog/aliments-toxiques-chien-chat) · [Fleas and ticks](/en/blog/puces-tiques-chien-chat) · [Travelling without your pet](/en/blog/partir-en-voyage-sans-son-animal)
+Read also: [Toxic foods for dogs and cats](/en/blog/aliments-toxiques-chien-chat/) · [Fleas and ticks](/en/blog/puces-tiques-chien-chat/) · [Travelling without your pet](/en/blog/partir-en-voyage-sans-son-animal/)
 
 ---
 

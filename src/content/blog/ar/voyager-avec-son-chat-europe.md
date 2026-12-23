@@ -47,7 +47,7 @@ emoji: "✈️"
 
 ## إذا لم تستطع أخذ حيوانك
 
-أحياناً تكون الآجال قصيرة جداً. وجود من يعتني به في المغرب يمنحك الوقت لإكمال الإجراءات: اقرأ [السفر بدون حيوانك](/ar/blog/partir-en-voyage-sans-son-animal).
+أحياناً تكون الآجال قصيرة جداً. وجود من يعتني به في المغرب يمنحك الوقت لإكمال الإجراءات: اقرأ [السفر بدون حيوانك](/ar/blog/partir-en-voyage-sans-son-animal/).
 
 ## باختصار
 
@@ -57,7 +57,7 @@ emoji: "✈️"
 
 *المصادر: service-public.fr، douane.gouv.fr، وزارة الفلاحة الفرنسية، LesMRE. القواعد قد تتغيّر: تأكد قبل السفر.*
 
-اقرأ أيضاً: [جدول تلقيح القط](/ar/blog/vaccins-chat-calendrier) · [جدول تلقيح الكلب](/ar/blog/vaccins-chien-calendrier)
+اقرأ أيضاً: [جدول تلقيح القط](/ar/blog/vaccins-chat-calendrier/) · [جدول تلقيح الكلب](/ar/blog/vaccins-chien-calendrier/)
 
 ---
 

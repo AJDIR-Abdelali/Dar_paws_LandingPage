@@ -91,7 +91,7 @@ Contact the association or the previous owner. Never abandon an animal in the st
 
 The **Community** tab in DarPaws lets you post or find animals to **adopt for free**, near you, with photos. You contact the person directly once they accept your message. You can also post **missing pets**, with alerts sent to neighbours within 5 km.
 
-Read also: [Lost dog or cat: what to do](/en/blog/chien-chat-perdu-que-faire) · [Welcoming a puppy: checklist](/en/blog/accueillir-un-chiot-checklist) · [Spaying and neutering: prices](/en/blog/prix-sterilisation-chat-chien-maroc)
+Read also: [Lost dog or cat: what to do](/en/blog/chien-chat-perdu-que-faire/) · [Welcoming a puppy: checklist](/en/blog/accueillir-un-chiot-checklist/) · [Spaying and neutering: prices](/en/blog/prix-sterilisation-chat-chien-maroc/)
 
 ---
 

@@ -29,7 +29,7 @@ C'est l'erreur la plus fréquente. Le double pelage **protège aussi du soleil**
 - **Jamais** dans une voiture au soleil, même quelques minutes.
 - Des jeux calmes aux heures chaudes : jouets à mâcher, recherche de friandises.
 
-Connaissez les signes du **coup de chaleur** : halètement très fort, langue très rouge, faiblesse, vomissements. C'est une urgence : voir [coup de chaleur chez le chien et le chat](/blog/coup-de-chaleur-chien-chat).
+Connaissez les signes du **coup de chaleur** : halètement très fort, langue très rouge, faiblesse, vomissements. C'est une urgence : voir [coup de chaleur chez le chien et le chat](/blog/coup-de-chaleur-chien-chat/).
 
 ## Avant d'adopter un husky, posez-vous ces questions
 
@@ -39,7 +39,7 @@ Connaissez les signes du **coup de chaleur** : halètement très fort, langue tr
 4. Puis-je supporter **beaucoup de poils** à la maison ?
 5. Qui le gardera, avec les bonnes précautions, pendant mes vacances ?
 
-Si la réponse est non, un autre chien sera peut-être plus heureux chez vous. Le [chien beldi](/blog/chien-beldi-adoption), par exemple, est bien adapté au climat marocain.
+Si la réponse est non, un autre chien sera peut-être plus heureux chez vous. Le [chien beldi](/blog/chien-beldi-adoption/), par exemple, est bien adapté au climat marocain.
 
 ## En résumé
 

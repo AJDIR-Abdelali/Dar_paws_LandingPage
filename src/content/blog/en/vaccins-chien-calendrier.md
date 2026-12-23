@@ -85,7 +85,7 @@ Abroad, the rabies vaccine and documents are required. Check well in advance wit
 
 In **DarPaws**, add each vaccine with its booster date. The app shows what's coming up on the home screen, for all your pets.
 
-Read also: [Cat vaccination schedule](/en/blog/vaccins-chat-calendrier) · [Welcoming a puppy: checklist](/en/blog/accueillir-un-chiot-checklist) · [Vet consultation prices](/en/blog/prix-consultation-veterinaire-maroc)
+Read also: [Cat vaccination schedule](/en/blog/vaccins-chat-calendrier/) · [Welcoming a puppy: checklist](/en/blog/accueillir-un-chiot-checklist/) · [Vet consultation prices](/en/blog/prix-consultation-veterinaire-maroc/)
 
 ---
 

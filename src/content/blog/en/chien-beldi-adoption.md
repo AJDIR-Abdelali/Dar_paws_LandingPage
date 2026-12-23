@@ -27,19 +27,19 @@ Many beldi dogs have lived on the street. They can be:
 - **sensitive** to sudden movements;
 - **independent**.
 
-With **patience**, **rewards** and a routine, they become wonderful companions. Avoid shouting and punishment. Start with the basics: name, recall, walking on a lead (see [dog training basics](/en/blog/education-canine-bases)).
+With **patience**, **rewards** and a routine, they become wonderful companions. Avoid shouting and punishment. Start with the basics: name, recall, walking on a lead (see [dog training basics](/en/blog/education-canine-bases/)).
 
 ## Basic care
 
 | Care | When |
 |---|---|
 | **Vet visit** | as soon as you adopt |
-| **Vaccines** (including rabies) | on schedule, then boosters (see [dog vaccines](/en/blog/vaccins-chien-calendrier)) |
+| **Vaccines** (including rabies) | on schedule, then boosters (see [dog vaccines](/en/blog/vaccins-chien-calendrier/)) |
 | **Deworming** | regularly, as your vet advises |
-| **Fleas and ticks** | treatment mainly in spring and summer (see [fleas and ticks](/en/blog/puces-tiques-chien-chat)) |
-| **Spaying / neutering** | recommended, for health and to avoid litters (see [spaying prices](/en/blog/prix-sterilisation-chat-chien-maroc)) |
+| **Fleas and ticks** | treatment mainly in spring and summer (see [fleas and ticks](/en/blog/puces-tiques-chien-chat/)) |
+| **Spaying / neutering** | recommended, for health and to avoid litters (see [spaying prices](/en/blog/prix-sterilisation-chat-chien-maroc/)) |
 
-For food, a portion suited to its weight is enough (see [how much to feed your dog](/en/blog/combien-nourrir-chien-chat)). It needs **daily walks** and play to burn energy.
+For food, a portion suited to its weight is enough (see [how much to feed your dog](/en/blog/combien-nourrir-chien-chat/)). It needs **daily walks** and play to burn energy.
 
 ## How to adopt one
 
@@ -48,7 +48,7 @@ For food, a portion suited to its weight is enough (see [how much to feed your d
 - Plan calm **first days**, with a corner of its own.
 - Think about who will look after it when you travel.
 
-The full guide: [adopting a dog or cat in Morocco](/en/blog/adopter-chien-chat-maroc) · [welcoming a puppy: checklist](/en/blog/accueillir-un-chiot-checklist).
+The full guide: [adopting a dog or cat in Morocco](/en/blog/adopter-chien-chat-maroc/) · [welcoming a puppy: checklist](/en/blog/accueillir-un-chiot-checklist/).
 
 ## In short
 

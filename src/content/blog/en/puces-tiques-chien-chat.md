@@ -92,7 +92,7 @@ Yes, with a product suitable for its age and weight, on your vet's advice.
 
 In **DarPaws**, record your pet's treatments (antiparasitic, deworming) and vaccines with their dates. Everything is in its profile, ready to show to the vet or sitter.
 
-Read also: [Dog vaccination schedule](/en/blog/vaccins-chien-calendrier) · [Vet consultation prices](/en/blog/prix-consultation-veterinaire-maroc) · [Heatstroke in dogs and cats](/en/blog/coup-de-chaleur-chien-chat)
+Read also: [Dog vaccination schedule](/en/blog/vaccins-chien-calendrier/) · [Vet consultation prices](/en/blog/prix-consultation-veterinaire-maroc/) · [Heatstroke in dogs and cats](/en/blog/coup-de-chaleur-chien-chat/)
 
 ---
 

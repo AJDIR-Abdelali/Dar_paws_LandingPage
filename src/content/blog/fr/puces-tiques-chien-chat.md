@@ -90,7 +90,7 @@ Leur efficacité est souvent limitée. Pour protéger contre les maladies, un tr
 
 Dans **DarPaws**, notez les visites et traitements de votre animal dans son profil, pour savoir en un coup d'œil ce qui a été fait.
 
-À lire aussi : [Vaccins du chien : le calendrier](/blog/vaccins-chien-calendrier) · [Coup de chaleur : les bons réflexes](/blog/coup-de-chaleur-chien-chat) · [Prix d'une consultation vétérinaire](/blog/prix-consultation-veterinaire-maroc)
+À lire aussi : [Vaccins du chien : le calendrier](/blog/vaccins-chien-calendrier/) · [Coup de chaleur : les bons réflexes](/blog/coup-de-chaleur-chien-chat/) · [Prix d'une consultation vétérinaire](/blog/prix-consultation-veterinaire-maroc/)
 
 ---
 

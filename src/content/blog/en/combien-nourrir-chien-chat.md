@@ -42,7 +42,7 @@ For large dogs that eat fast, two meals rather than one and **no intense exercis
 
 Treats, bits of bread, cheese, khobz dipped in sauce… it all adds up. Simple rule: treats shouldn't exceed **about 10% of what it eats** in a day. For training, use a few kibbles taken from its daily portion.
 
-And watch out for dangerous foods: chocolate, grapes, onion, garlic, cooked bones… see our article on [toxic foods](/en/blog/aliments-toxiques-chien-chat).
+And watch out for dangerous foods: chocolate, grapes, onion, garlic, cooked bones… see our article on [toxic foods](/en/blog/aliments-toxiques-chien-chat/).
 
 ## 5. Neutered cats: watch the weight
 
@@ -75,7 +75,7 @@ It's possible, but "rice + chicken" every day **isn't enough** in the long run: 
 
 When someone looks after your pet, the exact amount, meal times and allowed treats make all the difference. On **DarPaws**, write your instructions in the booking message: your sitter has them right there.
 
-Read also: [Toxic foods for dogs and cats](/en/blog/aliments-toxiques-chien-chat) · [Neutering prices in Morocco](/en/blog/prix-sterilisation-chat-chien-maroc) · [Welcoming a puppy: the checklist](/en/blog/accueillir-un-chiot-checklist)
+Read also: [Toxic foods for dogs and cats](/en/blog/aliments-toxiques-chien-chat/) · [Neutering prices in Morocco](/en/blog/prix-sterilisation-chat-chien-maroc/) · [Welcoming a puppy: the checklist](/en/blog/accueillir-un-chiot-checklist/)
 
 ---
 

@@ -94,7 +94,7 @@ C'est justement l'intérêt de la rencontre ou d'un essai court avant le vrai s�
 
 Sur **DarPaws**, voyez les gardiens près de chez vous sur la carte, leurs services, leurs prix, leurs disponibilités et les avis. Une fois la demande acceptée, vous discutez directement sur WhatsApp.
 
-À lire aussi : [Prix d'un pet-sitter à Casablanca](/blog/prix-pet-sitter-casablanca) · [Pension ou pet-sitter : que choisir ?](/blog/pension-ou-pet-sitter) · [Partir en voyage sans son animal](/blog/partir-en-voyage-sans-son-animal)
+À lire aussi : [Prix d'un pet-sitter à Casablanca](/blog/prix-pet-sitter-casablanca/) · [Pension ou pet-sitter : que choisir ?](/blog/pension-ou-pet-sitter/) · [Partir en voyage sans son animal](/blog/partir-en-voyage-sans-son-animal/)
 
 ---
 

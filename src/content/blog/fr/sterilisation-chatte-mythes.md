@@ -13,7 +13,7 @@ La stérilisation est l'un des gestes les plus utiles pour la santé de votre ch
 
 ## Idée reçue n° 2 : « Elle va devenir grosse »
 
-**Pas forcément.** Après l'opération, elle dépense un peu moins d'énergie et a souvent plus faim. Si on garde la même ration, elle grossit. La solution : **adapter la quantité** (ou passer à une alimentation pour chat stérilisé) et la faire **jouer**. Voir [combien nourrir son chat](/blog/combien-nourrir-chien-chat).
+**Pas forcément.** Après l'opération, elle dépense un peu moins d'énergie et a souvent plus faim. Si on garde la même ration, elle grossit. La solution : **adapter la quantité** (ou passer à une alimentation pour chat stérilisé) et la faire **jouer**. Voir [combien nourrir son chat](/blog/combien-nourrir-chien-chat/).
 
 ## Idée reçue n° 3 : « Ça change son caractère »
 
@@ -37,7 +37,7 @@ C'est une opération **courante**, faite sous anesthésie générale. Le vétér
 
 ## Et le prix ?
 
-Il varie selon la ville et le vétérinaire. Repères et conseils : [prix de la stérilisation au Maroc](/blog/prix-sterilisation-chat-chien-maroc). Certaines **associations** organisent des campagnes à prix réduit.
+Il varie selon la ville et le vétérinaire. Repères et conseils : [prix de la stérilisation au Maroc](/blog/prix-sterilisation-chat-chien-maroc/). Certaines **associations** organisent des campagnes à prix réduit.
 
 ## En résumé
 

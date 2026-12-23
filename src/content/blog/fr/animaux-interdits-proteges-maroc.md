@@ -42,7 +42,7 @@ C'est une bonne intention, mais **ne le gardez pas**. Un animal sauvage a besoin
 
 ## Les bons animaux de compagnie
 
-Si vous voulez un animal, choisissez un animal **domestique** : chat, chien, lapin, poisson… Et pensez d'abord à l'**adoption** : des associations dans tout le Maroc cherchent des familles. Lisez notre guide [adopter un chien ou un chat au Maroc](/blog/adopter-chien-chat-maroc).
+Si vous voulez un animal, choisissez un animal **domestique** : chat, chien, lapin, poisson… Et pensez d'abord à l'**adoption** : des associations dans tout le Maroc cherchent des familles. Lisez notre guide [adopter un chien ou un chat au Maroc](/blog/adopter-chien-chat-maroc/).
 
 ## En résumé
 
@@ -52,7 +52,7 @@ Si vous voulez un animal, choisissez un animal **domestique** : chat, chien, lap
 
 *Sources : loi 29-05 et décret 2-12-484 (portail Adala) ; CITES ; Hespress et Le360 (saisies ANEF, 2025). Cet article informe, il ne remplace pas un avis juridique.*
 
-À lire aussi : [Chiens interdits au Maroc : la loi 56-12](/blog/chiens-interdits-maroc-loi-56-12)
+À lire aussi : [Chiens interdits au Maroc : la loi 56-12](/blog/chiens-interdits-maroc-loi-56-12/)
 
 ---
 

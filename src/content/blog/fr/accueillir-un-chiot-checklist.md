@@ -97,7 +97,7 @@ Dès son arrivée, avec des séances courtes et positives.
 
 Dans **DarPaws**, créez le profil de votre chiot, ajoutez ses vaccins et ses rendez-vous chez le vétérinaire, et recevez des rappels. Besoin de quelqu'un pour le sortir à midi ? Trouvez un gardien près de chez vous.
 
-À lire aussi : [Vaccins du chien : le calendrier](/blog/vaccins-chien-calendrier) · [Éducation canine : les bases](/blog/education-canine-bases) · [Aliments toxiques pour les chiens et les chats](/blog/aliments-toxiques-chien-chat)
+À lire aussi : [Vaccins du chien : le calendrier](/blog/vaccins-chien-calendrier/) · [Éducation canine : les bases](/blog/education-canine-bases/) · [Aliments toxiques pour les chiens et les chats](/blog/aliments-toxiques-chien-chat/)
 
 ---
 

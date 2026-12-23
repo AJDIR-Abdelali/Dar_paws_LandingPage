@@ -7,7 +7,7 @@ import { OPERATOR } from '../i18n/terms';
 interface Props { lang: Lang }
 const { lang } = Astro.props;
 const s = t(lang);
-const home = base(lang) || '/';
+const home = `${base(lang)}/`;
 ---
 <footer class="footer">
   <div class="container grid">
@@ -21,7 +21,7 @@ const home = base(lang) || '/';
       <a href={`${home}#features`}>{s.nav.features}</a>
       <a href={`${home}#how`}>{s.nav.how}</a>
       <a href={`${home}#caretakers`}>{s.nav.caretakers}</a>
-      <a href={`${base(lang)}/blog`}>{s.nav.blog}</a>
+      <a href={`${base(lang)}/blog/`}>{s.nav.blog}</a>
     </div>
     <div>
       <h4>{s.footer.legal}</h4>

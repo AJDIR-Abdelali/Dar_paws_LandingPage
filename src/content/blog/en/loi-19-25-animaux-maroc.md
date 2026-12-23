@@ -37,7 +37,7 @@ This drew the most reactions. According to the press, **feeding stray animals in
 
 - **Rabies vaccine** up to date and a complete health booklet.
 - Keep your **documents** (booklet, vet invoices) in one place.
-- **Spay or neuter** your pet if you don't want litters: fewer kittens and puppies on the street (see [spaying and neutering: prices and best age](/en/blog/prix-sterilisation-chat-chien-maroc)).
+- **Spay or neuter** your pet if you don't want litters: fewer kittens and puppies on the street (see [spaying and neutering: prices and best age](/en/blog/prix-sterilisation-chat-chien-maroc/)).
 - Plan care for when you travel instead of leaving the animal alone.
 
 ## In short
@@ -49,7 +49,7 @@ This drew the most reactions. According to the press, **feeding stray animals in
 
 *Sources: Hespress, Le360, Le Matin, Medias24, TelQuel (2025-2026). This article informs; it does not replace the official text or legal advice.*
 
-Read also: [Banned dog breeds in Morocco: law 56-12](/en/blog/chiens-interdits-maroc-loi-56-12) · [Lost pet: what to do](/en/blog/chien-chat-perdu-que-faire)
+Read also: [Banned dog breeds in Morocco: law 56-12](/en/blog/chiens-interdits-maroc-loi-56-12/) · [Lost pet: what to do](/en/blog/chien-chat-perdu-que-faire/)
 
 ---
 

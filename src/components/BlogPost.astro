@@ -2,12 +2,14 @@
 import Base from '../layouts/Base.astro';
 import PlayBadge from './PlayBadge.astro';
 import { render, type CollectionEntry } from 'astro:content';
-import { formatDate } from '../lib/blog';
+import PostCard from './PostCard.astro';
+import { formatDate, getPosts, relatedPosts } from '../lib/blog';
 import { t, base, type Lang } from '../i18n/ui';
 interface Props { lang: Lang; post: CollectionEntry<'blog'> }
 const { lang, post } = Astro.props;
 const s = t(lang);
 const { Content } = await render(post);
+const related = relatedPosts(post, await getPosts(lang));
 const url = new URL(Astro.url.pathname.endsWith('/') ? Astro.url.pathname : `${Astro.url.pathname}/`, Astro.site).href;
 const blogUrl = new URL(`${base(lang)}/blog/`, Astro.site).href;
 // Google cuts titles after about 60 characters: only add the brand when it fits.
@@ -28,7 +30,7 @@ const jsonLd = [
 <Base lang={lang} title={pageTitle} description={post.data.description} ogType="article" jsonLd={jsonLd}>
   <article class="article">
     <div class="container narrow">
-      <a class="back" href={`${base(lang)}/blog`}>
+      <a class="back" href={`${base(lang)}/blog/`}>
         <span aria-hidden="true">{lang === 'ar' ? '→' : '←'}</span> {s.blog.back}
       </a>
       <header class="head">
@@ -46,6 +48,10 @@ const jsonLd = [
         <PlayBadge lang={lang} />
       </aside>
     </div>
+    <nav class="container related" aria-labelledby="related-title">
+      <h2 id="related-title">{s.blog.related}</h2>
+      <div class="posts">{related.map((p) => <PostCard post={p} lang={lang} />)}</div>
+    </nav>
   </article>
 </Base>
 
@@ -80,5 +86,9 @@ const jsonLd = [
   .cta { margin-top: 56px; display: flex; align-items: center; justify-content: space-between; gap: 24px; flex-wrap: wrap; background: var(--bg-soft); border-radius: var(--radius-lg); padding: 32px; }
   .cta h2 { font-size: 24px; letter-spacing: -0.02em; }
   .cta p { color: var(--ink-2); margin-top: 6px; }
+  .related { margin-top: clamp(48px, 7vw, 80px); }
+  .related h2 { font-size: clamp(24px, 3vw, 30px); letter-spacing: -0.02em; margin-bottom: 24px; }
+  .posts { display: grid; grid-template-columns: repeat(3, 1fr); gap: 24px; }
+  @media (max-width: 960px) { .posts { grid-template-columns: 1fr; } }
   @media (max-width: 600px) { .cta { flex-direction: column; text-align: center; } }
 </style>

@@ -95,7 +95,7 @@ Surveillez-le de près et appelez le vétérinaire, surtout en cas de vomissemen
 
 Dans **DarPaws**, notez le nom de votre vétérinaire dans les visites et vaccins de votre animal : vous retrouvez ses informations en un instant en cas d'urgence.
 
-À lire aussi : [Prix d'une consultation vétérinaire](/blog/prix-consultation-veterinaire-maroc) · [Coup de chaleur : les bons réflexes](/blog/coup-de-chaleur-chien-chat) · [Accueillir un chiot : la checklist](/blog/accueillir-un-chiot-checklist)
+À lire aussi : [Prix d'une consultation vétérinaire](/blog/prix-consultation-veterinaire-maroc/) · [Coup de chaleur : les bons réflexes](/blog/coup-de-chaleur-chien-chat/) · [Accueillir un chiot : la checklist](/blog/accueillir-un-chiot-checklist/)
 
 ---
 

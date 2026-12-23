@@ -43,7 +43,7 @@ Pour les grands chiens qui mangent vite, deux repas plutôt qu'un seul et **pas 
 
 Les friandises, les morceaux de pain, le fromage, le khobz trempé dans la sauce… tout ça s'ajoute. Règle simple : les friandises ne doivent pas dépasser **environ 10 % de ce qu'il mange** dans la journée. Pour l'éducation, utilisez quelques croquettes prises dans sa ration.
 
-Et attention aux aliments dangereux : chocolat, raisin, oignon, ail, os cuits… voir notre article sur les [aliments toxiques](/blog/aliments-toxiques-chien-chat).
+Et attention aux aliments dangereux : chocolat, raisin, oignon, ail, os cuits… voir notre article sur les [aliments toxiques](/blog/aliments-toxiques-chien-chat/).
 
 ## 5. Le chat stérilisé : attention au poids
 
@@ -76,7 +76,7 @@ C'est possible, mais un repas « riz + poulet » tous les jours **ne suffit pas*
 
 Quand quelqu'un garde votre animal, la quantité exacte, les heures des repas et les friandises autorisées changent tout. Sur **DarPaws**, écrivez vos consignes dans le message de la réservation : votre gardien les a sous les yeux.
 
-À lire aussi : [Aliments toxiques pour le chien et le chat](/blog/aliments-toxiques-chien-chat) · [Prix de la stérilisation au Maroc](/blog/prix-sterilisation-chat-chien-maroc) · [Accueillir un chiot : la checklist](/blog/accueillir-un-chiot-checklist)
+À lire aussi : [Aliments toxiques pour le chien et le chat](/blog/aliments-toxiques-chien-chat/) · [Prix de la stérilisation au Maroc](/blog/prix-sterilisation-chat-chien-maroc/) · [Accueillir un chiot : la checklist](/blog/accueillir-un-chiot-checklist/)
 
 ---
 

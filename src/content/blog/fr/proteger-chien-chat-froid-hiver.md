@@ -78,7 +78,7 @@ Si vous voulez aider les chats du quartier : un **carton ou une caisse en plasti
 
 Un animal laissé seul dans une maison froide souffre vite. Sur **DarPaws**, trouvez un gardien près de chez vous pour une visite, une garde ou une pension, avec les prix affichés avant de réserver.
 
-À lire aussi : [Partir en voyage sans son animal](/blog/partir-en-voyage-sans-son-animal) · [Puces et tiques toute l'année](/blog/puces-tiques-chien-chat) · [Prix d'une consultation vétérinaire](/blog/prix-consultation-veterinaire-maroc)
+À lire aussi : [Partir en voyage sans son animal](/blog/partir-en-voyage-sans-son-animal/) · [Puces et tiques toute l'année](/blog/puces-tiques-chien-chat/) · [Prix d'une consultation vétérinaire](/blog/prix-consultation-veterinaire-maroc/)
 
 ---
 

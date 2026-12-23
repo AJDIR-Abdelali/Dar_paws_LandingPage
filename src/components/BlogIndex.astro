@@ -1,14 +1,23 @@
 ---
 import Base from '../layouts/Base.astro';
 import PostCard from './PostCard.astro';
-import { getPosts } from '../lib/blog';
-import { t, type Lang } from '../i18n/ui';
+import { getPosts, postSlug } from '../lib/blog';
+import { t, base, type Lang } from '../i18n/ui';
 interface Props { lang: Lang }
 const { lang } = Astro.props;
 const s = t(lang);
 const posts = await getPosts(lang);
+const abs = (p: string) => new URL(`${base(lang)}${p}`, Astro.site).href;
+const jsonLd = [
+  { '@type': 'Blog', name: s.blog.pageTitle, description: s.blog.pageMeta, url: abs('/blog/'), inLanguage: lang,
+    publisher: { '@type': 'Organization', name: 'DarPaws', url: new URL('/', Astro.site).href },
+    blogPost: posts.map((p) => ({ '@type': 'BlogPosting', headline: p.data.title, url: abs(`/blog/${postSlug(p)}/`), datePublished: p.data.date.toISOString() })) },
+  { '@type': 'BreadcrumbList', itemListElement: [
+    { '@type': 'ListItem', position: 1, name: 'DarPaws', item: abs('/') },
+    { '@type': 'ListItem', position: 2, name: 'Blog', item: abs('/blog/') } ] },
+];
 ---
-<Base lang={lang} title={`${s.blog.pageTitle} — DarPaws`} description={s.blog.pageMeta}>
+<Base lang={lang} title={`${s.blog.pageTitle} — DarPaws`} description={s.blog.pageMeta} jsonLd={jsonLd}>
   <section class="section top">
     <div class="container">
       <div class="section-head" data-reveal>

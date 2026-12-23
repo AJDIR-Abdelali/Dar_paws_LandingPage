@@ -35,9 +35,9 @@ On the night of 31 December, and sometimes for days before, **firecrackers and f
 
 - Check they haven't **swallowed** anything (firecracker remains) or hurt themselves while panicking.
 - The next day, pick up **firecracker debris** before the walk: it's toxic.
-- If your pet escaped, act fast: read [lost pet: what to do](/en/blog/chien-chat-perdu-que-faire).
+- If your pet escaped, act fast: read [lost pet: what to do](/en/blog/chien-chat-perdu-que-faire/).
 
-> And if you celebrate New Year elsewhere, don't leave your pet alone all night: a pet sitter can stay with them. See [how to choose a good pet sitter](/en/blog/choisir-un-bon-pet-sitter).
+> And if you celebrate New Year elsewhere, don't leave your pet alone all night: a pet sitter can stay with them. See [how to choose a good pet sitter](/en/blog/choisir-un-bon-pet-sitter/).
 
 ## In short
 
@@ -45,7 +45,7 @@ On the night of 31 December, and sometimes for days before, **firecrackers and f
 - On the night: early walk on a lead, close everything, music, stay close.
 - After: check they're fine, clear the debris.
 
-Read also: [Separation anxiety in dogs](/en/blog/anxiete-separation-chien) · [Protecting pets from the cold](/en/blog/proteger-chien-chat-froid-hiver)
+Read also: [Separation anxiety in dogs](/en/blog/anxiete-separation-chien/) · [Protecting pets from the cold](/en/blog/proteger-chien-chat-froid-hiver/)
 
 ---
 

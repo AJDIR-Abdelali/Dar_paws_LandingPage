@@ -48,7 +48,7 @@ Each airline has its own rules: **cabin** (often up to 8 kg including the bag), 
 
 ## If you can't take your pet
 
-Sometimes the timings are too short. Reliable care in Morocco gives you time to do the paperwork: read [travelling without your pet](/en/blog/partir-en-voyage-sans-son-animal).
+Sometimes the timings are too short. Reliable care in Morocco gives you time to do the paperwork: read [travelling without your pet](/en/blog/partir-en-voyage-sans-son-animal/).
 
 ## In short
 
@@ -58,7 +58,7 @@ Sometimes the timings are too short. Reliable care in Morocco gives you time to 
 
 *Sources: service-public.fr, douane.gouv.fr, French Ministry of Agriculture, LesMRE. Rules can change: check before you travel.*
 
-Read also: [Cat vaccination schedule](/en/blog/vaccins-chat-calendrier) · [Dog vaccination schedule](/en/blog/vaccins-chien-calendrier)
+Read also: [Cat vaccination schedule](/en/blog/vaccins-chat-calendrier/) · [Dog vaccination schedule](/en/blog/vaccins-chien-calendrier/)
 
 ---
 

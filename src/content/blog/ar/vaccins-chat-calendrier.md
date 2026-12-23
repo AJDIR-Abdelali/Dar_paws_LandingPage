@@ -82,7 +82,7 @@ emoji: "🐱"
 
 في **DarPaws**، أضف لقاحات قطك وتاريخ تجديدها. التطبيق يعرض المواعيد القادمة في الصفحة الرئيسية.
 
-اقرأ أيضاً: [جدول لقاحات الكلاب](/ar/blog/vaccins-chien-calendrier) · [تعقيم القطط والكلاب: الأسعار والعمر](/ar/blog/prix-sterilisation-chat-chien-maroc) · [السفر بدون حيوانك الأليف](/ar/blog/partir-en-voyage-sans-son-animal)
+اقرأ أيضاً: [جدول لقاحات الكلاب](/ar/blog/vaccins-chien-calendrier/) · [تعقيم القطط والكلاب: الأسعار والعمر](/ar/blog/prix-sterilisation-chat-chien-maroc/) · [السفر بدون حيوانك الأليف](/ar/blog/partir-en-voyage-sans-son-animal/)
 
 ---
 

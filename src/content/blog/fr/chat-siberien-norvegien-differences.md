@@ -41,17 +41,17 @@ Ces chats viennent de pays froids. Leur fourrure épaisse demande des précautio
 - **Brossage 2 à 3 fois par semaine**, tous les jours pendant la mue (printemps).
 - Une pièce **fraîche et ombragée**, de l'**eau fraîche** dans plusieurs bols.
 - **Jamais enfermé** dans une voiture ou une pièce sans air.
-- Surveillez les signes de **coup de chaleur** : halètement, bouche ouverte, faiblesse (voir [coup de chaleur chez le chien et le chat](/blog/coup-de-chaleur-chien-chat)).
+- Surveillez les signes de **coup de chaleur** : halètement, bouche ouverte, faiblesse (voir [coup de chaleur chez le chien et le chat](/blog/coup-de-chaleur-chien-chat/)).
 
 > Ne les rasez pas sans avis du vétérinaire : la fourrure protège aussi du soleil.
 
 ## Santé
 
-Comme tous les grands chats, surveillez le **poids**, le **cœur** et les **articulations**. Gardez les vaccins à jour (voir [vaccins du chat : le calendrier](/blog/vaccins-chat-calendrier)).
+Comme tous les grands chats, surveillez le **poids**, le **cœur** et les **articulations**. Gardez les vaccins à jour (voir [vaccins du chat : le calendrier](/blog/vaccins-chat-calendrier/)).
 
 ## Vous rêvez d'un grand chat ?
 
-Pensez à l'**adoption** : des chats à poil long, et beaucoup de chats beldi magnifiques, attendent une famille dans les associations. Lisez [adopter un chien ou un chat au Maroc](/blog/adopter-chien-chat-maroc).
+Pensez à l'**adoption** : des chats à poil long, et beaucoup de chats beldi magnifiques, attendent une famille dans les associations. Lisez [adopter un chien ou un chat au Maroc](/blog/adopter-chien-chat-maroc/).
 
 ## En résumé
 

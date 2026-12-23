@@ -99,7 +99,7 @@ Opinions differ. Ask your vet; cooked bones are in any case to be avoided.
 
 In **DarPaws**, save health information, vet visits and treatments in your pet's profile. Handy to have everything with you in an emergency.
 
-Read also: [Heatstroke in dogs and cats](/en/blog/coup-de-chaleur-chien-chat) · [Vet consultation prices](/en/blog/prix-consultation-veterinaire-maroc) · [Welcoming a puppy: checklist](/en/blog/accueillir-un-chiot-checklist)
+Read also: [Heatstroke in dogs and cats](/en/blog/coup-de-chaleur-chien-chat/) · [Vet consultation prices](/en/blog/prix-consultation-veterinaire-maroc/) · [Welcoming a puppy: checklist](/en/blog/accueillir-un-chiot-checklist/)
 
 ---
 

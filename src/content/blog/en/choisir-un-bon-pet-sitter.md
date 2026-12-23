@@ -96,7 +96,7 @@ Try another meeting, or another sitter. Each animal has its preferences.
 
 On **DarPaws**, reviews are left after real bookings. You see the sitter's services, prices and available days, and you chat on WhatsApp once your request is accepted. Sitters can also verify their identity.
 
-Read also: [Pet sitter prices in Casablanca](/en/blog/prix-pet-sitter-casablanca) · [Boarding or pet sitter?](/en/blog/pension-ou-pet-sitter) · [Becoming a pet sitter in Morocco](/en/blog/devenir-pet-sitter-maroc)
+Read also: [Pet sitter prices in Casablanca](/en/blog/prix-pet-sitter-casablanca/) · [Boarding or pet sitter?](/en/blog/pension-ou-pet-sitter/) · [Becoming a pet sitter in Morocco](/en/blog/devenir-pet-sitter-maroc/)
 
 ---
 

@@ -84,7 +84,7 @@ Serious side effects are rare. The benefits far outweigh the risks.
 
 In **DarPaws**, add your cat's vaccines and their booster date. The app shows upcoming dates on the home screen.
 
-Read also: [Dog vaccination schedule](/en/blog/vaccins-chien-calendrier) · [Spaying and neutering: prices and age](/en/blog/prix-sterilisation-chat-chien-maroc) · [Travelling without your pet](/en/blog/partir-en-voyage-sans-son-animal)
+Read also: [Dog vaccination schedule](/en/blog/vaccins-chien-calendrier/) · [Spaying and neutering: prices and age](/en/blog/prix-sterilisation-chat-chien-maroc/) · [Travelling without your pet](/en/blog/partir-en-voyage-sans-son-animal/)
 
 ---
 
