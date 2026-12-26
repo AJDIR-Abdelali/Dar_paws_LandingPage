@@ -57,4 +57,7 @@ export const BLOG_PHOTOS: Record<string, { pexels: number; alt: Record<Lang, str
   "carnet-sante-chien-chat": { pexels: 7469213, alt: { fr: "Chien qui va recevoir un vaccin chez le vétérinaire", en: "Dog about to get a vaccine at the vet", ar: "كلب سيتلقى اللقاح عند الطبيب البيطري" } },
   "chat-qui-vomit": { pexels: 4074742, alt: { fr: "Chat tricolore couché, l'air fatigué", en: "Calico cat lying down, looking tired", ar: "قطة ثلاثية الألوان مستلقية وتبدو متعبة" } },
   "pension-chien-chat-tanger": { pexels: 15047486, alt: { fr: "Deux chiens en laisse sur une plage", en: "Two dogs on leads on a beach", ar: "كلبان مربوطان على الشاطئ" } },
+  "choisir-veterinaire-casablanca": { pexels: 6235019, alt: { fr: "Vétérinaire qui examine un petit chien à côté de sa propriétaire", en: "Vet examining a small dog next to its owner", ar: "طبيب بيطري يفحص كلباً صغيراً بجانب صاحبته" } },
+  "vivre-avec-malinois-maroc": { pexels: 41246459, alt: { fr: "Malinois couché dans l'herbe, les oreilles dressées", en: "Malinois lying on the grass with its ears up", ar: "كلب مالينوا مستلقٍ على العشب وأذناه منتصبتان" } },
+  "croquettes-chat-sterilise-maroc": { pexels: 16618557, alt: { fr: "Chat gris qui mange des croquettes dans une gamelle verte", en: "Grey cat eating dry food from a green bowl", ar: "قط رمادي يأكل الأكل الجاف من وعاء أخضر" } },
 };
