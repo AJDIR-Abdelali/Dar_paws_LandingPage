@@ -21,6 +21,10 @@ The signs appear **when you leave**, or just after:
 
 > A puppy that chews everything or a bored dog doesn't necessarily have anxiety. The difference: an anxious dog is **in distress**, and the problems almost always start **within the first minutes** after you leave. Filming your dog with a phone while you're out helps a lot.
 
+🛒 **See it on Jumia:** <a href="https://jmia.io/yZAfN10" rel="sponsored nofollow noopener" target="_blank">TP-Link Tapo C200 camera</a> (274 DH on 26 December 2026). It shows you what your dog does while you are away. It has to stay plugged in, so hide the cable well.
+
+*Affiliate link: if you buy, DarPaws may receive a small reward from Jumia. The price stays the same for you.*
+
 ## Why does it happen?
 
 - a dog that was **never taught to be alone**, especially one adopted during holidays or a work-from-home period;

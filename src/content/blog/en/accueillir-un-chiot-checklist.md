@@ -21,6 +21,10 @@ A puppy arriving is joy… and a lot of questions. What to buy? How to prepare t
 | Brush | suited to its coat |
 | Carrier or crate | for the car and the vet |
 
+🛒 **See it on Jumia:** <a href="https://jmia.io/MkDCXGI" rel="sponsored nofollow noopener" target="_blank">10 absorbent puppy pads, 60 x 60 cm</a> (89 DH on 26 December 2026).
+
+*Affiliate link: if you buy, DarPaws may receive a small reward from Jumia. The price stays the same for you.*
+
 ## Prepare the house
 
 Puppies explore everything with their mouth. Before it arrives:

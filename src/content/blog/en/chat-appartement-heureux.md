@@ -19,6 +19,10 @@ Scratching is a **natural need**: it keeps claws healthy and marks territory. Pu
 
 **Two sessions of 10 to 15 minutes** a day with a feather wand or a small ball. Let it "catch" the prey at the end: that is what satisfies it. A cat that plays gets less bored and gains less weight.
 
+🛒 **See it on Jumia:** <a href="https://jmia.io/fislaP6" rel="sponsored nofollow noopener" target="_blank">cat play tunnel, 4 openings</a> (150 DH on 26 December 2026).
+
+*Affiliate link: if you buy, DarPaws may receive a small reward from Jumia. The price stays the same for you.*
+
 ## 4. A good litter box
 
 - **One box per cat, plus one** if you have several cats.

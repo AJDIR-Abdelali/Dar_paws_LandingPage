@@ -18,6 +18,10 @@ L'arrivée d'un chiot, c'est beaucoup de joie… et beaucoup de questions. Une b
 - des alèses ou du papier pour les premiers jours ;
 - une **brosse** adaptée à son poil.
 
+🛒 **Voir sur Jumia :** <a href="https://jmia.io/MkDCXGI" rel="sponsored nofollow noopener" target="_blank">10 alèses absorbantes, 60 x 60 cm</a> (89 DH le 26 décembre 2026).
+
+*Lien affilié : si vous achetez, DarPaws peut recevoir une petite récompense de Jumia. Le prix ne change pas pour vous.*
+
 > Sécurisez la maison : câbles électriques, produits ménagers, plantes toxiques et petits objets doivent être hors de portée.
 
 ## Le jour de l'arrivée

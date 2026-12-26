@@ -18,6 +18,10 @@ Chaque paquet de croquettes indique une **quantité par jour selon le poids** de
 
 > Pesez les croquettes avec une **balance de cuisine** au moins une fois, puis marquez le niveau sur un gobelet. « Un bol » peut contenir deux fois plus que ce qu'il faut.
 
+🛒 **Voir sur Jumia :** <a href="https://jmia.io/4EW3hNY" rel="sponsored nofollow noopener" target="_blank">balance de cuisine, 10 kg</a> (49 DH le 26 décembre 2026).
+
+*Lien affilié : si vous achetez, DarPaws peut recevoir une petite récompense de Jumia. Le prix ne change pas pour vous.*
+
 ## 2. Regarder et toucher son animal
 
 C'est la meilleure méthode pour savoir si la quantité est bonne :

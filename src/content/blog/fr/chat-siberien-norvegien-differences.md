@@ -43,6 +43,10 @@ Ces chats viennent de pays froids. Leur fourrure épaisse demande des précautio
 - **Jamais enfermé** dans une voiture ou une pièce sans air.
 - Surveillez les signes de **coup de chaleur** : halètement, bouche ouverte, faiblesse (voir [coup de chaleur chez le chien et le chat](/blog/coup-de-chaleur-chien-chat/)).
 
+🛒 **Voir sur Jumia :** <a href="https://jmia.io/ZcgACm5" rel="sponsored nofollow noopener" target="_blank">brosse autonettoyante pour chien et chat</a> (120 DH le 26 décembre 2026).
+
+*Lien affilié : si vous achetez, DarPaws peut recevoir une petite récompense de Jumia. Le prix ne change pas pour vous.*
+
 > Ne les rasez pas sans avis du vétérinaire : la fourrure protège aussi du soleil.
 
 ## Santé

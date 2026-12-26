@@ -43,6 +43,10 @@ These cats come from cold countries. Their thick coat needs care in summer:
 - **Never shut in** a car or a room without air.
 - Watch for **heatstroke**: panting, open mouth, weakness (see [heatstroke in dogs and cats](/en/blog/coup-de-chaleur-chien-chat/)).
 
+🛒 **See it on Jumia:** <a href="https://jmia.io/ZcgACm5" rel="sponsored nofollow noopener" target="_blank">self-cleaning brush for dogs and cats</a> (120 DH on 26 December 2026).
+
+*Affiliate link: if you buy, DarPaws may receive a small reward from Jumia. The price stays the same for you.*
+
 > Don't shave them without your vet's advice: the coat also protects from the sun.
 
 ## Health

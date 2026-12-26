@@ -19,6 +19,10 @@ Griffer est un **besoin naturel** : il entretient ses griffes et marque son terr
 
 **Deux séances de 10 à 15 minutes** par jour avec une canne à plume ou une petite balle. Laissez-le « attraper » sa proie à la fin : c'est ce qui le satisfait. Un chat qui joue s'ennuie moins et grossit moins.
 
+🛒 **Voir sur Jumia :** <a href="https://jmia.io/fislaP6" rel="sponsored nofollow noopener" target="_blank">tunnel de jeu pour chat, 4 entrées</a> (150 DH le 26 décembre 2026).
+
+*Lien affilié : si vous achetez, DarPaws peut recevoir une petite récompense de Jumia. Le prix ne change pas pour vous.*
+
 ## 4. Une bonne litière
 
 - **Une litière par chat, plus une** si vous avez plusieurs chats.

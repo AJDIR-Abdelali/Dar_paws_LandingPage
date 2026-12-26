@@ -26,6 +26,10 @@ A husky or a shepherd copes better, but still needs a dry shelter.
 - If your dog lives outside (terrace, garden), it needs a **kennel closed on three sides**, raised off the ground, with a dry blanket. In heavy cold or rain, bring it inside.
 - Change the blanket as soon as it's **wet**: damp bedding chills more than it warms.
 
+🛒 **See it on Jumia:** <a href="https://jmia.io/5VKwwiK" rel="sponsored nofollow noopener" target="_blank">bed for a cat or small dog, 57 x 47 cm</a> (125 DH on 26 December 2026).
+
+*Affiliate link: if you buy, DarPaws may receive a small reward from Jumia. The price stays the same for you.*
+
 ## Careful with the kanoun and heaters
 
 > The **kanoun** and charcoal braziers give off **carbon monoxide**, an invisible, odourless gas that is dangerous for you and your pet. Never use them in a closed room.
