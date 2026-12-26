@@ -22,7 +22,7 @@ const networks = [
   {big && <p class="label">{text.label}</p>}
   <div class="row">
     {networks.map((n) => (
-      <a href={n.href} target="_blank" rel="noopener nofollow" aria-label={`${text.on} ${n.name}`} title={`${text.on} ${n.name}`} style={`--c:${n.color}`}>
+      <a href={n.href} data-net={n.name} target="_blank" rel="noopener nofollow" aria-label={`${text.on} ${n.name}`} title={`${text.on} ${n.name}`} style={`--c:${n.color}`}>
         <svg viewBox="0 0 24 24" width="20" height="20" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" set:html={n.icon} />
       </a>
     ))}
@@ -37,11 +37,41 @@ const networks = [
 </div>
 
 <script>
+  // On a phone, open the WhatsApp / X / Facebook app instead of a browser tab. Computers keep the web links.
+  function openApps(box: HTMLElement, title: string, url: string) {
+    const ua = navigator.userAgent;
+    const android = /Android/i.test(ua);
+    if (!android && !/iPhone|iPad|iPod/i.test(ua)) return;
+    // "intent:" links fail inside the Instagram / Facebook browsers: these keep the web link
+    const intents = android && /Chrome\//.test(ua) && !/; wv\)|Instagram|FBAN|FBAV/.test(ua);
+    const e = encodeURIComponent;
+    const deepLinks: Record<string, [string, string]> = {
+      WhatsApp: [`send?text=${e(`${title}\n${url}`)}`, 'scheme=whatsapp'],
+      X: [`twitter.com/intent/tweet?text=${e(title)}&url=${e(url)}`, 'scheme=https;package=com.twitter.android'],
+    };
+    box.querySelectorAll<HTMLAnchorElement>('a[data-net]').forEach((a) => {
+      // iPhone opens the app from the web link only when it is not sent to a new tab
+      a.removeAttribute('target');
+      const link = deepLinks[a.dataset.net!];
+      if (link && intents) {
+        // App not installed: the browser opens the web link
+        a.href = `intent://${link[0]}#Intent;${link[1]};S.browser_fallback_url=${e(a.href)};end`;
+      }
+      if (a.dataset.net === 'Facebook' && 'share' in navigator) {
+        // Facebook has no public link that opens a post in its app: the phone's share menu does it
+        a.addEventListener('click', (ev) => {
+          ev.preventDefault();
+          navigator.share({ url }).catch(() => {});
+        });
+      }
+    });
+  }
   document.querySelectorAll<HTMLElement>('[data-share]').forEach((box) => {
     const url = box.dataset.url!, title = box.dataset.title!;
     const copy = box.querySelector<HTMLButtonElement>('[data-copy]')!;
     const more = box.querySelector<HTMLButtonElement>('[data-more]')!;
     const msg = box.querySelector<HTMLElement>('[data-msg]')!;
+    openApps(box, title, url);
     let timer = 0;
     copy.addEventListener('click', async () => {
       // If the browser blocks the clipboard, show the link so it can be copied by hand
