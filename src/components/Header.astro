@@ -6,6 +6,14 @@ interface Props { lang: Lang; barePath: string }
 const { lang, barePath } = Astro.props;
 const s = t(lang);
 const home = `${base(lang)}/`;
+const links = [
+  { href: `${home}#features`, label: s.nav.features },
+  { href: `${home}#how`, label: s.nav.how },
+  { href: `${home}#caretakers`, label: s.nav.caretakers },
+  { href: `${base(lang)}/blog/`, label: s.nav.blog },
+  { href: `${home}#faq`, label: s.nav.faq },
+];
+const menuLabel = { fr: 'Menu', ar: 'القائمة', en: 'Menu' }[lang];
 ---
 <header class="header">
   <div class="container row">
@@ -14,11 +22,7 @@ const home = `${base(lang)}/`;
       <span>DarPaws</span>
     </a>
     <nav class="nav" aria-label="Menu">
-      <a href={`${home}#features`}>{s.nav.features}</a>
-      <a href={`${home}#how`}>{s.nav.how}</a>
-      <a href={`${home}#caretakers`}>{s.nav.caretakers}</a>
-      <a href={`${base(lang)}/blog/`}>{s.nav.blog}</a>
-      <a href={`${home}#faq`}>{s.nav.faq}</a>
+      {links.map((l) => <a href={l.href}>{l.label}</a>)}
     </nav>
     <div class="actions">
       <nav class="langs" aria-label="Language">
@@ -33,9 +37,44 @@ const home = `${base(lang)}/`;
         ))}
       </nav>
       <a class="btn btn-primary btn-sm" href={PLAY_URL} target="_blank" rel="noopener">{s.download}</a>
+      <!-- Phones and tablets: works without JavaScript, the script only adds closing. -->
+      <details class="menu" data-menu>
+        <summary aria-label={menuLabel}>
+          <svg class="open" viewBox="0 0 24 24" aria-hidden="true"><path d="M4 7h16M4 12h16M4 17h16" /></svg>
+          <svg class="close" viewBox="0 0 24 24" aria-hidden="true"><path d="M6 6l12 12M18 6L6 18" /></svg>
+        </summary>
+        <div class="panel">
+          <nav class="container" aria-label={menuLabel}>
+            {links.map((l) => <a class="link" href={l.href}>{l.label}</a>)}
+            <div class="panel-langs">
+              {LANGS.map((l) => (
+                <a
+                  href={localizedPath(l, barePath)}
+                  hreflang={l}
+                  lang={l}
+                  aria-current={l === lang ? 'true' : undefined}
+                  class:list={{ active: l === lang }}
+                >{LANG_LABELS[l]}</a>
+              ))}
+            </div>
+          </nav>
+        </div>
+      </details>
     </div>
   </div>
 </header>
+
+<script>
+  const menu = document.querySelector<HTMLDetailsElement>('[data-menu]');
+  if (menu) {
+    const close = () => { menu.open = false; };
+    menu.querySelectorAll('.panel a').forEach((a) => a.addEventListener('click', close));
+    document.addEventListener('click', (e) => { if (!menu.contains(e.target as Node)) close(); });
+    document.addEventListener('keydown', (e) => {
+      if (e.key === 'Escape' && menu.open) { close(); menu.querySelector('summary')?.focus(); }
+    });
+  }
+</script>
 
 <style>
   .header {
@@ -59,12 +98,36 @@ const home = `${base(lang)}/`;
   .langs a:hover { color: var(--ink); }
   .langs a.active { background: #fff; color: var(--ink); box-shadow: var(--shadow-sm); }
   .langs a:lang(ar) { font-family: 'IBM Plex Sans Arabic', sans-serif; }
+  .menu { display: none; }
+  .menu summary {
+    display: grid; place-items: center; width: 44px; height: 44px; border-radius: 12px;
+    cursor: pointer; list-style: none; -webkit-tap-highlight-color: transparent;
+  }
+  .menu summary::-webkit-details-marker { display: none; }
+  .menu summary:hover, .menu[open] summary { background: var(--bg-soft); }
+  .menu svg { width: 26px; height: 26px; fill: none; stroke: var(--ink); stroke-width: 2.2; stroke-linecap: round; }
+  .menu .close, .menu[open] .open { display: none; }
+  .menu[open] .close { display: block; }
+  .panel {
+    position: absolute; top: 100%; inset-inline: 0; background: #fff;
+    border-top: 1px solid var(--line); box-shadow: 0 24px 40px -20px rgba(21, 22, 31, .25);
+    max-height: calc(100vh - 68px); max-height: calc(100dvh - 68px); overflow-y: auto;
+  }
+  .panel nav { padding-block: 8px 20px; }
+  .panel .link { display: flex; align-items: center; min-height: 54px; font-size: 18px; font-weight: 700; border-bottom: 1px solid var(--line); }
+  .panel-langs { display: none; gap: 8px; margin-top: 18px; }
+  .panel-langs a {
+    flex: 1; display: grid; place-items: center; height: 46px; border-radius: 12px;
+    background: var(--bg-soft); color: var(--ink-2); font-size: 16px; font-weight: 700;
+  }
+  .panel-langs a.active { background: var(--coral-50); color: var(--ink); box-shadow: inset 0 0 0 1.5px var(--coral); }
+  .panel-langs a:lang(ar) { font-family: 'IBM Plex Sans Arabic', sans-serif; }
+  @media (max-width: 920px) { .nav { display: none; } .menu { display: block; } }
   @media (max-width: 480px) {
     .row { gap: 12px; }
-    .brand span { display: none; } /* icon only — leaves room for the language switch */
     .actions { gap: 8px; }
-    .actions .btn { padding-inline: 14px; }
-    .langs a { padding: 6px 8px; }
+    .langs { display: none; } /* on phones the languages are inside the menu */
+    .panel-langs { display: flex; }
   }
-  @media (max-width: 920px) { .nav { display: none; } }
+  @media (max-width: 350px) { .brand span { display: none; } } /* very small phones: logo only */
 </style>
