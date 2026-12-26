@@ -3,6 +3,7 @@ import Base from '../layouts/Base.astro';
 import PlayBadge from './PlayBadge.astro';
 import { render, type CollectionEntry } from 'astro:content';
 import PostCard from './PostCard.astro';
+import ShareBar from './ShareBar.astro';
 import { formatDate, getPosts, postSlug, relatedPosts } from '../lib/blog';
 import { blogPhoto } from '../lib/photos';
 import { t, base, type Lang } from '../i18n/ui';
@@ -40,11 +41,13 @@ const jsonLd = [
         <time datetime={post.data.date.toISOString()}>{formatDate(post.data.date, lang)}</time>
         <h1>{post.data.title}</h1>
         <p class="lead">{post.data.description}</p>
+        <ShareBar lang={lang} title={post.data.title} url={url} />
       </header>
       {photo
         ? <img class="photo" src={photo.cover.src} srcset={photo.cover.srcset} sizes="(max-width: 808px) 94vw, 760px" width="1200" height="675" alt={photo.alt[lang]} fetchpriority="high" />
         : <div class="cover" aria-hidden="true">{post.data.emoji}</div>}
       <div class="prose"><Content /></div>
+      <ShareBar lang={lang} title={post.data.title} url={url} big />
       <aside class="cta">
         <div>
           <h2>{s.final.title}</h2>

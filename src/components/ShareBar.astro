@@ -1,0 +1,69 @@
+---
+// Share links for a blog article. Plain links only: no script or cookie from the social networks.
+import type { Lang } from '../i18n/ui';
+interface Props { lang: Lang; title: string; url: string; big?: boolean }
+const { lang, title, url, big = false } = Astro.props;
+const text = {
+  fr: { label: 'Partager cet article', on: 'Partager sur', copy: 'Copier le lien', copied: 'Lien copié', more: 'Plus d’options' },
+  en: { label: 'Share this article', on: 'Share on', copy: 'Copy link', copied: 'Link copied', more: 'More options' },
+  ar: { label: 'شارك هذا المقال', on: 'شارك على', copy: 'انسخ الرابط', copied: 'تم نسخ الرابط', more: 'خيارات أخرى' },
+}[lang];
+const u = encodeURIComponent(url);
+const networks = [
+  { name: 'WhatsApp', color: '#1FA855', href: `https://wa.me/?text=${encodeURIComponent(`${title}\n${url}`)}`,
+    icon: '<path d="M3.5 20.5l1.3-4.4A8.5 8.5 0 1 1 8 19.3z"/><path d="M9 8.3c-.5 3 3.700 7.200 6.700 6.700l.6-1.700-2-1-.9.900c-1-.4-2.200-1.600-2.600-2.600l.9-.9-1-2z" fill="currentColor" stroke="none"/>' },
+  { name: 'Facebook', color: '#1877F2', href: `https://www.facebook.com/sharer/sharer.php?u=${u}`,
+    icon: '<path d="M16 3h-2a4 4 0 0 0-4 4v14M6.5 12H15"/>' },
+  { name: 'X', color: '#111111', href: `https://x.com/intent/post?text=${encodeURIComponent(title)}&url=${u}`,
+    icon: '<path d="M4 4l16 16M20 4L4 20"/>' },
+];
+---
+<div class:list={['share', { big }]} data-share data-url={url} data-title={title} role="group" aria-label={text.label}>
+  {big && <p class="label">{text.label}</p>}
+  <div class="row">
+    {networks.map((n) => (
+      <a href={n.href} target="_blank" rel="noopener nofollow" aria-label={`${text.on} ${n.name}`} title={`${text.on} ${n.name}`} style={`--c:${n.color}`}>
+        <svg viewBox="0 0 24 24" width="20" height="20" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" set:html={n.icon} />
+      </a>
+    ))}
+    <button type="button" data-copy data-copied={text.copied} aria-label={text.copy} title={text.copy} style="--c:var(--coral)">
+      <svg viewBox="0 0 24 24" width="20" height="20" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M10 14a4 4 0 0 0 5.700 0l3-3a4 4 0 0 0-5.700-5.700l-1 1"/><path d="M14 10a4 4 0 0 0-5.700 0l-3 3a4 4 0 0 0 5.700 5.700l1-1"/></svg>
+    </button>
+    <button type="button" data-more hidden aria-label={text.more} title={text.more} style="--c:var(--coral)">
+      <svg viewBox="0 0 24 24" width="20" height="20" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M12 15V3.500M8 7l4-4 4 4M6 11H5v9.500h14V11h-1"/></svg>
+    </button>
+    <span class="msg" data-msg role="status"></span>
+  </div>
+</div>
+
+<script>
+  document.querySelectorAll<HTMLElement>('[data-share]').forEach((box) => {
+    const url = box.dataset.url!, title = box.dataset.title!;
+    const copy = box.querySelector<HTMLButtonElement>('[data-copy]')!;
+    const more = box.querySelector<HTMLButtonElement>('[data-more]')!;
+    const msg = box.querySelector<HTMLElement>('[data-msg]')!;
+    let timer = 0;
+    copy.addEventListener('click', async () => {
+      // If the browser blocks the clipboard, show the link so it can be copied by hand
+      try { await navigator.clipboard.writeText(url); msg.textContent = copy.dataset.copied!; } catch { msg.textContent = url; return; }
+      clearTimeout(timer);
+      timer = window.setTimeout(() => { msg.textContent = ''; }, 2500);
+    });
+    if ('share' in navigator) {
+      more.hidden = false;
+      more.addEventListener('click', () => { navigator.share({ title, url }).catch(() => {}); });
+    }
+  });
+</script>
+
+<style>
+  .share { margin-top: 24px; }
+  .row { display: flex; flex-wrap: wrap; align-items: center; gap: 10px; }
+  a, button { display: grid; place-items: center; width: 44px; height: 44px; padding: 0; border-radius: 50%; border: 1px solid var(--line); background: var(--bg); color: var(--c); cursor: pointer; transition: background .15s, color .15s; }
+  button[hidden] { display: none; }
+  a:hover, button:hover { background: var(--c); color: #fff; }
+  a:focus-visible, button:focus-visible { outline: 2px solid var(--coral); outline-offset: 2px; }
+  .msg { font-size: 14px; font-weight: 600; color: var(--ink-2); overflow-wrap: anywhere; }
+  .big { margin-top: 48px; padding-top: 28px; border-top: 1px solid var(--line); }
+  .label { margin: 0 0 14px; font-weight: 700; font-size: 18px; color: var(--ink); }
+</style>

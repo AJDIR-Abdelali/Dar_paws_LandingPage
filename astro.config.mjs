@@ -21,6 +21,7 @@ export default defineConfig({
   redirects: {
     '/go/instagram': go('instagram', 'bio', 'ig_bio'),
     '/go/tiktok': go('tiktok', 'bio', 'tt_bio'),
+    '/go/x': go('x', 'bio', 'x_bio'),
     '/go/youtube': go('youtube', 'description', 'yt_desc'),
     '/go/facebook': go('facebook', 'page', 'fb_page'),
     '/go/whatsapp': go('whatsapp', 'share', 'wa_share'),

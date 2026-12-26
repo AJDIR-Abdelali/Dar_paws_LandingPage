@@ -7,6 +7,7 @@ export const SOCIAL = [
   { name: 'TikTok', url: 'https://www.tiktok.com/@darpaws' },
   { name: 'YouTube', url: 'https://www.youtube.com/@darpaws' },
   { name: 'Facebook', url: 'https://www.facebook.com/profile.php?id=1410189922183181' },
+  { name: 'X', url: 'https://x.com/darpaws' },
 ] as const;
 
 export type Lang = 'fr' | 'en' | 'ar';
