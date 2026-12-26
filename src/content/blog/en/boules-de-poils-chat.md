@@ -42,6 +42,10 @@ In rare cases, a hairball can **block the intestine**. That is an emergency. And
 - Treat **fleas**: they make cats lick more (see [fleas and ticks](/en/blog/puces-tiques-chien-chat/)).
 - Keep it busy: a bored cat licks more (see [keeping an indoor cat happy](/en/blog/chat-appartement-heureux/)).
 
+🛒 **See it on Jumia:** <a href="https://jmia.io/REHeQxx" rel="sponsored nofollow noopener" target="_blank">self-cleaning brush for cats and dogs</a> (45 DH on 26 December 2026, 4.1/5 from 29 reviews).
+
+*Affiliate link: if you buy, DarPaws may receive a small reward from Jumia. The price stays the same for you.*
+
 ## In short
 
 - A hairball now and then: often normal.

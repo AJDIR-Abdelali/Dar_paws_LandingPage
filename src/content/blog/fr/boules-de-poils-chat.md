@@ -42,6 +42,10 @@ Une boule de poils peut, rarement, **bloquer l'intestin**. C'est une urgence. Et
 - Traitez les **puces** : elles font lécher davantage (voir [puces et tiques](/blog/puces-tiques-chien-chat/)).
 - Occupez-le : un chat qui s'ennuie se lèche plus (voir [chat d'appartement heureux](/blog/chat-appartement-heureux/)).
 
+🛒 **Voir sur Jumia :** <a href="https://jmia.io/REHeQxx" rel="sponsored nofollow noopener" target="_blank">brosse autonettoyante pour chat et chien</a> (45 DH le 26 décembre 2026, 4,1/5 sur 29 avis).
+
+*Lien affilié : si vous achetez, DarPaws peut recevoir une petite récompense de Jumia. Le prix ne change pas pour vous.*
+
 ## En résumé
 
 - Une boule de poils de temps en temps : souvent normal.
