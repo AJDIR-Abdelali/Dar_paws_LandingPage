@@ -71,6 +71,12 @@ const data = {
   const answers: number[] = [];
   let step = 0;
 
+  // Anonymous counters in Vercel Web Analytics, shown as the pages /ar/match/start and /ar/match/done. Never the answers or the result.
+  const count = (what: 'start' | 'done') => {
+    const path = `${location.pathname.replace(/\/$/, '')}/${what}`;
+    (window as any).va?.('pageview', { route: path, path });
+  };
+
   const show = (id: string) => ['intro', 'ask', 'result'].forEach((x) => ($(x).hidden = x !== id));
 
   function render() {
@@ -128,12 +134,13 @@ const data = {
     const text = `${u.shareText}\n${top.map((p) => `• ${p.name}: ${p.pct}%`).join('\n')}\n${u.try} ${D.quizUrl}`;
     ($('share') as HTMLAnchorElement).href = `https://wa.me/?text=${encodeURIComponent(text)}`;
     show('result');
+    count('done');
     window.scrollTo({ top: 0, behavior: 'smooth' });
   }
 
-  $('start').onclick = () => { step = 0; answers.length = 0; show('ask'); render(); };
+  $('start').onclick = () => { count('start'); step = 0; answers.length = 0; show('ask'); render(); };
   $('back').onclick = () => { if (step > 0) { step--; render(); } };
-  $('restart').onclick = () => { step = 0; answers.length = 0; show('ask'); render(); };
+  $('restart').onclick = () => { count('start'); step = 0; answers.length = 0; show('ask'); render(); };
 </script>
 
 <style is:global>

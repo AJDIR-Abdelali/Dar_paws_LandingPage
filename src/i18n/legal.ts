@@ -3,6 +3,7 @@
 // localized delete-account link.
 import type { Lang } from './ui';
 
+export const PRIVACY_UPDATED = { fr: '27 décembre 2026', en: '27 December 2026', ar: '27 دجنبر 2026' } as const;
 export const UPDATED = { fr: '14 novembre 2026', en: '14 November 2026', ar: '14 نونبر 2026' } as const;
 
 const fr = {
@@ -24,7 +25,8 @@ const fr = {
   <li><strong>Signalements et blocages :</strong> le motif et les détails d’un signalement, pour que nous puissions l’examiner, et la liste des personnes que vous bloquez.</li>
   <li><strong>Jeton de notification :</strong> un identifiant Firebase Cloud Messaging pour vous envoyer les notifications de réservation, de rappel et d’animal perdu.</li>
 </ul>
-<p>Nous n’utilisons ni publicité, ni outil d’analyse ou de pistage, et nous ne vendons pas vos données.</p>
+<p>L’application n’utilise ni publicité, ni outil d’analyse ou de pistage, et nous ne vendons pas vos données.</p>
+<p><strong>Site darpaws.app :</strong> nous comptons les visites de façon anonyme avec Vercel Web Analytics, sans cookie : page vue, lieu approximatif (pays, ville), type d’appareil et de navigateur, et site d’où vient la visite. Pour le quiz DarPaws Match, nous comptons seulement s’il a été commencé ou terminé, jamais vos réponses ni votre résultat.</p>
 
 <h2>Comment nous les utilisons</h2>
 <p>Uniquement pour faire fonctionner l’application : vous connecter, afficher vos animaux et vos rappels, mettre en relation propriétaires et gardiens, gérer les réservations, les avis et les annonces, assurer la modération et vous envoyer des notifications, que vous pouvez désactiver dans l’application ou dans les réglages du téléphone.</p>
@@ -95,7 +97,8 @@ const en: Legal = {
   <li><strong>Reports and blocks:</strong> the reason and details of a report, so we can review it, and the list of people you block.</li>
   <li><strong>Notification token:</strong> a Firebase Cloud Messaging device token, so we can send booking, reminder and lost-pet notifications.</li>
 </ul>
-<p>We do not use advertising, analytics or tracking tools, and we do not sell your data.</p>
+<p>The app does not use advertising, analytics or tracking tools, and we do not sell your data.</p>
+<p><strong>Website darpaws.app:</strong> we count visits anonymously with Vercel Web Analytics, without cookies: page viewed, approximate place (country, city), type of device and browser, and the site the visit came from. For the DarPaws Match quiz, we only count whether it was started or finished, never your answers or your result.</p>
 
 <h2>How we use it</h2>
 <p>Only to run the app: to sign you in, show your pets and reminders, connect owners with sitters, handle bookings, reviews and posts, moderate content, and send you notifications, which you can turn off in the app or in your phone’s settings.</p>
@@ -164,7 +167,8 @@ const ar: Legal = {
   <li><strong>البلاغات والحظر:</strong> سبب البلاغ وتفاصيله حتى نتمكن من مراجعته، وقائمة الأشخاص الذين تحظرهم.</li>
   <li><strong>رمز الإشعارات:</strong> معرّف Firebase Cloud Messaging لإرسال إشعارات الحجوزات والتذكيرات والحيوانات الضائعة.</li>
 </ul>
-<p>لا نستعمل الإعلانات ولا أدوات التحليل أو التتبّع، ولا نبيع بياناتك.</p>
+<p>لا يستعمل التطبيق الإعلانات ولا أدوات التحليل أو التتبّع، ولا نبيع بياناتك.</p>
+<p><strong>موقع darpaws.app:</strong> نحسب الزيارات بشكل مجهول الهوية بواسطة Vercel Web Analytics وبدون ملفات تعريف الارتباط (كوكيز): الصفحة التي تمت زيارتها، والمكان التقريبي (البلد والمدينة)، ونوع الجهاز والمتصفح، والموقع الذي جاءت منه الزيارة. وبالنسبة لاختبار DarPaws Match، نحسب فقط هل بدأ أو انتهى، ولا نسجّل أبدًا إجاباتك ولا نتيجتك.</p>
 
 <h2>كيف نستعملها</h2>
 <p>فقط لتشغيل التطبيق: تسجيل دخولك، وعرض حيواناتك وتذكيراتك، وربط أصحاب الحيوانات بالحراس، وإدارة الحجوزات والتقييمات والإعلانات، والإشراف على المحتوى، وإرسال الإشعارات التي يمكنك إيقافها من التطبيق أو من إعدادات الهاتف.</p>

@@ -1,6 +1,6 @@
 ---
 import { base, type Lang } from '../i18n/ui';
-import { legal, UPDATED } from '../i18n/legal';
+import { legal, PRIVACY_UPDATED } from '../i18n/legal';
 interface Props { lang: Lang }
 const { lang } = Astro.props;
 const p = legal[lang].privacy;
@@ -9,7 +9,7 @@ const body = p.body.replace('{del}', `<a href="${base(lang)}/delete-account/">${
 <section class="section legal">
   <div class="container narrow">
     <h1 class="h2">{p.title}</h1>
-    <p class="updated">{p.updated}{lang === 'fr' ? ' :' : ':'} {UPDATED[lang]}</p>
+    <p class="updated">{p.updated}{lang === 'fr' ? ' :' : ':'} {PRIVACY_UPDATED[lang]}</p>
     <div class="prose" set:html={body} />
   </div>
 </section>

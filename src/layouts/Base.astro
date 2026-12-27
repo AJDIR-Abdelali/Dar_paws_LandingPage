@@ -71,6 +71,19 @@ const ld = graph.length ? JSON.stringify({ '@context': 'https://schema.org', '@g
     <link rel="icon" type="image/png" href="/favicon.png" />
     {ld && <script type="application/ld+json" set:html={ld} />}
     <script is:inline>document.documentElement.classList.add('js');</script>
+    {import.meta.env.PROD && (
+      <Fragment>
+        {/* Vercel Web Analytics: page visits only, no cookie. Links' parameters and the ids of shared pets, sitters and posts are removed. */}
+        <script is:inline>
+          window.va = window.va || function () { (window.vaq = window.vaq || []).push(arguments); };
+          window.va('beforeSend', function (e) {
+            var u = new URL(e.url);
+            return Object.assign({}, e, { url: u.origin + u.pathname.replace(/^\/(p|s)\/.+/, '/$1/') });
+          });
+        </script>
+        <script is:inline defer src="/_vercel/insights/script.js"></script>
+      </Fragment>
+    )}
   </head>
   <body>
     <Header lang={lang} barePath={bare} />
