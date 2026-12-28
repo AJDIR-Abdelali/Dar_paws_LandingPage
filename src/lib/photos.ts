@@ -21,3 +21,14 @@ export function blogPhoto(slug: string) {
     share: url(slug, 1200, 630, 'f_jpg'),
   };
 }
+
+/**
+ * An article photo for the arches of the home page. Sizes are in CSS pixels.
+ * Cloudinary crops around the animal; when that cuts a face, give `x`, the horizontal position to keep (0 to 100).
+ */
+export function archPhoto(slug: string, w: number, h: number, x?: number) {
+  const crop = (k: number) => (x === undefined ? `c_fill,g_auto,w_${Math.round(w * k)},h_${Math.round(h * k)}` : `c_scale,h_${Math.round(h * k)}`);
+  const at = (k: number) => `https://res.cloudinary.com/${CLOUD}/image/upload/${crop(k)},f_auto,q_auto/darpaws-blog-${slug}`;
+  const style = x === undefined ? undefined : `object-position: ${x}% 50%`;
+  return { src: at(1), srcset: `${at(1)} 1x, ${at(2)} 2x`, width: w, height: h, style, alt: BLOG_PHOTOS[slug].alt };
+}

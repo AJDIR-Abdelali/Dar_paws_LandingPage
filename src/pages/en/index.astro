@@ -4,6 +4,6 @@ import Landing from '../../components/Landing.astro';
 import { getPosts } from '../../lib/blog';
 const posts = await getPosts('en');
 ---
-<Base lang="en">
+<Base lang="en" greenTop>
   <Landing lang="en" posts={posts} />
 </Base>

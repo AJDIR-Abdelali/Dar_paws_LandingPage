@@ -1,5 +1,6 @@
 ---
 import '@fontsource-variable/plus-jakarta-sans';
+import '@fontsource-variable/bricolage-grotesque';
 import '@fontsource/ibm-plex-sans-arabic/400.css';
 import '@fontsource/ibm-plex-sans-arabic/500.css';
 import '@fontsource/ibm-plex-sans-arabic/700.css';
@@ -16,10 +17,12 @@ interface Props {
   ogType?: 'website' | 'article';
   /** keep the page out of search engines (shared posts and profiles) */
   noindex?: boolean;
+  /** green header, for pages that start with a green section (home) */
+  greenTop?: boolean;
   /** extra schema.org objects for this page (JSON-LD), e.g. a BlogPosting */
   jsonLd?: Record<string, unknown>[];
 }
-const { lang, ogImage = '/og-image.jpg', ogType = 'website', noindex = false, jsonLd = [] } = Astro.props;
+const { lang, ogImage = '/og-image.jpg', ogType = 'website', noindex = false, greenTop = false, jsonLd = [] } = Astro.props;
 const s = t(lang);
 const title = Astro.props.title ?? s.meta.title;
 const description = Astro.props.description ?? s.meta.description;
@@ -67,7 +70,7 @@ const ld = graph.length ? JSON.stringify({ '@context': 'https://schema.org', '@g
     <meta property="og:image" content={new URL(ogImage, Astro.site)} />
     <meta property="og:locale" content={ogLocale} />
     <meta name="twitter:card" content="summary_large_image" />
-    <meta name="theme-color" content="#ffffff" />
+    <meta name="theme-color" content={greenTop ? '#0E4A47' : '#ffffff'} />
     <link rel="icon" type="image/png" href="/favicon.png" />
     {ld && <script type="application/ld+json" set:html={ld} />}
     <script is:inline>document.documentElement.classList.add('js');</script>
@@ -86,7 +89,7 @@ const ld = graph.length ? JSON.stringify({ '@context': 'https://schema.org', '@g
     )}
   </head>
   <body>
-    <Header lang={lang} barePath={bare} />
+    <Header lang={lang} barePath={bare} green={greenTop} />
     <main><slot /></main>
     <Footer lang={lang} />
     <script>

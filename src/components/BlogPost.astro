@@ -6,6 +6,7 @@ import PostCard from './PostCard.astro';
 import ShareBar from './ShareBar.astro';
 import { formatDate, getPosts, postSlug, relatedPosts } from '../lib/blog';
 import { blogPhoto } from '../lib/photos';
+import { nbsp } from '../lib/text';
 import { t, base, type Lang } from '../i18n/ui';
 interface Props { lang: Lang; post: CollectionEntry<'blog'> }
 const { lang, post } = Astro.props;
@@ -39,7 +40,7 @@ const jsonLd = [
       </a>
       <header class="head">
         <time datetime={post.data.date.toISOString()}>{formatDate(post.data.date, lang)}</time>
-        <h1>{post.data.title}</h1>
+        <h1>{nbsp(post.data.title)}</h1>
         <p class="lead">{post.data.description}</p>
         <ShareBar lang={lang} title={post.data.title} url={url} />
       </header>
