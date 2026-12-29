@@ -3,7 +3,7 @@
 // localized delete-account link.
 import type { Lang } from './ui';
 
-export const PRIVACY_UPDATED = { fr: '27 décembre 2026', en: '27 December 2026', ar: '27 دجنبر 2026' } as const;
+export const PRIVACY_UPDATED = { fr: '29 décembre 2026', en: '29 December 2026', ar: '29 دجنبر 2026' } as const;
 export const UPDATED = { fr: '14 novembre 2026', en: '14 November 2026', ar: '14 نونبر 2026' } as const;
 
 const fr = {
@@ -12,16 +12,16 @@ const fr = {
     description: 'Quelles données DarPaws collecte, pourquoi, avec qui elles sont partagées et comment les supprimer.',
     updated: 'Dernière mise à jour',
     body: `
-<p>DarPaws (« nous », « l’application ») aide les propriétaires d’animaux à suivre la santé de leurs compagnons, à trouver un gardien près de chez eux et à publier des annonces d’animaux perdus ou à adopter. Cette page explique quelles données l’application collecte, pourquoi, et comment les supprimer. DarPaws est exploité par AJDIR Abdelali.</p>
+<p>DarPaws (« nous », « l’application ») aide les propriétaires d’animaux à suivre la santé de leurs compagnons, à trouver un pet sitter près de chez eux et à publier des annonces d’animaux perdus ou à adopter. Cette page explique quelles données l’application collecte, pourquoi, et comment les supprimer. DarPaws est exploité par AJDIR Abdelali.</p>
 
 <h2>Les données que nous collectons</h2>
 <ul>
-  <li><strong>Compte :</strong> nom, adresse e-mail, numéro de téléphone si vous le donnez, et mot de passe (stocké uniquement sous forme chiffrée). Si vous vous connectez avec Google, nous recevons votre nom, votre e-mail et votre photo de profil. Si vous vous connectez avec Apple (iPhone), nous recevons un identifiant Apple, votre e-mail (ou une adresse relais d’Apple si vous choisissez de masquer le vôtre) et votre nom si vous le partagez.</li>
+  <li><strong>Compte :</strong> nom, adresse e-mail, numéro de téléphone si vous le donnez, et mot de passe (stocké uniquement sous forme chiffrée). Si vous vous connectez avec Google, nous recevons votre nom, votre e-mail et votre photo de profil. Vous pouvez aussi ajouter une photo de profil. C’est facultatif : les autres utilisateurs la voient sur vos réservations, vos avis et votre fiche de pet sitter. Vous pouvez la changer ou la supprimer à tout moment dans Profil. Votre photo Google n’est pas montrée aux autres utilisateurs. Si vous vous connectez avec Apple (iPhone), nous recevons un identifiant Apple, votre e-mail (ou une adresse relais d’Apple si vous choisissez de masquer le vôtre) et votre nom si vous le partagez.</li>
   <li><strong>Vos animaux :</strong> nom, espèce, race, âge, photo, besoins particuliers, vaccins et visites chez le vétérinaire.</li>
   <li><strong>Réservations et avis :</strong> les demandes envoyées ou reçues (dates, services, messages) et les notes et avis laissés.</li>
-  <li><strong>Profil de gardien</strong> (seulement si vous devenez gardien) : nom affiché, photo, présentation, services, tarifs, ville et position choisie, visible par les autres utilisateurs sur la carte. Votre numéro de téléphone n’est communiqué au propriétaire qu’après acceptation d’une réservation.</li>
+  <li><strong>Profil de pet sitter</strong> (seulement si vous devenez pet sitter) : nom affiché, photo, présentation, services, tarifs, ville et position choisie, visible par les autres utilisateurs sur la carte. Votre numéro de téléphone n’est communiqué au propriétaire qu’après acceptation d’une réservation.</li>
   <li><strong>Annonces de la communauté</strong> (animal perdu ou à adopter) : photos, description, ville, lieu et position de l’annonce. Votre numéro n’est affiché que si vous choisissez de le montrer. Les réponses à une annonce (message et numéro facultatif) sont envoyées à son auteur.</li>
-  <li><strong>Localisation :</strong> utilisée pour afficher les gardiens et les annonces proches de vous. Nous gardons votre dernière position connue uniquement pour vous prévenir quand un animal est perdu près de chez vous. Vous pouvez refuser l’accès à la localisation dans les réglages de votre téléphone.</li>
+  <li><strong>Localisation :</strong> utilisée pour afficher les pet sitters et les annonces proches de vous. Nous gardons votre dernière position connue uniquement pour vous prévenir quand un animal est perdu près de chez vous. Vous pouvez refuser l’accès à la localisation dans les réglages de votre téléphone.</li>
   <li><strong>Signalements et blocages :</strong> le motif et les détails d’un signalement, pour que nous puissions l’examiner, et la liste des personnes que vous bloquez.</li>
   <li><strong>Jeton de notification :</strong> un identifiant Firebase Cloud Messaging pour vous envoyer les notifications de réservation, de rappel et d’animal perdu.</li>
 </ul>
@@ -29,11 +29,11 @@ const fr = {
 <p><strong>Site darpaws.app :</strong> nous comptons les visites de façon anonyme avec Vercel Web Analytics, sans cookie : page vue, lieu approximatif (pays, ville), type d’appareil et de navigateur, et site d’où vient la visite. Pour le quiz DarPaws Match, nous comptons seulement s’il a été commencé ou terminé, jamais vos réponses ni votre résultat.</p>
 
 <h2>Comment nous les utilisons</h2>
-<p>Uniquement pour faire fonctionner l’application : vous connecter, afficher vos animaux et vos rappels, mettre en relation propriétaires et gardiens, gérer les réservations, les avis et les annonces, assurer la modération et vous envoyer des notifications, que vous pouvez désactiver dans l’application ou dans les réglages du téléphone.</p>
+<p>Uniquement pour faire fonctionner l’application : vous connecter, afficher vos animaux et vos rappels, mettre en relation propriétaires et pet sitters, gérer les réservations, les avis et les annonces, assurer la modération et vous envoyer des notifications, que vous pouvez désactiver dans l’application ou dans les réglages du téléphone.</p>
 
 <h2>Avec qui nous les partageons</h2>
 <ul>
-  <li><strong>Les autres utilisateurs DarPaws :</strong> lors d’une réservation, chacun voit le nom de l’autre et les détails de la demande. Les profils de gardien, les avis et les annonces de la communauté sont visibles par tous les utilisateurs. Une annonce ou un profil de gardien peut aussi être ouvert sur notre site par toute personne qui a son lien (par exemple quand vous le partagez) ; ces pages ne sont pas référencées par les moteurs de recherche.</li>
+  <li><strong>Les autres utilisateurs DarPaws :</strong> lors d’une réservation, chacun voit le nom de l’autre et les détails de la demande. Les profils de pet sitter, les avis et les annonces de la communauté sont visibles par tous les utilisateurs. Une annonce ou un profil de pet sitter peut aussi être ouvert sur notre site par toute personne qui a son lien (par exemple quand vous le partagez) ; ces pages ne sont pas référencées par les moteurs de recherche.</li>
   <li><strong>Les prestataires qui font tourner l’application :</strong> Render (serveur, Francfort, Allemagne), Neon (base de données, Francfort), Cloudinary (stockage des photos), Google (connexion Google), Apple (connexion avec Apple), Firebase Cloud Messaging (notifications), Resend (e-mails contenant un code, par exemple pour réinitialiser le mot de passe) et Vercel (site web). Le serveur et la base de données sont en Allemagne ; Cloudinary, Google, Apple, Firebase, Resend et Vercel traitent les données aux États-Unis. Les fonds de carte viennent d’OpenStreetMap, qui voit votre adresse IP lors de leur chargement. Si vous contactez quelqu’un par WhatsApp, la politique de WhatsApp s’applique.</li>
 </ul>
 
@@ -44,7 +44,7 @@ const fr = {
 <p>Tous les échanges entre l’application et notre serveur sont chiffrés (HTTPS). Les mots de passe sont chiffrés et ne sont jamais stockés en clair.</p>
 
 <h2>Conservation et suppression</h2>
-<p>Nous conservons vos données tant que votre compte existe. Vous pouvez supprimer votre compte à tout moment dans l’application (<strong>Profil → Supprimer le compte</strong>) ou sur la page {del}. La suppression efface définitivement votre profil, vos animaux, leur suivi de santé, vos réservations, avis, profil de gardien, annonces, signalements, blocages et jetons de notification.</p>
+<p>Nous conservons vos données tant que votre compte existe. Vous pouvez supprimer votre compte à tout moment dans l’application (<strong>Profil → Supprimer le compte</strong>) ou sur la page {del}. La suppression efface définitivement votre profil, vos animaux, leur suivi de santé, vos réservations, avis, profil de pet sitter, annonces, signalements, blocages et jetons de notification.</p>
 
 <h2>Âge minimum</h2>
 <p>DarPaws est réservé aux personnes de 18 ans ou plus, et nous ne collectons pas sciemment les données de personnes plus jeunes.</p>
@@ -88,7 +88,7 @@ const en: Legal = {
 
 <h2>Data we collect</h2>
 <ul>
-  <li><strong>Account:</strong> your name, email address, phone number if you give it, and password (stored only as a secure hash). If you sign in with Google, we receive your name, email address and profile picture. If you sign in with Apple (iPhone), we receive an Apple user ID, your email address (or an Apple relay address if you choose to hide yours) and your name if you share it.</li>
+  <li><strong>Account:</strong> your name, email address, phone number if you give it, and password (stored only as a secure hash). If you sign in with Google, we receive your name, email address and profile picture. You can also add a profile photo. It is optional: other users see it on your bookings, your reviews and your pet sitter card. You can change or remove it at any time in Profile. Your Google picture is not shown to other users. If you sign in with Apple (iPhone), we receive an Apple user ID, your email address (or an Apple relay address if you choose to hide yours) and your name if you share it.</li>
   <li><strong>Your pets:</strong> name, type, breed, age, photo, special needs, vaccinations and vet visits.</li>
   <li><strong>Bookings and reviews:</strong> requests you send or receive (dates, services, messages) and the ratings and reviews you leave.</li>
   <li><strong>Sitter profile</strong> (only if you become a sitter): display name, photo, bio, services, rates, city and the location you set, which other users see on the map. Your phone number is shared with an owner only after you accept their booking.</li>
@@ -158,7 +158,7 @@ const ar: Legal = {
 
 <h2>البيانات التي نجمعها</h2>
 <ul>
-  <li><strong>الحساب:</strong> الاسم والبريد الإلكتروني ورقم الهاتف إذا أدخلته وكلمة المرور (تُحفظ مشفّرة فقط). إذا سجّلت الدخول بحساب Google، نتلقى اسمك وبريدك الإلكتروني وصورة ملفك. إذا سجّلت الدخول باستخدام Apple (iPhone)، نتلقى معرّف Apple وبريدك الإلكتروني (أو عنوان وسيط من Apple إذا اخترت إخفاء بريدك) واسمك إذا شاركته.</li>
+  <li><strong>الحساب:</strong> الاسم والبريد الإلكتروني ورقم الهاتف إذا أدخلته وكلمة المرور (تُحفظ مشفّرة فقط). إذا سجّلت الدخول بحساب Google، نتلقى اسمك وبريدك الإلكتروني وصورة ملفك. يمكنك أيضًا إضافة صورة للملف الشخصي. وهي اختيارية: يراها المستخدمون الآخرون في حجوزاتك وتقييماتك وبطاقتك كـ pet sitter. يمكنك تغييرها أو حذفها في أي وقت من الملف الشخصي. ولا تظهر صورة حسابك في Google للمستخدمين الآخرين. إذا سجّلت الدخول باستخدام Apple (iPhone)، نتلقى معرّف Apple وبريدك الإلكتروني (أو عنوان وسيط من Apple إذا اخترت إخفاء بريدك) واسمك إذا شاركته.</li>
   <li><strong>حيواناتك:</strong> الاسم والنوع والسلالة والعمر والصورة والاحتياجات الخاصة واللقاحات وزيارات البيطري.</li>
   <li><strong>الحجوزات والتقييمات:</strong> الطلبات التي ترسلها أو تستقبلها (التواريخ والخدمات والرسائل) والتقييمات والآراء التي تتركها.</li>
   <li><strong>ملف الحارس</strong> (فقط إذا أصبحت حارسًا): الاسم المعروض والصورة والنبذة والخدمات والأسعار والمدينة والموقع الذي تختاره، ويظهر للمستخدمين على الخريطة. لا يُشارَك رقم هاتفك مع صاحب الحيوان إلا بعد قبول الحجز.</li>
