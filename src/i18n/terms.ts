@@ -21,24 +21,24 @@ const fr: Terms = {
 <p>DarPaws est réservé aux personnes de <strong>18 ans ou plus</strong>. En créant un compte, vous confirmez avoir cet âge. Nous pouvons supprimer un compte s’il apparaît que cette condition n’est pas respectée.</p>
 
 <h2>Ce que fait DarPaws</h2>
-<p>DarPaws permet de suivre la santé de ses animaux, de trouver un gardien près de chez soi et de publier des annonces d’animaux perdus ou à adopter. DarPaws met les personnes en relation : nous n’employons pas les gardiens, nous ne gardons pas les animaux et nous ne sommes pas partie à l’accord entre un propriétaire et un gardien.</p>
+<p>DarPaws permet de suivre la santé de ses animaux, de trouver un pet sitter près de chez soi et de publier des annonces d’animaux perdus ou à adopter. DarPaws met les personnes en relation : nous n’employons pas les pet sitters, nous ne gardons pas les animaux et nous ne sommes pas partie à l’accord entre un propriétaire et un pet sitter.</p>
 
 <h2>Votre compte</h2>
 <p>Donnez des informations exactes et gardez votre mot de passe confidentiel. Vous êtes responsable de ce qui est fait avec votre compte. Vous pouvez le supprimer à tout moment.</p>
 
 <h2>Réservations, prix et paiements</h2>
 <ul>
-  <li>L’application est gratuite. Les gardiens fixent eux-mêmes leurs prix, et le total affiché avant une réservation est une estimation.</li>
-  <li><strong>Il n’y a pas de paiement dans l’application.</strong> Le propriétaire et le gardien s’accordent directement sur le prix et le mode de paiement. DarPaws ne reçoit, ne garde et ne rembourse aucune somme.</li>
-  <li>Toute annulation ou demande de remboursement se règle directement entre le propriétaire et le gardien.</li>
+  <li>L’application est gratuite. Les pet sitters fixent eux-mêmes leurs prix, et le total affiché avant une réservation est une estimation.</li>
+  <li><strong>Il n’y a pas de paiement dans l’application.</strong> Le propriétaire et le pet sitter s’accordent directement sur le prix et le mode de paiement. DarPaws ne reçoit, ne garde et ne rembourse aucune somme.</li>
+  <li>Toute annulation ou demande de remboursement se règle directement entre le propriétaire et le pet sitter.</li>
 </ul>
 <p>Si un jour nous proposons des paiements ou des frais, nous mettrons ces conditions à jour avant.</p>
 
-<h2>Si vous êtes gardien</h2>
+<h2>Si vous êtes pet sitter</h2>
 <p>Vous vous engagez à décrire honnêtement vos services et vos prix, à respecter les réservations que vous acceptez et à prendre soin des animaux confiés. Vous êtes responsable de vos obligations légales et fiscales. Le badge « Vérifié » indique un contrôle de notre part : ce n’est pas une garantie sur la personne ou la qualité de ses services.</p>
 
 <h2>Si vous êtes propriétaire</h2>
-<p>Vous vous engagez à donner des informations exactes sur votre animal (santé, vaccins, comportement, besoins particuliers) et à prévenir le gardien de tout risque. Rencontrez le gardien et vérifiez qu’il vous convient avant de lui confier votre animal.</p>
+<p>Vous vous engagez à donner des informations exactes sur votre animal (santé, vaccins, comportement, besoins particuliers) et à prévenir le pet sitter de tout risque. Rencontrez le pet sitter et vérifiez qu’il vous convient avant de lui confier votre animal.</p>
 
 <h2>Annonces de la communauté</h2>
 <p>Seule l’adoption gratuite est autorisée : la vente d’animaux est interdite. Ne publiez que des annonces réelles et marquez-les comme terminées lorsqu’elles ne sont plus d’actualité. Ne payez jamais pour récupérer un animal ou pour l’adopter, et signalez toute demande d’argent.</p>
@@ -62,7 +62,7 @@ const fr: Terms = {
 <p>Les rappels, les articles et les informations de santé de DarPaws sont donnés à titre général. Ils ne remplacent pas l’avis d’un vétérinaire. En cas de doute ou d’urgence, consultez un vétérinaire.</p>
 
 <h2>Responsabilité</h2>
-<p>DarPaws est fourni tel quel : nous ne garantissons pas qu’il sera toujours disponible ou sans erreur, ni qu’un gardien trouvera un propriétaire ou inversement. Dans les limites permises par la loi, nous ne sommes pas responsables du comportement des utilisateurs, ni des dommages, blessures, pertes ou litiges liés à une réservation, à une garde, à une adoption ou à une rencontre. Rien dans ces conditions ne limite les droits que la loi vous accorde et auxquels il n’est pas permis de renoncer.</p>
+<p>DarPaws est fourni tel quel : nous ne garantissons pas qu’il sera toujours disponible ou sans erreur, ni qu’un pet sitter trouvera un propriétaire ou inversement. Dans les limites permises par la loi, nous ne sommes pas responsables du comportement des utilisateurs, ni des dommages, blessures, pertes ou litiges liés à une réservation, à une garde, à une adoption ou à une rencontre. Rien dans ces conditions ne limite les droits que la loi vous accorde et auxquels il n’est pas permis de renoncer.</p>
 
 <h2>Vos données</h2>
 <p>L’utilisation de vos données est expliquée dans la {privacy}.</p>

@@ -4,7 +4,7 @@
 import type { Lang } from './ui';
 
 export const PRIVACY_UPDATED = { fr: '29 décembre 2026', en: '29 December 2026', ar: '29 دجنبر 2026' } as const;
-export const UPDATED = { fr: '14 novembre 2026', en: '14 November 2026', ar: '14 نونبر 2026' } as const;
+export const UPDATED = { fr: '30 décembre 2026', en: '14 November 2026', ar: '14 نونبر 2026' } as const;
 
 const fr = {
   privacy: {
@@ -59,7 +59,7 @@ const fr = {
   del: {
     title: 'Supprimer mon compte DarPaws',
     description: 'Supprimez définitivement votre compte DarPaws et toutes ses données.',
-    intro: 'La suppression efface définitivement votre profil, vos animaux, vaccins et visites, réservations, avis, profil de gardien, annonces et jetons de notification. Cette action est irréversible.',
+    intro: 'La suppression efface définitivement votre profil, vos animaux, vaccins et visites, réservations, avis, profil de pet sitter, annonces et jetons de notification. Cette action est irréversible.',
     quick: 'Le plus simple est de le faire dans l’application : <strong>Profil → Supprimer le compte</strong>.',
     emailTitle: 'Compte créé avec e-mail et mot de passe',
     email: 'E-mail',
