@@ -3,7 +3,7 @@
 // localized delete-account link.
 import type { Lang } from './ui';
 
-export const PRIVACY_UPDATED = { fr: '29 décembre 2026', en: '29 December 2026', ar: '30 دجنبر 2026' } as const;
+export const PRIVACY_UPDATED = { fr: '30 décembre 2026', en: '30 December 2026', ar: '30 دجنبر 2026' } as const;
 export const UPDATED = { fr: '30 décembre 2026', en: '14 November 2026', ar: '30 دجنبر 2026' } as const;
 
 const fr = {
@@ -45,6 +45,11 @@ const fr = {
 
 <h2>Conservation et suppression</h2>
 <p>Nous conservons vos données tant que votre compte existe. Vous pouvez supprimer votre compte à tout moment dans l’application (<strong>Profil → Supprimer le compte</strong>) ou sur la page {del}. La suppression efface définitivement votre profil, vos animaux, leur suivi de santé, vos réservations, avis, profil de pet sitter, annonces, signalements, blocages et jetons de notification.</p>
+
+<h2>Votre position, votre consentement et la loi 09-08</h2>
+<p>L’application lit votre position seulement quand elle est ouverte et si vous l’avez autorisée : votre téléphone vous le demande. Vous pouvez retirer cette autorisation à tout moment dans ses réglages. Votre compte garde uniquement votre dernière position connue : chaque nouvelle position remplace la précédente, sans historique de vos déplacements. Elle est supprimée avec votre compte.</p>
+<p>Si vous êtes pet sitter, votre position sur la carte peut se mettre à jour automatiquement quand vous vous déplacez. Vous pouvez désactiver cette option dans votre profil de pet sitter.</p>
+<p>Conformément à la loi marocaine n° 09-08, vous pouvez demander à consulter ou à corriger vos données, ou vous opposer à leur traitement, en écrivant à <a href="mailto:darpaws2026@gmail.com">darpaws2026@gmail.com</a>. Vous pouvez aussi vous adresser à la CNDP (Commission nationale de contrôle de la protection des données à caractère personnel).</p>
 
 <h2>Âge minimum</h2>
 <p>DarPaws est réservé aux personnes de 18 ans ou plus, et nous ne collectons pas sciemment les données de personnes plus jeunes.</p>
@@ -118,6 +123,11 @@ const en: Legal = {
 <h2>Keeping and deleting your data</h2>
 <p>We keep your data while your account exists. You can delete your account at any time in the app (<strong>Profile → Delete account</strong>) or on the {del} page. Deleting your account permanently removes your profile, pets, health records, bookings, reviews, sitter profile, posts, reports, blocks and notification tokens.</p>
 
+<h2>Your location, your consent and Law 09-08</h2>
+<p>The app reads your location only while it is open and only if you allowed it: your phone asks you first. You can withdraw this permission at any time in your phone’s settings. Your account keeps only your last known location: each new one replaces the previous one, with no history of your movements. It is deleted with your account.</p>
+<p>If you are a pet sitter, your position on the map can update automatically when you move. You can turn this off in your sitter profile.</p>
+<p>Under Moroccan Law 09-08, you can ask to see or correct your data, or object to its processing, by writing to <a href="mailto:darpaws2026@gmail.com">darpaws2026@gmail.com</a>. You can also contact the CNDP, the Moroccan data protection authority.</p>
+
 <h2>Minimum age</h2>
 <p>DarPaws is only for people aged 18 or over, and we do not knowingly collect data from anyone younger.</p>
 
@@ -187,6 +197,11 @@ const ar: Legal = {
 
 <h2>الاحتفاظ بالبيانات وحذفها</h2>
 <p>نحتفظ ببياناتك ما دام حسابك موجودًا. يمكنك حذف حسابك في أي وقت من التطبيق (<strong>الملف ← حذف الحساب</strong>) أو من صفحة {del}. يحذف ذلك نهائيًا ملفك وحيواناتك وسجلها الصحي وحجوزاتك وتقييماتك وملف الـ pet sitter وإعلاناتك وبلاغاتك وقائمة الحظر ورموز الإشعارات.</p>
+
+<h2>موقعك وموافقتك والقانون <bdi dir="ltr">09-08</bdi></h2>
+<p>لا يقرأ التطبيق موقعك إلا عندما يكون مفتوحًا وإذا سمحت له بذلك: هاتفك يطلب منك الإذن أولًا. يمكنك سحب هذا الإذن في أي وقت من إعدادات الهاتف. يحتفظ حسابك بآخر موقع معروف لك فقط: كل موقع جديد يعوّض السابق، دون أي سجل لتنقلاتك. ويُحذف مع حسابك.</p>
+<p>إذا كنت pet sitter، يمكن أن يتحدّث موقعك على الخريطة تلقائيًا عندما تتنقل. يمكنك إيقاف هذا الخيار من ملف الـ pet sitter الخاص بك.</p>
+<p>وفقًا للقانون المغربي رقم <bdi dir="ltr">09-08</bdi>، يمكنك طلب الاطلاع على بياناتك أو تصحيحها، أو الاعتراض على معالجتها، بمراسلتنا على <a href="mailto:darpaws2026@gmail.com">darpaws2026@gmail.com</a>. ويمكنك أيضًا التوجه إلى اللجنة الوطنية لمراقبة حماية المعطيات ذات الطابع الشخصي (CNDP).</p>
 
 <h2>السن الأدنى</h2>
 <p>DarPaws مخصص للأشخاص البالغين 18 سنة فما فوق، ولا نجمع عن قصد بيانات من هم أصغر سنًا.</p>
