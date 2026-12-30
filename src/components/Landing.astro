@@ -15,8 +15,7 @@ const h = homeText[lang];
 // App screenshots in the page's language: src/assets/screens/<lang>/<name>.jpg
 const screens = import.meta.glob<{ default: ImageMetadata }>('../assets/screens/*/*.jpg', { eager: true });
 const shot = (name: string) => screens[`../assets/screens/${lang}/${name}.jpg`].default;
-// The Arabic map screenshot still shows an old word, so Arabic uses the health record until it is replaced.
-const stepsShot = shot(lang === 'ar' ? 'health' : 'map');
+const stepsShot = shot('map');
 
 const heroArches = [
   archPhoto('proteger-chien-chat-froid-hiver', 220, 300),
