@@ -28,6 +28,8 @@ According to the [USDA](https://www.Aphis.Usda.Gov/sites/default/files/AC-Aids-f
 
 ## How to start
 
+<img src="https://res.cloudinary.com/idcipjxm/image/upload/c_fill,w_800,h_450,f_auto,q_auto/darpaws-blog-dents-du-chien-brossage-2" alt="Shiba Inu dog in a pink shower cap having its teeth brushed with a pink toothbrush" loading="lazy" style="width:100%;border-radius:12px">
+
 1. Let your dog sniff the brush and get used to it
 2. Use dog toothpaste, **never human toothpaste**
 3. Start with a few days a week, then build up

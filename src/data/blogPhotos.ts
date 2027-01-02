@@ -61,4 +61,5 @@ export const BLOG_PHOTOS: Record<string, { pexels: number; alt: Record<Lang, str
   "vivre-avec-malinois-maroc": { pexels: 41246459, alt: { fr: "Malinois couché dans l'herbe, les oreilles dressées", en: "Malinois lying on the grass with its ears up", ar: "كلب مالينوا مستلقٍ على العشب وأذناه منتصبتان" } },
   "croquettes-chat-sterilise-maroc": { pexels: 16618557, alt: { fr: "Chat gris qui mange des croquettes dans une gamelle verte", en: "Grey cat eating dry food from a green bowl", ar: "قط رمادي يأكل الأكل الجاف من وعاء أخضر" } },
   "chat-boit-assez-eau-fontaine": { pexels: 40061374, alt: { fr: "Chat roux et blanc qui boit dans un verre d'eau, dans la lumière du soleil", en: "Ginger and white cat drinking from a glass of water in the sunlight", ar: "قط برتقالي وأبيض يشرب من كأس ماء تحت ضوء الشمس" } },
+  "dents-du-chien-brossage": { pexels: 6816865, alt: { fr: "Vétérinaire qui brosse les dents d'un petit chien avec une brosse blanche", en: "Vet brushing a small dog's teeth with a white toothbrush", ar: "بيطري كيبرش سنان كلب صغير بفرشاة بيضاء" } },
 };

@@ -28,6 +28,8 @@ draft: false
 
 ## كيفاش تبدا
 
+<img src="https://res.cloudinary.com/idcipjxm/image/upload/c_fill,w_800,h_450,f_auto,q_auto/darpaws-blog-dents-du-chien-brossage-2" alt="كلب Shiba Inu بقبعة حمام وردية كيتبرشو ليه سنانو بفرشاة وردية" loading="lazy" style="width:100%;border-radius:12px">
+
 1. خلي الكلب يشم البروش ويتعود عليه بحلاوة
 2. استعمل معجون خاص بالكلاب، **ماشي معجون الإنسان**
 3. بدا بأيام قليلة فالأسبوع، وزيد بالتدريج

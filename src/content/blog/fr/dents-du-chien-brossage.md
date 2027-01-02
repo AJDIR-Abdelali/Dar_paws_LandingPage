@@ -28,6 +28,8 @@ Selon l'[USDA](https://www.Aphis.Usda.Gov/sites/default/files/AC-Aids-for-Dogs_P
 
 ## Comment commencer
 
+<img src="https://res.cloudinary.com/idcipjxm/image/upload/c_fill,w_800,h_450,f_auto,q_auto/darpaws-blog-dents-du-chien-brossage-2" alt="Chien Shiba Inu avec un bonnet de douche rose, brossage des dents avec une brosse rose" loading="lazy" style="width:100%;border-radius:12px">
+
 1. Laissez le chien renifler la brosse et s'habituer
 2. Utilisez un dentifrice pour chien, **jamais celui des humains**
 3. Commencez par quelques jours par semaine, puis augmentez
