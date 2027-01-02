@@ -43,6 +43,8 @@ emoji: "🐈"
 - **لا تتركه أبداً** في سيارة أو غرفة بدون تهوية.
 - انتبه لعلامات **ضربة الحرارة**: لهاث، فم مفتوح، ضعف (اقرأ [ضربة الحرارة عند الكلب والقط](/ar/blog/coup-de-chaleur-chien-chat/)).
 
+<a href="https://jmia.io/ZcgACm5" rel="sponsored nofollow noopener" target="_blank" style="display:block;max-width:340px;margin:12px auto;border:1px solid #e5e5e5;border-radius:14px;padding:12px;text-align:center;text-decoration:none;color:inherit"><img src="https://ma.jumia.is/unsafe/fit-in/520x520/filters:fill(white)/product/25/944825/1.jpg?1746" alt="Brosse autonettoyante grise" loading="lazy" style="width:100%;border-radius:10px"></a>
+
 🛒 **شاهد على Jumia:** <a href="https://jmia.io/ZcgACm5" rel="sponsored nofollow noopener" target="_blank">فرشاة سهلة التنظيف للكلاب والقطط</a> (120 درهماً يوم 26 دجنبر 2026).
 
 *رابط تسويقي: إذا اشتريت، قد تحصل DarPaws على مكافأة صغيرة من Jumia. الثمن لا يتغيّر بالنسبة لك.*

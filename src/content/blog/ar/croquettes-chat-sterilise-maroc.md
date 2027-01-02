@@ -54,6 +54,8 @@ emoji: "🐈"
 
 تتأخّر في العودة إلى البيت؟ قد يساعدك موزّع أكل آلي على احترام أوقات الوجبات.
 
+<a href="https://jmia.io/UOQxQI7" rel="sponsored nofollow noopener" target="_blank" style="display:block;max-width:340px;margin:12px auto;border:1px solid #e5e5e5;border-radius:14px;padding:12px;text-align:center;text-decoration:none;color:inherit"><img src="https://ma.jumia.is/unsafe/fit-in/520x520/filters:fill(white)/product/73/296556/1.jpg?7963" alt="Distributeur automatique ROJECO Wi-Fi" loading="lazy" style="width:100%;border-radius:10px"></a>
+
 🛒 **شاهده على Jumia:** <a href="https://jmia.io/UOQxQI7" rel="sponsored nofollow noopener" target="_blank">موزّع أكل آلي ROJECO Wi-Fi بوعاءين</a> *(رابط تسويقي)*.
 
 مرّر يدك على أضلاعه: يجب أن **تحسّ بها بسهولة** دون ضغط. وعندما تنظر إليه من الأعلى، يجب أن يظهر خصره.
@@ -73,6 +75,8 @@ emoji: "🐈"
 - لعبتان أو ثلاث كل يوم، 5 دقائق لكل واحدة، بعصا فيها خيط.
 - أكل جاف مخبّأ في البيت أو داخل كرة مخصّصة للأكل.
 - شجرة قطط أو رفوف للتسلّق.
+
+<a href="https://jmia.io/8sVOeP7" rel="sponsored nofollow noopener" target="_blank" style="display:block;max-width:340px;margin:12px auto;border:1px solid #e5e5e5;border-radius:14px;padding:12px;text-align:center;text-decoration:none;color:inherit"><img src="https://ma.jumia.is/unsafe/fit-in/520x520/filters:fill(white)/product/71/785556/1.jpg?1773" alt="Canne à jouer flexible avec support" loading="lazy" style="width:100%;border-radius:10px"></a>
 
 🛒 **شاهدها على Jumia:** <a href="https://jmia.io/8sVOeP7" rel="sponsored nofollow noopener" target="_blank">عصا لعب مرنة مع قاعدة</a> (159 درهماً يوم 26 دجنبر 2026) *(رابط تسويقي)*. خبّئ الألعاب التي فيها خيط بعد اللعب: قد يبتلع القط الخيط.
 

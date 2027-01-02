@@ -21,6 +21,8 @@ The signs appear **when you leave**, or just after:
 
 > A puppy that chews everything or a bored dog doesn't necessarily have anxiety. The difference: an anxious dog is **in distress**, and the problems almost always start **within the first minutes** after you leave. Filming your dog with a phone while you're out helps a lot.
 
+<a href="https://jmia.io/yZAfN10" rel="sponsored nofollow noopener" target="_blank" style="display:block;max-width:340px;margin:12px auto;border:1px solid #e5e5e5;border-radius:14px;padding:12px;text-align:center;text-decoration:none;color:inherit"><img src="https://ma.jumia.is/unsafe/fit-in/520x520/filters:fill(white)/product/14/679073/1.jpg?6290" alt="Caméra TP-Link Tapo C200" loading="lazy" style="width:100%;border-radius:10px"></a>
+
 🛒 **See it on Jumia:** <a href="https://jmia.io/yZAfN10" rel="sponsored nofollow noopener" target="_blank">TP-Link Tapo C200 camera</a> (274 DH on 26 December 2026). It shows you what your dog does while you are away. It has to stay plugged in, so hide the cable well.
 
 *Affiliate link: if you buy, DarPaws may receive a small reward from Jumia. The price stays the same for you.*

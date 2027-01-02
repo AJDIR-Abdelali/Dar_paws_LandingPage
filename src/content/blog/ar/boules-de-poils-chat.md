@@ -42,6 +42,8 @@ emoji: "🧶"
 - عالج **البراغيث**: فهي تجعله يلحس أكثر (اقرأ [البراغيث والقراد](/ar/blog/puces-tiques-chien-chat/)).
 - اشغله: القطّ الذي يملّ يلحس نفسه أكثر (اقرأ [قطّ الشقة السعيد](/ar/blog/chat-appartement-heureux/)).
 
+<a href="https://jmia.io/REHeQxx" rel="sponsored nofollow noopener" target="_blank" style="display:block;max-width:340px;margin:12px auto;border:1px solid #e5e5e5;border-radius:14px;padding:12px;text-align:center;text-decoration:none;color:inherit"><img src="https://ma.jumia.is/unsafe/fit-in/520x520/filters:fill(white)/product/85/605616/1.jpg?4777" alt="Brosse autonettoyante chat/chien" loading="lazy" style="width:100%;border-radius:10px"></a>
+
 🛒 **شاهدها على Jumia:** <a href="https://jmia.io/REHeQxx" rel="sponsored nofollow noopener" target="_blank">فرشاة سهلة التنظيف للقطط والكلاب</a> (45 درهماً يوم 26 دجنبر 2026، التقييم 4,1/5 من 29 رأياً).
 
 *رابط تسويقي: إذا اشتريت، قد تحصل DarPaws على مكافأة صغيرة من Jumia. الثمن لا يتغيّر بالنسبة لك.*

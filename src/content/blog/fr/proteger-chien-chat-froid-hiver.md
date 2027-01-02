@@ -26,6 +26,8 @@ Un husky ou un berger supporte mieux le froid, mais il a quand même besoin d'un
 - Si votre chien vit dehors (terrasse, jardin), il lui faut une **niche fermée sur trois côtés**, isolée du sol, avec une couverture sèche. Par grand froid ou pluie, faites-le rentrer.
 - Changez la couverture dès qu'elle est **mouillée** : un couchage humide refroidit plus qu'il ne réchauffe.
 
+<a href="https://jmia.io/5VKwwiK" rel="sponsored nofollow noopener" target="_blank" style="display:block;max-width:340px;margin:12px auto;border:1px solid #e5e5e5;border-radius:14px;padding:12px;text-align:center;text-decoration:none;color:inherit"><img src="https://ma.jumia.is/unsafe/fit-in/520x520/filters:fill(white)/product/39/842146/1.jpg?2104" alt="Lit pour chat ou petit chien M" loading="lazy" style="width:100%;border-radius:10px"></a>
+
 🛒 **Voir sur Jumia :** <a href="https://jmia.io/5VKwwiK" rel="sponsored nofollow noopener" target="_blank">lit pour chat ou petit chien, 57 x 47 cm</a> (125 DH le 26 décembre 2026).
 
 *Lien affilié : si vous achetez, DarPaws peut recevoir une petite récompense de Jumia. Le prix ne change pas pour vous.*

@@ -17,6 +17,8 @@ emoji: "🥣"
 
 > زِن الكروكيت **بميزان المطبخ** مرة واحدة على الأقل، ثم ضع علامة على كوب. «صحن واحد» قد يحتوي ضعف ما يحتاجه.
 
+<a href="https://jmia.io/4EW3hNY" rel="sponsored nofollow noopener" target="_blank" style="display:block;max-width:340px;margin:12px auto;border:1px solid #e5e5e5;border-radius:14px;padding:12px;text-align:center;text-decoration:none;color:inherit"><img src="https://ma.jumia.is/unsafe/fit-in/520x520/filters:fill(white)/product/60/379476/1.jpg?4971" alt="Balance de cuisine 10 kg" loading="lazy" style="width:100%;border-radius:10px"></a>
+
 🛒 **شاهد على Jumia:** <a href="https://jmia.io/4EW3hNY" rel="sponsored nofollow noopener" target="_blank">ميزان مطبخ، 10 كلغ</a> (49 درهماً يوم 26 دجنبر 2026).
 
 *رابط تسويقي: إذا اشتريت، قد تحصل DarPaws على مكافأة صغيرة من Jumia. الثمن لا يتغيّر بالنسبة لك.*

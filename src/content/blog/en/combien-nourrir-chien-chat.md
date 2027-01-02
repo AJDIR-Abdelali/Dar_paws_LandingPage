@@ -17,6 +17,8 @@ Every bag of kibble shows a **daily amount by the animal's weight**. It's a star
 
 > Weigh the kibble with a **kitchen scale** at least once, then mark the level on a cup. "One bowl" can hold twice what your pet needs.
 
+<a href="https://jmia.io/4EW3hNY" rel="sponsored nofollow noopener" target="_blank" style="display:block;max-width:340px;margin:12px auto;border:1px solid #e5e5e5;border-radius:14px;padding:12px;text-align:center;text-decoration:none;color:inherit"><img src="https://ma.jumia.is/unsafe/fit-in/520x520/filters:fill(white)/product/60/379476/1.jpg?4971" alt="Balance de cuisine 10 kg" loading="lazy" style="width:100%;border-radius:10px"></a>
+
 🛒 **See it on Jumia:** <a href="https://jmia.io/4EW3hNY" rel="sponsored nofollow noopener" target="_blank">kitchen scale, 10 kg</a> (49 DH on 26 December 2026).
 
 *Affiliate link: if you buy, DarPaws may receive a small reward from Jumia. The price stays the same for you.*

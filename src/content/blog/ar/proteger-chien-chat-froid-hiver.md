@@ -25,6 +25,8 @@ emoji: "❄️"
 - إذا كان كلبك يعيش في الخارج (السطح، الحديقة)، فهو يحتاج إلى **بيت مغلق من ثلاث جهات**، مرتفع عن الأرض، مع غطاء جاف. في البرد الشديد أو المطر، أدخله إلى المنزل.
 - غيّر الغطاء بمجرّد أن **يتبلّل**: الفراش الرطب يُبرّد أكثر مما يُدفئ.
 
+<a href="https://jmia.io/5VKwwiK" rel="sponsored nofollow noopener" target="_blank" style="display:block;max-width:340px;margin:12px auto;border:1px solid #e5e5e5;border-radius:14px;padding:12px;text-align:center;text-decoration:none;color:inherit"><img src="https://ma.jumia.is/unsafe/fit-in/520x520/filters:fill(white)/product/39/842146/1.jpg?2104" alt="Lit pour chat ou petit chien M" loading="lazy" style="width:100%;border-radius:10px"></a>
+
 🛒 **شاهد على Jumia:** <a href="https://jmia.io/5VKwwiK" rel="sponsored nofollow noopener" target="_blank">سرير لقط أو كلب صغير، 57 × 47 سم</a> (125 درهماً يوم 26 دجنبر 2026).
 
 *رابط تسويقي: إذا اشتريت، قد تحصل DarPaws على مكافأة صغيرة من Jumia. الثمن لا يتغيّر بالنسبة لك.*

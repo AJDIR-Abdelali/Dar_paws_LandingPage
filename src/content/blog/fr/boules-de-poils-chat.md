@@ -42,6 +42,8 @@ Une boule de poils peut, rarement, **bloquer l'intestin**. C'est une urgence. Et
 - Traitez les **puces** : elles font lécher davantage (voir [puces et tiques](/blog/puces-tiques-chien-chat/)).
 - Occupez-le : un chat qui s'ennuie se lèche plus (voir [chat d'appartement heureux](/blog/chat-appartement-heureux/)).
 
+<a href="https://jmia.io/REHeQxx" rel="sponsored nofollow noopener" target="_blank" style="display:block;max-width:340px;margin:12px auto;border:1px solid #e5e5e5;border-radius:14px;padding:12px;text-align:center;text-decoration:none;color:inherit"><img src="https://ma.jumia.is/unsafe/fit-in/520x520/filters:fill(white)/product/85/605616/1.jpg?4777" alt="Brosse autonettoyante chat/chien" loading="lazy" style="width:100%;border-radius:10px"></a>
+
 🛒 **Voir sur Jumia :** <a href="https://jmia.io/REHeQxx" rel="sponsored nofollow noopener" target="_blank">brosse autonettoyante pour chat et chien</a> (45 DH le 26 décembre 2026, 4,1/5 sur 29 avis).
 
 *Lien affilié : si vous achetez, DarPaws peut recevoir une petite récompense de Jumia. Le prix ne change pas pour vous.*

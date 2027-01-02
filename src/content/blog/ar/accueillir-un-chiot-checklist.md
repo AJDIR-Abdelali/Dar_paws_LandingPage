@@ -21,6 +21,8 @@ emoji: "🐕"
 | فرشاة | مناسبة لنوع فروه |
 | حقيبة نقل أو قفص | للسيارة وللبيطري |
 
+<a href="https://jmia.io/MkDCXGI" rel="sponsored nofollow noopener" target="_blank" style="display:block;max-width:340px;margin:12px auto;border:1px solid #e5e5e5;border-radius:14px;padding:12px;text-align:center;text-decoration:none;color:inherit"><img src="https://ma.jumia.is/unsafe/fit-in/520x520/filters:fill(white)/product/86/397736/1.jpg?4705" alt="Alèses absorbantes x10, 60 x 60 cm" loading="lazy" style="width:100%;border-radius:10px"></a>
+
 🛒 **شاهد على Jumia:** <a href="https://jmia.io/MkDCXGI" rel="sponsored nofollow noopener" target="_blank">عشر حفاضات أرضية ماصّة، 60 × 60 سم</a> (89 درهماً يوم 26 دجنبر 2026).
 
 *رابط تسويقي: إذا اشتريت، قد تحصل DarPaws على مكافأة صغيرة من Jumia. الثمن لا يتغيّر بالنسبة لك.*

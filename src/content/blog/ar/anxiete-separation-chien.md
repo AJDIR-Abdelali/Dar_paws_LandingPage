@@ -20,6 +20,8 @@ emoji: "🏠"
 
 > الجرو الذي يعضّ كل شيء أو الكلب الذي يشعر بالملل ليس بالضرورة قلقاً. الفرق: الكلب القلق يكون **في ضيق حقيقي**، والمشاكل تبدأ تقريباً دائماً **في الدقائق الأولى** بعد خروجك. تصوير كلبك بالهاتف أثناء غيابك يساعد كثيراً على الفهم.
 
+<a href="https://jmia.io/yZAfN10" rel="sponsored nofollow noopener" target="_blank" style="display:block;max-width:340px;margin:12px auto;border:1px solid #e5e5e5;border-radius:14px;padding:12px;text-align:center;text-decoration:none;color:inherit"><img src="https://ma.jumia.is/unsafe/fit-in/520x520/filters:fill(white)/product/14/679073/1.jpg?6290" alt="Caméra TP-Link Tapo C200" loading="lazy" style="width:100%;border-radius:10px"></a>
+
 🛒 **شاهد على Jumia:** <a href="https://jmia.io/yZAfN10" rel="sponsored nofollow noopener" target="_blank">كاميرا TP-Link Tapo C200</a> (274 درهماً يوم 26 دجنبر 2026). تريك ما يفعله كلبك في غيابك. يجب أن تبقى موصولة بالكهرباء، فأخفِ السلك جيداً.
 
 *رابط تسويقي: إذا اشتريت، قد تحصل DarPaws على مكافأة صغيرة من Jumia. الثمن لا يتغيّر بالنسبة لك.*

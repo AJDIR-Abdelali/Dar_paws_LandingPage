@@ -54,6 +54,8 @@ Avec 50 g par jour, un chat mange 1,5 kg par mois. Avec les prix du tableau, cel
 
 Vous rentrez tard ? Un distributeur automatique peut vous aider à garder des heures de repas régulières.
 
+<a href="https://jmia.io/UOQxQI7" rel="sponsored nofollow noopener" target="_blank" style="display:block;max-width:340px;margin:12px auto;border:1px solid #e5e5e5;border-radius:14px;padding:12px;text-align:center;text-decoration:none;color:inherit"><img src="https://ma.jumia.is/unsafe/fit-in/520x520/filters:fill(white)/product/73/296556/1.jpg?7963" alt="Distributeur automatique ROJECO Wi-Fi" loading="lazy" style="width:100%;border-radius:10px"></a>
+
 🛒 **Voir sur Jumia :** <a href="https://jmia.io/UOQxQI7" rel="sponsored nofollow noopener" target="_blank">distributeur automatique ROJECO Wi-Fi, deux gamelles</a> *(lien affilié)*.
 
 Passez la main sur ses côtes : vous devez les **sentir facilement** sans appuyer. Vu d'en haut, il doit avoir une taille.
@@ -73,6 +75,8 @@ Ne le mettez **jamais à la diète d'un coup**. Un chat qui arrête de manger pe
 - Deux ou trois jeux de 5 minutes par jour, avec une canne à pêche.
 - Des croquettes cachées ou dans une balle distributrice.
 - Un arbre à chat ou des étagères pour grimper.
+
+<a href="https://jmia.io/8sVOeP7" rel="sponsored nofollow noopener" target="_blank" style="display:block;max-width:340px;margin:12px auto;border:1px solid #e5e5e5;border-radius:14px;padding:12px;text-align:center;text-decoration:none;color:inherit"><img src="https://ma.jumia.is/unsafe/fit-in/520x520/filters:fill(white)/product/71/785556/1.jpg?1773" alt="Canne à jouer flexible avec support" loading="lazy" style="width:100%;border-radius:10px"></a>
 
 🛒 **Voir sur Jumia :** <a href="https://jmia.io/8sVOeP7" rel="sponsored nofollow noopener" target="_blank">canne à jouer flexible avec support</a> (159 DH le 26 décembre 2026) *(lien affilié)*. Rangez les jouets à fil après le jeu : un chat peut avaler le fil.
 

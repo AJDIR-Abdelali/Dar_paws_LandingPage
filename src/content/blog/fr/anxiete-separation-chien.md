@@ -21,6 +21,8 @@ Les signes apparaissent **quand vous partez**, ou juste après :
 
 > Un chiot qui mâchouille tout ou un chien qui s'ennuie ne souffre pas forcément d'anxiété. La différence : le chien anxieux est **en détresse**, et les problèmes arrivent presque toujours **dans les premières minutes** après votre départ. Filmer votre chien avec un téléphone pendant votre absence aide beaucoup à comprendre.
 
+<a href="https://jmia.io/yZAfN10" rel="sponsored nofollow noopener" target="_blank" style="display:block;max-width:340px;margin:12px auto;border:1px solid #e5e5e5;border-radius:14px;padding:12px;text-align:center;text-decoration:none;color:inherit"><img src="https://ma.jumia.is/unsafe/fit-in/520x520/filters:fill(white)/product/14/679073/1.jpg?6290" alt="Caméra TP-Link Tapo C200" loading="lazy" style="width:100%;border-radius:10px"></a>
+
 🛒 **Voir sur Jumia :** <a href="https://jmia.io/yZAfN10" rel="sponsored nofollow noopener" target="_blank">caméra TP-Link Tapo C200</a> (274 DH le 26 décembre 2026). Elle vous montre ce que fait votre chien en votre absence. Elle doit rester branchée : cachez bien le câble.
 
 *Lien affilié : si vous achetez, DarPaws peut recevoir une petite récompense de Jumia. Le prix ne change pas pour vous.*

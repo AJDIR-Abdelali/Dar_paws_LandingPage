@@ -54,6 +54,8 @@ At 50 g a day, a cat eats 1.5 kg a month. With the prices above, that is **about
 
 Home late? An automatic feeder can help you keep regular meal times.
 
+<a href="https://jmia.io/UOQxQI7" rel="sponsored nofollow noopener" target="_blank" style="display:block;max-width:340px;margin:12px auto;border:1px solid #e5e5e5;border-radius:14px;padding:12px;text-align:center;text-decoration:none;color:inherit"><img src="https://ma.jumia.is/unsafe/fit-in/520x520/filters:fill(white)/product/73/296556/1.jpg?7963" alt="Distributeur automatique ROJECO Wi-Fi" loading="lazy" style="width:100%;border-radius:10px"></a>
+
 🛒 **See it on Jumia:** <a href="https://jmia.io/UOQxQI7" rel="sponsored nofollow noopener" target="_blank">ROJECO Wi-Fi automatic feeder, two bowls</a> *(affiliate link)*.
 
 Run your hand over its ribs: you should **feel them easily** without pressing. From above, it should have a waist.
@@ -73,6 +75,8 @@ Take **7 to 10 days**, mixing in more and more of the new food. Leave fresh wate
 - Two or three 5-minute games a day with a fishing-rod toy.
 - Dry food hidden around the home or in a treat ball.
 - A cat tree or shelves to climb.
+
+<a href="https://jmia.io/8sVOeP7" rel="sponsored nofollow noopener" target="_blank" style="display:block;max-width:340px;margin:12px auto;border:1px solid #e5e5e5;border-radius:14px;padding:12px;text-align:center;text-decoration:none;color:inherit"><img src="https://ma.jumia.is/unsafe/fit-in/520x520/filters:fill(white)/product/71/785556/1.jpg?1773" alt="Canne à jouer flexible avec support" loading="lazy" style="width:100%;border-radius:10px"></a>
 
 🛒 **See it on Jumia:** <a href="https://jmia.io/8sVOeP7" rel="sponsored nofollow noopener" target="_blank">flexible toy wand with a base</a> (159 DH on 26 December 2026) *(affiliate link)*. Put string toys away after playing: a cat can swallow the string.
 

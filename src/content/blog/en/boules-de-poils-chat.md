@@ -42,6 +42,8 @@ In rare cases, a hairball can **block the intestine**. That is an emergency. And
 - Treat **fleas**: they make cats lick more (see [fleas and ticks](/en/blog/puces-tiques-chien-chat/)).
 - Keep it busy: a bored cat licks more (see [keeping an indoor cat happy](/en/blog/chat-appartement-heureux/)).
 
+<a href="https://jmia.io/REHeQxx" rel="sponsored nofollow noopener" target="_blank" style="display:block;max-width:340px;margin:12px auto;border:1px solid #e5e5e5;border-radius:14px;padding:12px;text-align:center;text-decoration:none;color:inherit"><img src="https://ma.jumia.is/unsafe/fit-in/520x520/filters:fill(white)/product/85/605616/1.jpg?4777" alt="Brosse autonettoyante chat/chien" loading="lazy" style="width:100%;border-radius:10px"></a>
+
 🛒 **See it on Jumia:** <a href="https://jmia.io/REHeQxx" rel="sponsored nofollow noopener" target="_blank">self-cleaning brush for cats and dogs</a> (45 DH on 26 December 2026, 4.1/5 from 29 reviews).
 
 *Affiliate link: if you buy, DarPaws may receive a small reward from Jumia. The price stays the same for you.*

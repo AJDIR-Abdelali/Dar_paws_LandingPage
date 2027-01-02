@@ -19,6 +19,8 @@ Griffer est un **besoin naturel** : il entretient ses griffes et marque son terr
 
 **Deux séances de 10 à 15 minutes** par jour avec une canne à plume ou une petite balle. Laissez-le « attraper » sa proie à la fin : c'est ce qui le satisfait. Un chat qui joue s'ennuie moins et grossit moins.
 
+<a href="https://jmia.io/fislaP6" rel="sponsored nofollow noopener" target="_blank" style="display:block;max-width:340px;margin:12px auto;border:1px solid #e5e5e5;border-radius:14px;padding:12px;text-align:center;text-decoration:none;color:inherit"><img src="https://ma.jumia.is/unsafe/fit-in/520x520/filters:fill(white)/product/90/871466/1.jpg?6104" alt="Tunnel de jeu pour chat, 4 entrées" loading="lazy" style="width:100%;border-radius:10px"></a>
+
 🛒 **Voir sur Jumia :** <a href="https://jmia.io/fislaP6" rel="sponsored nofollow noopener" target="_blank">tunnel de jeu pour chat, 4 entrées</a> (150 DH le 26 décembre 2026).
 
 *Lien affilié : si vous achetez, DarPaws peut recevoir une petite récompense de Jumia. Le prix ne change pas pour vous.*

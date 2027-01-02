@@ -21,6 +21,8 @@ A puppy arriving is joy… and a lot of questions. What to buy? How to prepare t
 | Brush | suited to its coat |
 | Carrier or crate | for the car and the vet |
 
+<a href="https://jmia.io/MkDCXGI" rel="sponsored nofollow noopener" target="_blank" style="display:block;max-width:340px;margin:12px auto;border:1px solid #e5e5e5;border-radius:14px;padding:12px;text-align:center;text-decoration:none;color:inherit"><img src="https://ma.jumia.is/unsafe/fit-in/520x520/filters:fill(white)/product/86/397736/1.jpg?4705" alt="Alèses absorbantes x10, 60 x 60 cm" loading="lazy" style="width:100%;border-radius:10px"></a>
+
 🛒 **See it on Jumia:** <a href="https://jmia.io/MkDCXGI" rel="sponsored nofollow noopener" target="_blank">10 absorbent puppy pads, 60 x 60 cm</a> (89 DH on 26 December 2026).
 
 *Affiliate link: if you buy, DarPaws may receive a small reward from Jumia. The price stays the same for you.*

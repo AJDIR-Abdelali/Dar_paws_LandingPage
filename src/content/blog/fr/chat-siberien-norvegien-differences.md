@@ -43,6 +43,8 @@ Ces chats viennent de pays froids. Leur fourrure épaisse demande des précautio
 - **Jamais enfermé** dans une voiture ou une pièce sans air.
 - Surveillez les signes de **coup de chaleur** : halètement, bouche ouverte, faiblesse (voir [coup de chaleur chez le chien et le chat](/blog/coup-de-chaleur-chien-chat/)).
 
+<a href="https://jmia.io/ZcgACm5" rel="sponsored nofollow noopener" target="_blank" style="display:block;max-width:340px;margin:12px auto;border:1px solid #e5e5e5;border-radius:14px;padding:12px;text-align:center;text-decoration:none;color:inherit"><img src="https://ma.jumia.is/unsafe/fit-in/520x520/filters:fill(white)/product/25/944825/1.jpg?1746" alt="Brosse autonettoyante grise" loading="lazy" style="width:100%;border-radius:10px"></a>
+
 🛒 **Voir sur Jumia :** <a href="https://jmia.io/ZcgACm5" rel="sponsored nofollow noopener" target="_blank">brosse autonettoyante pour chien et chat</a> (120 DH le 26 décembre 2026).
 
 *Lien affilié : si vous achetez, DarPaws peut recevoir une petite récompense de Jumia. Le prix ne change pas pour vous.*

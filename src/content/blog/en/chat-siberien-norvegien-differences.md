@@ -43,6 +43,8 @@ These cats come from cold countries. Their thick coat needs care in summer:
 - **Never shut in** a car or a room without air.
 - Watch for **heatstroke**: panting, open mouth, weakness (see [heatstroke in dogs and cats](/en/blog/coup-de-chaleur-chien-chat/)).
 
+<a href="https://jmia.io/ZcgACm5" rel="sponsored nofollow noopener" target="_blank" style="display:block;max-width:340px;margin:12px auto;border:1px solid #e5e5e5;border-radius:14px;padding:12px;text-align:center;text-decoration:none;color:inherit"><img src="https://ma.jumia.is/unsafe/fit-in/520x520/filters:fill(white)/product/25/944825/1.jpg?1746" alt="Brosse autonettoyante grise" loading="lazy" style="width:100%;border-radius:10px"></a>
+
 🛒 **See it on Jumia:** <a href="https://jmia.io/ZcgACm5" rel="sponsored nofollow noopener" target="_blank">self-cleaning brush for dogs and cats</a> (120 DH on 26 December 2026).
 
 *Affiliate link: if you buy, DarPaws may receive a small reward from Jumia. The price stays the same for you.*

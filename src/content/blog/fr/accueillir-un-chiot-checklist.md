@@ -18,6 +18,8 @@ L'arrivée d'un chiot, c'est beaucoup de joie… et beaucoup de questions. Une b
 - des alèses ou du papier pour les premiers jours ;
 - une **brosse** adaptée à son poil.
 
+<a href="https://jmia.io/MkDCXGI" rel="sponsored nofollow noopener" target="_blank" style="display:block;max-width:340px;margin:12px auto;border:1px solid #e5e5e5;border-radius:14px;padding:12px;text-align:center;text-decoration:none;color:inherit"><img src="https://ma.jumia.is/unsafe/fit-in/520x520/filters:fill(white)/product/86/397736/1.jpg?4705" alt="Alèses absorbantes x10, 60 x 60 cm" loading="lazy" style="width:100%;border-radius:10px"></a>
+
 🛒 **Voir sur Jumia :** <a href="https://jmia.io/MkDCXGI" rel="sponsored nofollow noopener" target="_blank">10 alèses absorbantes, 60 x 60 cm</a> (89 DH le 26 décembre 2026).
 
 *Lien affilié : si vous achetez, DarPaws peut recevoir une petite récompense de Jumia. Le prix ne change pas pour vous.*
