@@ -35,7 +35,7 @@ Les croquettes contiennent au maximum 10 % d'eau. L'alimentation humide couvre e
 
 🛒 **Voir sur Jumia:**
 
-<a href="https://jmia.io/krdu9Dx" rel="sponsored nofollow noopener" target="_blank" style="display:block;max-width:340px;margin:12px auto;border:1px solid #e5e5e5;border-radius:14px;padding:12px;text-align:center;text-decoration:none;color:inherit"><img src="https://ma.jumia.is/unsafe/fit-in/520x520/filters:fill(white)/product/42/377756/1.jpg?4275" alt="Fontaine à eau pour chats et chiens, 2,2 litres, silencieuse" loading="lazy" style="width:100%;border-radius:10px"><br><strong>Fontaine à eau pour chats et chiens, 2,2 litres, silencieuse</strong><br>189 DH le 2 janvier 2027<br><u>Voir le produit sur Jumia</u></a>
+<a href="https://jmia.io/krdu9Dx" rel="sponsored nofollow noopener" target="_blank" style="display:block;max-width:340px;margin:12px auto;border:1px solid #e5e5e5;border-radius:14px;padding:12px;text-align:center;text-decoration:none;color:inherit"><img src="https://ma.jumia.is/unsafe/fit-in/520x520/filters:fill(white)/product/42/377756/1.jpg?4275" alt="Fontaine à eau pour chats et chiens, 2,2 litres, silencieuse" loading="lazy" style="width:100%;border-radius:10px"><br><strong>Fontaine à eau pour chats et chiens, 2,2 litres, silencieuse</strong><br><u>Voir le produit sur Jumia</u></a>
 
 *Lien affilié: si vous achetez, DarPaws peut recevoir une petite commission de Jumia. Le prix ne change pas pour vous.*
 

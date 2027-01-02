@@ -22,7 +22,7 @@ According to the [USDA](https://www.Aphis.Usda.Gov/sites/default/files/AC-Aids-f
 
 🛒 **See on Jumia:**
 
-<a href="https://jmia.io/XQBgJHQ" rel="sponsored nofollow noopener" target="_blank" style="display:block;max-width:340px;margin:12px auto;border:1px solid #e5e5e5;border-radius:14px;padding:12px;text-align:center;text-decoration:none;color:inherit"><img src="https://ma.jumia.is/unsafe/fit-in/520x520/filters:fill(white)/product/58/102676/1.jpg?2522" alt="Dog & cat toothbrush kit, 3 pieces" loading="lazy" style="width:100%;border-radius:10px"><br><strong>Dog & cat toothbrush kit, 3 pieces</strong><br>45 MAD on 1 January 2027<br><u>See the product on Jumia</u></a>
+<a href="https://jmia.io/XQBgJHQ" rel="sponsored nofollow noopener" target="_blank" style="display:block;max-width:340px;margin:12px auto;border:1px solid #e5e5e5;border-radius:14px;padding:12px;text-align:center;text-decoration:none;color:inherit"><img src="https://ma.jumia.is/unsafe/fit-in/520x520/filters:fill(white)/product/58/102676/1.jpg?2522" alt="Dog & cat toothbrush kit, 3 pieces" loading="lazy" style="width:100%;border-radius:10px"><br><strong>Dog & cat toothbrush kit, 3 pieces</strong><br><u>See the product on Jumia</u></a>
 
 *Affiliate link: if you buy, DarPaws may earn a small commission from Jumia. The price does not change for you.*
 

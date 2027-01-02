@@ -35,7 +35,7 @@ Dry food contains at most 10% water. Wet food covers about 70% of a cat's water 
 
 🛒 **See on Jumia:**
 
-<a href="https://jmia.io/krdu9Dx" rel="sponsored nofollow noopener" target="_blank" style="display:block;max-width:340px;margin:12px auto;border:1px solid #e5e5e5;border-radius:14px;padding:12px;text-align:center;text-decoration:none;color:inherit"><img src="https://ma.jumia.is/unsafe/fit-in/520x520/filters:fill(white)/product/42/377756/1.jpg?4275" alt="Cat and dog water fountain, 2.2 L, silent" loading="lazy" style="width:100%;border-radius:10px"><br><strong>Cat and dog water fountain, 2.2 L, silent</strong><br>189 MAD on 2 January 2027<br><u>See the product on Jumia</u></a>
+<a href="https://jmia.io/krdu9Dx" rel="sponsored nofollow noopener" target="_blank" style="display:block;max-width:340px;margin:12px auto;border:1px solid #e5e5e5;border-radius:14px;padding:12px;text-align:center;text-decoration:none;color:inherit"><img src="https://ma.jumia.is/unsafe/fit-in/520x520/filters:fill(white)/product/42/377756/1.jpg?4275" alt="Cat and dog water fountain, 2.2 L, silent" loading="lazy" style="width:100%;border-radius:10px"><br><strong>Cat and dog water fountain, 2.2 L, silent</strong><br><u>See the product on Jumia</u></a>
 
 *Affiliate link: if you buy, DarPaws may earn a small commission from Jumia. The price does not change for you.*
 
